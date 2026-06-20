@@ -1,0 +1,394 @@
+(base) alvaro@alvaro-Aspire-A315-23:~/Descargas/pruebas otras herramientas/cosmic-ray/validador_password-sut$ cat > cr_validador.toml << 'EOF'
+[cosmic-ray]
+module-path = "validador_password.py"
+timeout = 30.0
+excluded-modules = []
+test-command = "python -m pytest -x -q"
+
+[cosmic-ray.distributor]
+name = "local"
+EOF
+cosmic-ray init cr_validador.toml session_validador.sqlite
+cosmic-ray exec cr_validador.toml session_validador.sqlite
+cr-report session_validador.sqlite
+cr-rate session_validador.sqlite
+[job-id] 1722c30bff8247289eefa40765741dce
+validador_password.py core/ReplaceComparisonOperator_Eq_NotEq 0
+worker outcome: normal, test outcome: killed
+[job-id] 14d0f6ad0ef94da6abb1b6d367933ddd
+validador_password.py core/ReplaceComparisonOperator_Eq_NotEq 1
+worker outcome: normal, test outcome: killed
+[job-id] f13961c47c8b448cb0b1dd592ee93022
+validador_password.py core/ReplaceComparisonOperator_Eq_NotEq 2
+worker outcome: normal, test outcome: killed
+[job-id] 5722dfd7dce6411299ea2b7a4f643796
+validador_password.py core/ReplaceComparisonOperator_Eq_NotEq 3
+worker outcome: normal, test outcome: killed
+[job-id] 2077a8d6a5f246f1a77fd1ecf8f9fd0c
+validador_password.py core/ReplaceComparisonOperator_Eq_NotEq 4
+worker outcome: normal, test outcome: killed
+[job-id] a033efae3712472d9660b106c7359c5c
+validador_password.py core/ReplaceComparisonOperator_Eq_NotEq 5
+worker outcome: normal, test outcome: killed
+[job-id] 10c8e4fe8e314ef1a2e05c7837708dbe
+validador_password.py core/ReplaceComparisonOperator_Eq_NotEq 6
+worker outcome: normal, test outcome: killed
+[job-id] ad242d76ee1348ff83180fdc1d2ed043
+validador_password.py core/ReplaceComparisonOperator_Eq_Lt 0
+worker outcome: normal, test outcome: killed
+[job-id] fce675f21d0242c8a9219e427e263ab8
+validador_password.py core/ReplaceComparisonOperator_Eq_Lt 1
+worker outcome: normal, test outcome: killed
+[job-id] 6fe1c9b82ba6491b8762919027e16154
+validador_password.py core/ReplaceComparisonOperator_Eq_Lt 2
+worker outcome: normal, test outcome: survived
+[job-id] 73beb92d475448cf9830f106ab83d62d
+validador_password.py core/ReplaceComparisonOperator_Eq_Lt 3
+worker outcome: normal, test outcome: survived
+[job-id] 5ee4b78e71f94838a63d2ccfb2491892
+validador_password.py core/ReplaceComparisonOperator_Eq_Lt 4
+worker outcome: normal, test outcome: survived
+[job-id] c695a44e5704454ab97b690dd1220b59
+validador_password.py core/ReplaceComparisonOperator_Eq_Lt 5
+worker outcome: normal, test outcome: survived
+[job-id] 712418101c5d405da5972fb43ecccd0e
+validador_password.py core/ReplaceComparisonOperator_Eq_Lt 6
+worker outcome: normal, test outcome: survived
+[job-id] bf45cd7b86ea4eea80849b14f7abd1cb
+validador_password.py core/ReplaceComparisonOperator_Eq_LtE 0
+worker outcome: normal, test outcome: survived
+[job-id] 6e1aec221b5a415b856bc12f4ffb4e03
+validador_password.py core/ReplaceComparisonOperator_Eq_LtE 1
+worker outcome: normal, test outcome: killed
+[job-id] dea5232492914b74908184525d8509df
+validador_password.py core/ReplaceComparisonOperator_Eq_LtE 2
+worker outcome: normal, test outcome: survived
+[job-id] be68464ef66c458c8563a5adc7ccc1e5
+validador_password.py core/ReplaceComparisonOperator_Eq_LtE 3
+worker outcome: normal, test outcome: survived
+[job-id] dce44e20209e4194a0abee0fa764adff
+validador_password.py core/ReplaceComparisonOperator_Eq_LtE 4
+worker outcome: normal, test outcome: survived
+[job-id] d23e45c2124f46a6804d30449ffbaa5c
+validador_password.py core/ReplaceComparisonOperator_Eq_LtE 5
+worker outcome: normal, test outcome: survived
+[job-id] 0b8d048a46ff4ea29b904acbae62c7c8
+validador_password.py core/ReplaceComparisonOperator_Eq_LtE 6
+worker outcome: normal, test outcome: survived
+[job-id] 8368bada263d4683af1b63b03acde568
+validador_password.py core/ReplaceComparisonOperator_Eq_Gt 0
+worker outcome: normal, test outcome: killed
+[job-id] 609a4fee7a6045ca8ac0632382235231
+validador_password.py core/ReplaceComparisonOperator_Eq_Gt 1
+worker outcome: normal, test outcome: killed
+[job-id] 5de917317d2c47039025e2ec12b176c6
+validador_password.py core/ReplaceComparisonOperator_Eq_Gt 2
+worker outcome: normal, test outcome: killed
+[job-id] 241eee6d2e1e4fd789901c3a1be62a86
+validador_password.py core/ReplaceComparisonOperator_Eq_Gt 3
+worker outcome: normal, test outcome: killed
+[job-id] 99414699d63e4de28910a64f02cd36bc
+validador_password.py core/ReplaceComparisonOperator_Eq_Gt 4
+worker outcome: normal, test outcome: killed
+[job-id] 144d7fc17dd64ad299c09776fc2c6f3c
+validador_password.py core/ReplaceComparisonOperator_Eq_Gt 5
+worker outcome: normal, test outcome: killed
+[job-id] 0cf39c3e3eab4f6eb440d37c928d332e
+validador_password.py core/ReplaceComparisonOperator_Eq_Gt 6
+worker outcome: normal, test outcome: killed
+[job-id] 3345e47854ad45099cb696c97fb249f1
+validador_password.py core/ReplaceComparisonOperator_Eq_GtE 0
+worker outcome: normal, test outcome: killed
+[job-id] b37a1c6c10c842bf89f06ae056949332
+validador_password.py core/ReplaceComparisonOperator_Eq_GtE 1
+worker outcome: normal, test outcome: killed
+[job-id] 60e9602a52dd4d05a671a52a965ade0d
+validador_password.py core/ReplaceComparisonOperator_Eq_GtE 2
+worker outcome: normal, test outcome: killed
+[job-id] 340509b45d434f498afcaa305353f2c3
+validador_password.py core/ReplaceComparisonOperator_Eq_GtE 3
+worker outcome: normal, test outcome: killed
+[job-id] 00ac5879c7a1455eac2c1119192f1922
+validador_password.py core/ReplaceComparisonOperator_Eq_GtE 4
+worker outcome: normal, test outcome: killed
+[job-id] 48704d5df5094b3b8f37a9f8396a8c6a
+validador_password.py core/ReplaceComparisonOperator_Eq_GtE 5
+worker outcome: normal, test outcome: killed
+[job-id] 967ca28360e94631a951c16c63aa98c3
+validador_password.py core/ReplaceComparisonOperator_Eq_GtE 6
+worker outcome: normal, test outcome: killed
+[job-id] 897880bb31074571bbc297d877d5479c
+validador_password.py core/ReplaceComparisonOperator_Eq_Is 0
+worker outcome: normal, test outcome: survived
+[job-id] 560d90990ae64a66b996488913209b6d
+validador_password.py core/ReplaceComparisonOperator_Eq_Is 1
+worker outcome: normal, test outcome: survived
+[job-id] 3ec4d700771c4d2699d413f564cd4bcb
+validador_password.py core/ReplaceComparisonOperator_Eq_Is 2
+worker outcome: normal, test outcome: survived
+[job-id] 041496d141094b05bb94341d4da8a91a
+validador_password.py core/ReplaceComparisonOperator_Eq_Is 3
+worker outcome: normal, test outcome: survived
+[job-id] ee7eda42a281487293b6cca254c411b5
+validador_password.py core/ReplaceComparisonOperator_Eq_Is 4
+worker outcome: normal, test outcome: survived
+[job-id] 8a48e5fb3478442592845b7de311b419
+validador_password.py core/ReplaceComparisonOperator_Eq_Is 5
+worker outcome: normal, test outcome: survived
+[job-id] dfc0b38e776948d7a951dfb7915bd785
+validador_password.py core/ReplaceComparisonOperator_Eq_Is 6
+worker outcome: normal, test outcome: survived
+[job-id] ef7582b50340490b9fedce753690a9ba
+validador_password.py core/ReplaceComparisonOperator_Eq_IsNot 0
+worker outcome: normal, test outcome: killed
+[job-id] 7daefce84d904cac8d85f439e9d8d45b
+validador_password.py core/ReplaceComparisonOperator_Eq_IsNot 1
+worker outcome: normal, test outcome: killed
+[job-id] 0f480c309efa40a596d641ecd3fec78b
+validador_password.py core/ReplaceComparisonOperator_Eq_IsNot 2
+worker outcome: normal, test outcome: killed
+[job-id] d400585c89bd46ffb5c173cd8ce66067
+validador_password.py core/ReplaceComparisonOperator_Eq_IsNot 3
+worker outcome: normal, test outcome: killed
+[job-id] 21a2736b3dd84f45b9e049db57aa3a66
+validador_password.py core/ReplaceComparisonOperator_Eq_IsNot 4
+worker outcome: normal, test outcome: killed
+[job-id] 03cb0488ad2342959a0bd7fd99fba516
+validador_password.py core/ReplaceComparisonOperator_Eq_IsNot 5
+worker outcome: normal, test outcome: killed
+[job-id] 06316575eb7947a2be1ae53d0ef19879
+validador_password.py core/ReplaceComparisonOperator_Eq_IsNot 6
+worker outcome: normal, test outcome: killed
+[job-id] e231da30ca424005a5682530a83e66e9
+validador_password.py core/ReplaceComparisonOperator_Lt_Eq 0
+worker outcome: normal, test outcome: killed
+[job-id] 06c11445b92d4793951e2dae108791bc
+validador_password.py core/ReplaceComparisonOperator_Lt_NotEq 0
+worker outcome: normal, test outcome: killed
+[job-id] 7055613365f5425c961ee697f11e6bd6
+validador_password.py core/ReplaceComparisonOperator_Lt_LtE 0
+worker outcome: normal, test outcome: killed
+[job-id] 9e65ea2eada6422f9cf0eb5ec52c9f19
+validador_password.py core/ReplaceComparisonOperator_Lt_Gt 0
+worker outcome: normal, test outcome: killed
+[job-id] 04c79fd9ea864d3096440407674dbe83
+validador_password.py core/ReplaceComparisonOperator_Lt_GtE 0
+worker outcome: normal, test outcome: killed
+[job-id] 663797c12e654077bc844e2b921db44b
+validador_password.py core/ReplaceComparisonOperator_LtE_Eq 0
+worker outcome: normal, test outcome: killed
+[job-id] fdf4fb8ec0f64dc4bf271881c8adc968
+validador_password.py core/ReplaceComparisonOperator_LtE_Eq 1
+worker outcome: normal, test outcome: killed
+[job-id] 18400e012ca14d369640f6407aab3636
+validador_password.py core/ReplaceComparisonOperator_LtE_Eq 2
+worker outcome: normal, test outcome: killed
+[job-id] ea48473bc5b640dd8b09988fad66b7e9
+validador_password.py core/ReplaceComparisonOperator_LtE_NotEq 0
+worker outcome: normal, test outcome: killed
+[job-id] 7a8813c1bc3b449f86564858d83e4a77
+validador_password.py core/ReplaceComparisonOperator_LtE_NotEq 1
+worker outcome: normal, test outcome: survived
+[job-id] 234b0e3571794002bbdfe72b3db5d4af
+validador_password.py core/ReplaceComparisonOperator_LtE_NotEq 2
+worker outcome: normal, test outcome: killed
+[job-id] a0bd0605427b4428993a2a76d7d467dd
+validador_password.py core/ReplaceComparisonOperator_LtE_Lt 0
+worker outcome: normal, test outcome: survived
+[job-id] 14addad4f5584ddea29ef650e3e957da
+validador_password.py core/ReplaceComparisonOperator_LtE_Lt 1
+worker outcome: normal, test outcome: survived
+[job-id] 58f1844d058b4f97837a9b6c0fe4f502
+validador_password.py core/ReplaceComparisonOperator_LtE_Lt 2
+worker outcome: normal, test outcome: survived
+[job-id] a6c5da4f666e4a9b86a7d3f58c3d590e
+validador_password.py core/ReplaceComparisonOperator_LtE_Gt 0
+worker outcome: normal, test outcome: killed
+[job-id] 45bea79ffcc343d88dab25996f0d11ab
+validador_password.py core/ReplaceComparisonOperator_LtE_Gt 1
+worker outcome: normal, test outcome: killed
+[job-id] 7e23257d03de4ff998e54e32d340eaaf
+validador_password.py core/ReplaceComparisonOperator_LtE_Gt 2
+worker outcome: normal, test outcome: killed
+[job-id] f263ee5a3f564fa9b642b77a6d79874d
+validador_password.py core/ReplaceComparisonOperator_LtE_GtE 0
+worker outcome: normal, test outcome: killed
+[job-id] 5b453e1703bb4c2c8f7c9cd7acc0957c
+validador_password.py core/ReplaceComparisonOperator_LtE_GtE 1
+worker outcome: normal, test outcome: killed
+[job-id] f79cc76e858e48bd9f05be949b34326f
+validador_password.py core/ReplaceComparisonOperator_LtE_GtE 2
+worker outcome: normal, test outcome: killed
+[job-id] 61c41ef991d3433b8dbbba3fd3824c03
+validador_password.py core/ReplaceComparisonOperator_LtE_Is 0
+worker outcome: normal, test outcome: killed
+[job-id] f5b123fc558e4ba3a065e838f724a14e
+validador_password.py core/ReplaceComparisonOperator_LtE_Is 1
+worker outcome: normal, test outcome: killed
+[job-id] 32b605c7a6cf4bd89173beebcd0204de
+validador_password.py core/ReplaceComparisonOperator_LtE_Is 2
+worker outcome: normal, test outcome: killed
+[job-id] 950a7ee67c134d4abcb23ae3d23bd09a
+validador_password.py core/ReplaceComparisonOperator_LtE_IsNot 0
+worker outcome: normal, test outcome: killed
+[job-id] dd34b5944f56491198e83084471e06c1
+validador_password.py core/ReplaceComparisonOperator_LtE_IsNot 1
+worker outcome: normal, test outcome: survived
+[job-id] b4e829c24836407c98dbe584a13ebe76
+validador_password.py core/ReplaceComparisonOperator_LtE_IsNot 2
+worker outcome: normal, test outcome: killed
+[job-id] a2c0345db36f48f68110fe3cc23b7cac
+validador_password.py core/ReplaceComparisonOperator_GtE_Eq 0
+worker outcome: normal, test outcome: killed
+[job-id] 8bce6b1a91b24684830b732aae453509
+validador_password.py core/ReplaceComparisonOperator_GtE_Eq 1
+worker outcome: normal, test outcome: survived
+[job-id] 6a25d40eeef64cd695045eedf63eb44e
+validador_password.py core/ReplaceComparisonOperator_GtE_Eq 2
+worker outcome: normal, test outcome: killed
+[job-id] 5dff9338323742fcacd723aed5ab59c8
+validador_password.py core/ReplaceComparisonOperator_GtE_NotEq 0
+worker outcome: normal, test outcome: killed
+[job-id] 9705019b50bb4c6bb9fb18762aaf8e08
+validador_password.py core/ReplaceComparisonOperator_GtE_NotEq 1
+worker outcome: normal, test outcome: killed
+[job-id] cec6faae2c1a4fc9aa30231898659dfb
+validador_password.py core/ReplaceComparisonOperator_GtE_NotEq 2
+worker outcome: normal, test outcome: killed
+[job-id] 251f14dbee1a48418fa756458287eb60
+validador_password.py core/ReplaceComparisonOperator_GtE_Lt 0
+worker outcome: normal, test outcome: killed
+[job-id] 3439e3fe0fca408f9dd8b3c120ac416c
+validador_password.py core/ReplaceComparisonOperator_GtE_Lt 1
+worker outcome: normal, test outcome: killed
+[job-id] a9865c1995b749038910611f68166e08
+validador_password.py core/ReplaceComparisonOperator_GtE_Lt 2
+worker outcome: normal, test outcome: killed
+[job-id] e1dbf3cff414403e85946c9f91836ed6
+validador_password.py core/ReplaceComparisonOperator_GtE_LtE 0
+worker outcome: normal, test outcome: killed
+[job-id] 2e03e984342a4e39b03f1e7b36b4c864
+validador_password.py core/ReplaceComparisonOperator_GtE_LtE 1
+worker outcome: normal, test outcome: killed
+[job-id] f79c5808e51442d3bde50cdeebf44c5e
+validador_password.py core/ReplaceComparisonOperator_GtE_LtE 2
+worker outcome: normal, test outcome: killed
+[job-id] 377c09c56989418280371cfb66db5def
+validador_password.py core/ReplaceComparisonOperator_GtE_Gt 0
+worker outcome: normal, test outcome: survived
+[job-id] 8f428ca0200e44b6b4ac2597844a42e4
+validador_password.py core/ReplaceComparisonOperator_GtE_Gt 1
+worker outcome: normal, test outcome: survived
+[job-id] b57b07cac81740549a1f9ce8e368c18f
+validador_password.py core/ReplaceComparisonOperator_GtE_Gt 2
+worker outcome: normal, test outcome: survived
+[job-id] ba961b1669be4d41b1453d0c02f3004c
+validador_password.py core/ReplaceComparisonOperator_GtE_Is 0
+worker outcome: normal, test outcome: killed
+[job-id] 8d27f662af354e6baa3749568c208666
+validador_password.py core/ReplaceComparisonOperator_GtE_Is 1
+worker outcome: normal, test outcome: survived
+[job-id] c2ee425eb1d945788c190fad5f56c498
+validador_password.py core/ReplaceComparisonOperator_GtE_Is 2
+worker outcome: normal, test outcome: killed
+[job-id] e57724ec7f344aedba1aa410ea25dfd9
+validador_password.py core/ReplaceComparisonOperator_GtE_IsNot 0
+worker outcome: normal, test outcome: killed
+[job-id] 28967e2159e541e387b46d187deff240
+validador_password.py core/ReplaceComparisonOperator_GtE_IsNot 1
+worker outcome: normal, test outcome: killed
+[job-id] d3c6ece2466042e78a6896f2fb4f403e
+validador_password.py core/ReplaceComparisonOperator_GtE_IsNot 2
+worker outcome: normal, test outcome: killed
+[job-id] 306c28daf5854635bed8fb5794753afb
+validador_password.py core/AddNot 0
+worker outcome: normal, test outcome: killed
+[job-id] 3e3c4055690a48fb930a0a0d4f920b92
+validador_password.py core/AddNot 1
+worker outcome: normal, test outcome: killed
+[job-id] a7d2ab02f27842daabf5cf484746cf30
+validador_password.py core/AddNot 2
+worker outcome: normal, test outcome: killed
+[job-id] 54c5fcbb22a241ec8dd61863e5450a77
+validador_password.py core/AddNot 3
+worker outcome: normal, test outcome: killed
+[job-id] c8c016e6ba9b44f2820e55605288a6ad
+validador_password.py core/AddNot 4
+worker outcome: normal, test outcome: killed
+[job-id] f6a99e309f264771a31332598d9a3dc9
+validador_password.py core/ReplaceTrueWithFalse 0
+worker outcome: normal, test outcome: killed
+[job-id] be49252b2e1e43379b38a68452f1bbe3
+validador_password.py core/ReplaceTrueWithFalse 1
+worker outcome: normal, test outcome: killed
+[job-id] a591d4237da84eecaa1f768fe7c137ab
+validador_password.py core/ReplaceTrueWithFalse 2
+worker outcome: normal, test outcome: killed
+[job-id] c9f18bcad0154344b7dad5344dcf5100
+validador_password.py core/ReplaceTrueWithFalse 3
+worker outcome: normal, test outcome: killed
+[job-id] dd8d159826624ac7b7ce0d03b81396f9
+validador_password.py core/ReplaceFalseWithTrue 0
+worker outcome: normal, test outcome: killed
+[job-id] a272923a487645fca6c949d6d34c7bbf
+validador_password.py core/ReplaceFalseWithTrue 1
+worker outcome: normal, test outcome: killed
+[job-id] 82df5450100642ddbb01cb2fae182e8f
+validador_password.py core/ReplaceFalseWithTrue 2
+worker outcome: normal, test outcome: killed
+[job-id] 9d25ac6f15bb4088be0afedf0c0ae7cc
+validador_password.py core/ReplaceFalseWithTrue 3
+worker outcome: normal, test outcome: killed
+[job-id] 5e56c4ecb3be4826ab26f080c3b6771e
+validador_password.py core/ReplaceFalseWithTrue 4
+worker outcome: normal, test outcome: killed
+[job-id] 90c4fdef60a247fe919797fd83deb035
+validador_password.py core/ReplaceAndWithOr 0
+worker outcome: normal, test outcome: killed
+[job-id] c1971d460024437d854925153d725132
+validador_password.py core/ReplaceAndWithOr 1
+worker outcome: normal, test outcome: killed
+[job-id] a82a747d80f145e08e820b011e893474
+validador_password.py core/ReplaceAndWithOr 2
+worker outcome: normal, test outcome: killed
+[job-id] aa30de27231546a7a977c633efe804de
+validador_password.py core/ReplaceAndWithOr 3
+worker outcome: normal, test outcome: killed
+[job-id] 3baacde090394022893786471fd48bee
+validador_password.py core/ReplaceAndWithOr 4
+worker outcome: normal, test outcome: killed
+[job-id] 4c7e519902794238b4a8644e7e1ebc37
+validador_password.py core/ReplaceAndWithOr 5
+worker outcome: normal, test outcome: killed
+[job-id] 43609bd335ae4750b420fb9011eb439d
+validador_password.py core/ReplaceOrWithAnd 0
+worker outcome: normal, test outcome: killed
+[job-id] 76414331c48b4db78a3e6f0f524f3a2d
+validador_password.py core/ReplaceOrWithAnd 1
+worker outcome: normal, test outcome: survived
+[job-id] 551a1c13c09d427e96da7d3061e900b9
+validador_password.py core/ReplaceOrWithAnd 2
+worker outcome: normal, test outcome: survived
+[job-id] 238f8b3bac5043b6b732820f2975be52
+validador_password.py core/ReplaceOrWithAnd 3
+worker outcome: normal, test outcome: survived
+[job-id] fdc301406fc24f759baa4a098ebba165
+validador_password.py core/ReplaceOrWithAnd 4
+worker outcome: normal, test outcome: survived
+[job-id] 87509aa981d846658e5b9f319c3b77af
+validador_password.py core/ReplaceOrWithAnd 5
+worker outcome: normal, test outcome: survived
+[job-id] bdbfe79569f74f0283297c9ab1264f2f
+validador_password.py core/NumberReplacer 0
+worker outcome: normal, test outcome: killed
+[job-id] 14c0cb6337d940a581d2b6dc830a15cf
+validador_password.py core/NumberReplacer 1
+worker outcome: normal, test outcome: killed
+[job-id] c86bfff2f3ff48afb6e1a94f3c265190
+validador_password.py core/ZeroIterationForLoop 0
+worker outcome: normal, test outcome: killed
+total jobs: 125
+complete: 125 (100.00%)
+surviving mutants: 33 (26.40%)
+26.40
+

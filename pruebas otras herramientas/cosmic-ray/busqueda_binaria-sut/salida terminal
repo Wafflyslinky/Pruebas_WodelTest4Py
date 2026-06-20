@@ -1,0 +1,301 @@
+(base) alvaro@alvaro-Aspire-A315-23:~/Descargas/pruebas otras herramientas/cosmic-ray/busqueda_binaria-sut$ cat > cr_busqueda.toml << 'EOF'
+[cosmic-ray]
+module-path = "busqueda_binaria.py"
+timeout = 30.0
+excluded-modules = []
+test-command = "python -m pytest -x -q"
+
+[cosmic-ray.distributor]
+name = "local"
+EOF
+cosmic-ray init cr_busqueda.toml session_busqueda.sqlite
+cosmic-ray exec cr_busqueda.toml session_busqueda.sqlite
+cr-report session_busqueda.sqlite
+cr-rate session_busqueda.sqlite
+[job-id] e8d870d6581d413882320b441f134ad8
+busqueda_binaria.py core/ReplaceBinaryOperator_Add_Sub 0
+worker outcome: normal, test outcome: killed
+[job-id] 18b1afadc4c64c8d823fc6e4ee343786
+busqueda_binaria.py core/ReplaceBinaryOperator_Add_Sub 1
+worker outcome: normal, test outcome: killed
+[job-id] df6f191eb2cc4cbfb00d5e3a0588e77b
+busqueda_binaria.py core/ReplaceBinaryOperator_Add_Mul 0
+worker outcome: normal, test outcome: killed
+[job-id] 9b300080f46c4af6b1998619da17f00b
+busqueda_binaria.py core/ReplaceBinaryOperator_Add_Mul 1
+worker outcome: normal, test outcome: killed
+[job-id] 7c358bb6dda84100b37f6361e7e10e24
+busqueda_binaria.py core/ReplaceBinaryOperator_Add_Div 0
+worker outcome: normal, test outcome: killed
+[job-id] 4d057e8b83d94cd3bcd9d90c464b6e28
+busqueda_binaria.py core/ReplaceBinaryOperator_Add_Div 1
+worker outcome: normal, test outcome: killed
+[job-id] 9df343d6ddf84d609bcb721d8e4d10c3
+busqueda_binaria.py core/ReplaceBinaryOperator_Add_FloorDiv 0
+worker outcome: normal, test outcome: killed
+[job-id] efc36f8f734443438e2850eb697bf5ab
+busqueda_binaria.py core/ReplaceBinaryOperator_Add_FloorDiv 1
+worker outcome: normal, test outcome: killed
+[job-id] 705430fd65c744db9b4baa533d7bb66a
+busqueda_binaria.py core/ReplaceBinaryOperator_Add_Mod 0
+worker outcome: normal, test outcome: killed
+[job-id] aa7c0adfe04049e491dffcf7ce826b0b
+busqueda_binaria.py core/ReplaceBinaryOperator_Add_Mod 1
+worker outcome: normal, test outcome: killed
+[job-id] 8e0753dedc5a4eb484fa4d0a2725bd7d
+busqueda_binaria.py core/ReplaceBinaryOperator_Add_Pow 0
+worker outcome: normal, test outcome: killed
+[job-id] d2a93d23dc1a49ab86a45e2badfe1357
+busqueda_binaria.py core/ReplaceBinaryOperator_Add_Pow 1
+worker outcome: normal, test outcome: killed
+[job-id] b6041ba25d9143e4872e41d400f0fb3b
+busqueda_binaria.py core/ReplaceBinaryOperator_Add_RShift 0
+worker outcome: normal, test outcome: killed
+[job-id] 624ae8715bac491b80de5333837d6b0e
+busqueda_binaria.py core/ReplaceBinaryOperator_Add_RShift 1
+worker outcome: normal, test outcome: killed
+[job-id] f2addc9b4c8740feb4a790cdfea9ca1a
+busqueda_binaria.py core/ReplaceBinaryOperator_Add_LShift 0
+worker outcome: normal, test outcome: killed
+[job-id] f70d726e80e048acbb59f8b07d37856e
+busqueda_binaria.py core/ReplaceBinaryOperator_Add_LShift 1
+worker outcome: normal, test outcome: killed
+[job-id] f8bcccb65c3b45348897810115b8bb70
+busqueda_binaria.py core/ReplaceBinaryOperator_Add_BitOr 0
+worker outcome: normal, test outcome: killed
+[job-id] e94b73ab0ac24aaeac835cbb18199004
+busqueda_binaria.py core/ReplaceBinaryOperator_Add_BitOr 1
+worker outcome: normal, test outcome: killed
+[job-id] af40f9490c604cc59656983ea7574a91
+busqueda_binaria.py core/ReplaceBinaryOperator_Add_BitAnd 0
+worker outcome: normal, test outcome: killed
+[job-id] ba1d12d96ad74e66b54fba31032f7e02
+busqueda_binaria.py core/ReplaceBinaryOperator_Add_BitAnd 1
+worker outcome: normal, test outcome: killed
+[job-id] 71802fc5ba7342788cdf8e25ab768a58
+busqueda_binaria.py core/ReplaceBinaryOperator_Add_BitXor 0
+worker outcome: normal, test outcome: killed
+[job-id] 3fc5dc93da914352b15dcb949d022507
+busqueda_binaria.py core/ReplaceBinaryOperator_Add_BitXor 1
+worker outcome: normal, test outcome: killed
+[job-id] 72a86b52ba83470a8913b6cdc195bf0f
+busqueda_binaria.py core/ReplaceBinaryOperator_Sub_Add 0
+worker outcome: normal, test outcome: killed
+[job-id] 057c48d21de243b8940832f9ba8dbf2c
+busqueda_binaria.py core/ReplaceBinaryOperator_Sub_Add 1
+worker outcome: normal, test outcome: killed
+[job-id] c47171902bd64c2dbb37516532a64b51
+busqueda_binaria.py core/ReplaceBinaryOperator_Sub_Mul 0
+worker outcome: normal, test outcome: survived
+[job-id] 6a00a56c37754181a4a95ec6bec4e5a5
+busqueda_binaria.py core/ReplaceBinaryOperator_Sub_Mul 1
+worker outcome: normal, test outcome: killed
+[job-id] d514d217af46465aa08b839b3d73c744
+busqueda_binaria.py core/ReplaceBinaryOperator_Sub_Div 0
+worker outcome: normal, test outcome: killed
+[job-id] 15c6b95bb8f5436cbecff109e73d3302
+busqueda_binaria.py core/ReplaceBinaryOperator_Sub_Div 1
+worker outcome: normal, test outcome: killed
+[job-id] fc78da9955084a55aeb4b18d53f32498
+busqueda_binaria.py core/ReplaceBinaryOperator_Sub_FloorDiv 0
+worker outcome: normal, test outcome: survived
+[job-id] e24c7fe982fa4a72a5c166cf879e4243
+busqueda_binaria.py core/ReplaceBinaryOperator_Sub_FloorDiv 1
+worker outcome: normal, test outcome: killed
+[job-id] bff44f83fec4457e9856e3053b29d715
+busqueda_binaria.py core/ReplaceBinaryOperator_Sub_Mod 0
+worker outcome: normal, test outcome: killed
+[job-id] 1caab557c15f4bbfa8113640b1301a05
+busqueda_binaria.py core/ReplaceBinaryOperator_Sub_Mod 1
+worker outcome: normal, test outcome: killed
+[job-id] 9d0df2cb89d94f6787706ea2d6c8cbe4
+busqueda_binaria.py core/ReplaceBinaryOperator_Sub_Pow 0
+worker outcome: normal, test outcome: survived
+[job-id] 1b166e38a62c4c74ad2c63c9a938b026
+busqueda_binaria.py core/ReplaceBinaryOperator_Sub_Pow 1
+worker outcome: normal, test outcome: killed
+[job-id] 9a96319b1e5645daaca8992823ea001b
+busqueda_binaria.py core/ReplaceBinaryOperator_Sub_RShift 0
+worker outcome: normal, test outcome: killed
+[job-id] 0a2fabb13e6b459eafb4fb240cfec660
+busqueda_binaria.py core/ReplaceBinaryOperator_Sub_RShift 1
+worker outcome: normal, test outcome: killed
+[job-id] e25793ab0d3b4345994c08367fde3f03
+busqueda_binaria.py core/ReplaceBinaryOperator_Sub_LShift 0
+worker outcome: normal, test outcome: killed
+[job-id] 3a4a092e314d489d904f19cd7be4232e
+busqueda_binaria.py core/ReplaceBinaryOperator_Sub_LShift 1
+worker outcome: normal, test outcome: killed
+[job-id] 6a5a0226abdd441f9a0754d551ba5818
+busqueda_binaria.py core/ReplaceBinaryOperator_Sub_BitOr 0
+worker outcome: normal, test outcome: survived
+[job-id] 9fb80f5832a04a76bdae40116c4ef0c0
+busqueda_binaria.py core/ReplaceBinaryOperator_Sub_BitOr 1
+worker outcome: normal, test outcome: killed
+[job-id] 083ef2c3d7a6446eb1346f591e8eef78
+busqueda_binaria.py core/ReplaceBinaryOperator_Sub_BitAnd 0
+worker outcome: normal, test outcome: killed
+[job-id] 2485b2a1a1ad4c68922d5a1f165e73bb
+busqueda_binaria.py core/ReplaceBinaryOperator_Sub_BitAnd 1
+worker outcome: normal, test outcome: killed
+[job-id] c021f0f8615143ad9529fb8bff0eaf54
+busqueda_binaria.py core/ReplaceBinaryOperator_Sub_BitXor 0
+worker outcome: normal, test outcome: survived
+[job-id] 906318c43291404a96eaf2601bf61e66
+busqueda_binaria.py core/ReplaceBinaryOperator_Sub_BitXor 1
+worker outcome: normal, test outcome: killed
+[job-id] b9bec38d7c7544ababc9d59fa1dad2ed
+busqueda_binaria.py core/ReplaceBinaryOperator_FloorDiv_Add 0
+worker outcome: normal, test outcome: killed
+[job-id] f8fde6f32276459b9144940fdcb91e74
+busqueda_binaria.py core/ReplaceBinaryOperator_FloorDiv_Sub 0
+worker outcome: normal, test outcome: killed
+[job-id] 87dd660dde5f4214870ff18c2f3faaf8
+busqueda_binaria.py core/ReplaceBinaryOperator_FloorDiv_Mul 0
+worker outcome: normal, test outcome: killed
+[job-id] 3ca3a9999dc146bcad9d48198f0f5388
+busqueda_binaria.py core/ReplaceBinaryOperator_FloorDiv_Div 0
+worker outcome: normal, test outcome: killed
+[job-id] 7d84898e21ed446a9dfc15949518386d
+busqueda_binaria.py core/ReplaceBinaryOperator_FloorDiv_Mod 0
+worker outcome: normal, test outcome: killed
+[job-id] f1a3f14b86e94989bbc755bbe962fc0c
+busqueda_binaria.py core/ReplaceBinaryOperator_FloorDiv_Pow 0
+worker outcome: normal, test outcome: killed
+[job-id] ba83a7a433cb4f0ba3cebb2c4140665c
+busqueda_binaria.py core/ReplaceBinaryOperator_FloorDiv_RShift 0
+worker outcome: normal, test outcome: killed
+[job-id] 1997d10a733b4c96a1ace0876aa07387
+busqueda_binaria.py core/ReplaceBinaryOperator_FloorDiv_LShift 0
+worker outcome: normal, test outcome: killed
+[job-id] 59b8a3f2de9f44cdb8432c5299e3120b
+busqueda_binaria.py core/ReplaceBinaryOperator_FloorDiv_BitOr 0
+worker outcome: normal, test outcome: killed
+[job-id] 9206ffa64b2f446cad9078aa698586e8
+busqueda_binaria.py core/ReplaceBinaryOperator_FloorDiv_BitAnd 0
+worker outcome: normal, test outcome: killed
+[job-id] f957f85e020b47caac453cfe3b6eef4f
+busqueda_binaria.py core/ReplaceBinaryOperator_FloorDiv_BitXor 0
+worker outcome: normal, test outcome: killed
+[job-id] 27f0b6f2f22a4c01a38d066e3381d30a
+busqueda_binaria.py core/ReplaceComparisonOperator_Eq_NotEq 0
+worker outcome: normal, test outcome: killed
+[job-id] 1505da112d4e4d9597f1a946139a85b0
+busqueda_binaria.py core/ReplaceComparisonOperator_Eq_Lt 0
+worker outcome: normal, test outcome: killed
+[job-id] 9e9ec12cf6d44ac8bc18f140f1c31b9e
+busqueda_binaria.py core/ReplaceComparisonOperator_Eq_LtE 0
+worker outcome: normal, test outcome: killed
+[job-id] 351a9f0a8bc94d7286c4429c21bf4c3b
+busqueda_binaria.py core/ReplaceComparisonOperator_Eq_Gt 0
+worker outcome: normal, test outcome: killed
+[job-id] da95edaa101c42338bb1c63373386b86
+busqueda_binaria.py core/ReplaceComparisonOperator_Eq_GtE 0
+worker outcome: normal, test outcome: killed
+[job-id] 9d9faa5e31c8445890033c95e67a8e23
+busqueda_binaria.py core/ReplaceComparisonOperator_Eq_Is 0
+worker outcome: normal, test outcome: survived
+[job-id] 1faae589fcd34b09973dd9e43f30ba31
+busqueda_binaria.py core/ReplaceComparisonOperator_Eq_IsNot 0
+worker outcome: normal, test outcome: killed
+[job-id] 8788e2da201b43878a0e43945f07e97d
+busqueda_binaria.py core/ReplaceComparisonOperator_Lt_Eq 0
+worker outcome: normal, test outcome: killed
+[job-id] 7d0180cd42ff4ad2ba832c9e5f9f4e44
+busqueda_binaria.py core/ReplaceComparisonOperator_Lt_NotEq 0
+worker outcome: normal, test outcome: killed
+[job-id] 7852b3c0d8934e0fb724a7f8fe672956
+busqueda_binaria.py core/ReplaceComparisonOperator_Lt_LtE 0
+worker outcome: normal, test outcome: survived
+[job-id] 1f637baaabd640f9af7adcd73b272125
+busqueda_binaria.py core/ReplaceComparisonOperator_Lt_Gt 0
+worker outcome: normal, test outcome: killed
+[job-id] c65261ba2e4846c0a6344b04e917e085
+busqueda_binaria.py core/ReplaceComparisonOperator_Lt_GtE 0
+worker outcome: normal, test outcome: killed
+[job-id] 19a80a023b524198b689259229551163
+busqueda_binaria.py core/ReplaceComparisonOperator_Lt_Is 0
+worker outcome: normal, test outcome: killed
+[job-id] cecc122a30db427395b29f6cc3f5d1f9
+busqueda_binaria.py core/ReplaceComparisonOperator_Lt_IsNot 0
+worker outcome: normal, test outcome: killed
+[job-id] ceb8f583ac1446cca675fec284fc53c3
+busqueda_binaria.py core/ReplaceComparisonOperator_LtE_Eq 0
+worker outcome: normal, test outcome: killed
+[job-id] feca17957f1e4b05b05e6cae9d367129
+busqueda_binaria.py core/ReplaceComparisonOperator_LtE_NotEq 0
+worker outcome: normal, test outcome: killed
+[job-id] d03b75b0da2e4f519d8b8e23ea57d8d1
+busqueda_binaria.py core/ReplaceComparisonOperator_LtE_Lt 0
+worker outcome: normal, test outcome: killed
+[job-id] dc398e9c3a494a2dbceca98bb8463997
+busqueda_binaria.py core/ReplaceComparisonOperator_LtE_Gt 0
+worker outcome: normal, test outcome: killed
+[job-id] bbb8eecc1ff8402c8ec986f267bfb680
+busqueda_binaria.py core/ReplaceComparisonOperator_LtE_GtE 0
+worker outcome: normal, test outcome: killed
+[job-id] ba48df2fb29e4149b0fca4c4df42a64b
+busqueda_binaria.py core/ReplaceComparisonOperator_LtE_Is 0
+worker outcome: normal, test outcome: killed
+[job-id] d077d5c294d14d5f88ad32e08c167a6a
+busqueda_binaria.py core/ReplaceComparisonOperator_LtE_IsNot 0
+worker outcome: normal, test outcome: killed
+[job-id] 7b7b7cd4b8d74fc886b0467239877f0e
+busqueda_binaria.py core/ReplaceUnaryOperator_USub_UAdd 0
+worker outcome: normal, test outcome: killed
+[job-id] 18c5e885dcd24e20bea7978a5b67f91c
+busqueda_binaria.py core/ReplaceUnaryOperator_USub_Invert 0
+worker outcome: normal, test outcome: killed
+[job-id] f5a87799f4ba44f98c424cb020e90cef
+busqueda_binaria.py core/ReplaceUnaryOperator_USub_Not 0
+worker outcome: normal, test outcome: killed
+[job-id] 93fe645a5b5b4e0baae78ccb71e3c664
+busqueda_binaria.py core/ReplaceUnaryOperator_Delete_USub 0
+worker outcome: normal, test outcome: killed
+[job-id] 7fdae40438cd4feaa707a57c65080422
+busqueda_binaria.py core/AddNot 0
+worker outcome: normal, test outcome: killed
+[job-id] 00caec1ed6b7418d963aba85c9242b83
+busqueda_binaria.py core/AddNot 1
+worker outcome: normal, test outcome: killed
+[job-id] 4b3246bc9cdb4217b6a3d9042c3f707a
+busqueda_binaria.py core/NumberReplacer 0
+worker outcome: normal, test outcome: killed
+[job-id] c07f5a49bb844a50a77ce78659116193
+busqueda_binaria.py core/NumberReplacer 1
+worker outcome: normal, test outcome: killed
+[job-id] 4d85f99461e9457bb5269276743e09c2
+busqueda_binaria.py core/NumberReplacer 2
+worker outcome: normal, test outcome: killed
+[job-id] f4f9a3618b804863942df7500f6dff51
+busqueda_binaria.py core/NumberReplacer 3
+worker outcome: normal, test outcome: survived
+[job-id] 159f54147f894ebdac43244142c7d49c
+busqueda_binaria.py core/NumberReplacer 4
+worker outcome: normal, test outcome: killed
+[job-id] a6e44b57dc914e1691c472fd6d661980
+busqueda_binaria.py core/NumberReplacer 5
+worker outcome: normal, test outcome: survived
+[job-id] eb847e372ce741e1a9752da70cd50876
+busqueda_binaria.py core/NumberReplacer 6
+worker outcome: normal, test outcome: killed
+[job-id] 45e91b3c0f9f4367a81dc8d9ac13660c
+busqueda_binaria.py core/NumberReplacer 7
+worker outcome: normal, test outcome: killed
+[job-id] e0fa0d40f8834dac97317747b81ee776
+busqueda_binaria.py core/NumberReplacer 8
+worker outcome: normal, test outcome: survived
+[job-id] f247a3bf7f594db78eec41e11cfded56
+busqueda_binaria.py core/NumberReplacer 9
+worker outcome: normal, test outcome: killed
+[job-id] f16a3b3a46d84676a89084c82464da96
+busqueda_binaria.py core/NumberReplacer 10
+worker outcome: normal, test outcome: killed
+[job-id] 3af35e2d597c47f6b1381a2086de334d
+busqueda_binaria.py core/NumberReplacer 11
+worker outcome: normal, test outcome: killed
+total jobs: 94
+complete: 94 (100.00%)
+surviving mutants: 10 (10.64%)
+10.64
+

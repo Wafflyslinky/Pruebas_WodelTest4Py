@@ -1,0 +1,25 @@
+{
+    "tests_by_mangled_function_name": {
+        "busqueda_binaria.x_busqueda_binaria": [
+            "test_busqueda_binaria.py::test_elemento_no_encontrado",
+            "test_busqueda_binaria.py::test_dos_elementos_primero",
+            "test_busqueda_binaria.py::test_elemento_en_inicio",
+            "test_busqueda_binaria.py::test_elemento_al_final",
+            "test_busqueda_binaria.py::test_lista_un_elemento_no_encontrado",
+            "test_busqueda_binaria.py::test_lista_un_elemento_encontrado",
+            "test_busqueda_binaria.py::test_elemento_en_medio",
+            "test_busqueda_binaria.py::test_dos_elementos_segundo"
+        ]
+    },
+    "duration_by_test": {
+        "test_busqueda_binaria.py::test_elemento_en_inicio": 0.0001244720001523092,
+        "test_busqueda_binaria.py::test_elemento_en_medio": 0.000113831000362552,
+        "test_busqueda_binaria.py::test_elemento_al_final": 0.00011920099996132194,
+        "test_busqueda_binaria.py::test_elemento_no_encontrado": 0.0001105820001612301,
+        "test_busqueda_binaria.py::test_lista_un_elemento_encontrado": 0.00011078099987571477,
+        "test_busqueda_binaria.py::test_lista_un_elemento_no_encontrado": 0.0001419019999957527,
+        "test_busqueda_binaria.py::test_dos_elementos_primero": 0.00011086099993917742,
+        "test_busqueda_binaria.py::test_dos_elementos_segundo": 0.00011092200020357268
+    },
+    "stats_time": 0.370199752
+}

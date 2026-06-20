@@ -1,0 +1,23 @@
+{
+    "tests_by_mangled_function_name": {
+        "bubble_sort.x_bubble_sort": [
+            "test_bubble_sort.py::test_orden_inverso",
+            "test_bubble_sort.py::test_dos_elementos_desordenados",
+            "test_bubble_sort.py::test_ya_ordenada",
+            "test_bubble_sort.py::test_lista_vacia",
+            "test_bubble_sort.py::test_con_negativos",
+            "test_bubble_sort.py::test_un_elemento",
+            "test_bubble_sort.py::test_con_repetidos"
+        ]
+    },
+    "duration_by_test": {
+        "test_bubble_sort.py::test_lista_vacia": 0.0001446610001494264,
+        "test_bubble_sort.py::test_un_elemento": 0.0001238209999883111,
+        "test_bubble_sort.py::test_ya_ordenada": 0.00011769100001401966,
+        "test_bubble_sort.py::test_orden_inverso": 0.00011735099997167708,
+        "test_bubble_sort.py::test_con_repetidos": 0.0001170600000932609,
+        "test_bubble_sort.py::test_con_negativos": 0.00012188100004095759,
+        "test_bubble_sort.py::test_dos_elementos_desordenados": 0.0001351010000689712
+    },
+    "stats_time": 0.425377357
+}

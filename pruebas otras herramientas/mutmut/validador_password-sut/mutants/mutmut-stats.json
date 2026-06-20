@@ -1,0 +1,29 @@
+{
+    "tests_by_mangled_function_name": {
+        "validador_password.x_validar_password": [
+            "test_validador_password.py::test_password_valido",
+            "test_validador_password.py::test_password_exactamente_8",
+            "test_validador_password.py::test_sin_minuscula",
+            "test_validador_password_basico.py::test_password_muy_corto",
+            "test_validador_password.py::test_password_muy_corto",
+            "test_validador_password_basico.py::test_password_valido",
+            "test_validador_password.py::test_password_longitud_7",
+            "test_validador_password.py::test_sin_mayuscula",
+            "test_validador_password.py::test_sin_especial",
+            "test_validador_password.py::test_sin_digito"
+        ]
+    },
+    "duration_by_test": {
+        "test_validador_password.py::test_password_valido": 0.0001263109998035361,
+        "test_validador_password.py::test_password_exactamente_8": 0.00011405199984437786,
+        "test_validador_password.py::test_password_muy_corto": 0.00012318200015215552,
+        "test_validador_password.py::test_password_longitud_7": 0.00011200100016139913,
+        "test_validador_password.py::test_sin_mayuscula": 0.00011278100009803893,
+        "test_validador_password.py::test_sin_minuscula": 0.00011752199998227297,
+        "test_validador_password.py::test_sin_digito": 0.0001109610002458794,
+        "test_validador_password.py::test_sin_especial": 0.00011404099996070727,
+        "test_validador_password_basico.py::test_password_valido": 0.00014715199995407602,
+        "test_validador_password_basico.py::test_password_muy_corto": 0.00012146100016252603
+    },
+    "stats_time": 0.3759455399999999
+}

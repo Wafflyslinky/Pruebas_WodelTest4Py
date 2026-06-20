@@ -1,0 +1,45 @@
+/bubble_sort/aor_add/Output0|bubble_sort|C:/eclipse/runtime-EclipseApplication/bubble_sort-sut/bubble_sort.py|pytest=true|Different|false|1|1
+/bubble_sort/aor_add/Output1|bubble_sort|C:/eclipse/runtime-EclipseApplication/bubble_sort-sut/bubble_sort.py|pytest=true|Different|false|1|1
+/bubble_sort/aor_add/Output10|bubble_sort|C:/eclipse/runtime-EclipseApplication/bubble_sort-sut/bubble_sort.py|pytest=true|Different|false|1|1
+/bubble_sort/aor_add/Output11|bubble_sort|C:/eclipse/runtime-EclipseApplication/bubble_sort-sut/bubble_sort.py|pytest=true|Different|false|1|1
+/bubble_sort/aor_add/Output12|bubble_sort|C:/eclipse/runtime-EclipseApplication/bubble_sort-sut/bubble_sort.py|pytest=true|Different|false|1|1
+/bubble_sort/aor_add/Output13|bubble_sort|C:/eclipse/runtime-EclipseApplication/bubble_sort-sut/bubble_sort.py|pytest=true|Different|false|1|1
+/bubble_sort/aor_add/Output14|bubble_sort|C:/eclipse/runtime-EclipseApplication/bubble_sort-sut/bubble_sort.py|pytest=true|Different|false|1|1
+/bubble_sort/aor_add/Output15|bubble_sort|C:/eclipse/runtime-EclipseApplication/bubble_sort-sut/bubble_sort.py|pytest=true|Different|false|1|1
+/bubble_sort/aor_add/Output16|bubble_sort|C:/eclipse/runtime-EclipseApplication/bubble_sort-sut/bubble_sort.py|pytest=true|Different|false|1|1
+/bubble_sort/aor_add/Output17|bubble_sort|C:/eclipse/runtime-EclipseApplication/bubble_sort-sut/bubble_sort.py|pytest=true|Different|false|1|1
+/bubble_sort/aor_add/Output2|bubble_sort|C:/eclipse/runtime-EclipseApplication/bubble_sort-sut/bubble_sort.py|pytest=true|Different|false|1|1
+/bubble_sort/aor_add/Output3|bubble_sort|C:/eclipse/runtime-EclipseApplication/bubble_sort-sut/bubble_sort.py|pytest=true|Different|false|1|1
+/bubble_sort/aor_add/Output4|bubble_sort|C:/eclipse/runtime-EclipseApplication/bubble_sort-sut/bubble_sort.py|pytest=true|Different|false|1|1
+/bubble_sort/aor_add/Output5|bubble_sort|C:/eclipse/runtime-EclipseApplication/bubble_sort-sut/bubble_sort.py|pytest=true|Different|false|1|1
+/bubble_sort/aor_add/Output6|bubble_sort|C:/eclipse/runtime-EclipseApplication/bubble_sort-sut/bubble_sort.py|pytest=true|Different|false|1|1
+/bubble_sort/aor_add/Output7|bubble_sort|C:/eclipse/runtime-EclipseApplication/bubble_sort-sut/bubble_sort.py|pytest=true|Different|false|1|1
+/bubble_sort/aor_add/Output8|bubble_sort|C:/eclipse/runtime-EclipseApplication/bubble_sort-sut/bubble_sort.py|pytest=true|Different|false|1|1
+/bubble_sort/aor_add/Output9|bubble_sort|C:/eclipse/runtime-EclipseApplication/bubble_sort-sut/bubble_sort.py|pytest=true|Different|false|1|1
+/bubble_sort/aor_sub/Output0|bubble_sort|C:/eclipse/runtime-EclipseApplication/bubble_sort-sut/bubble_sort.py|pytest=true|Different|false|1|1
+/bubble_sort/aor_sub/Output1|bubble_sort|C:/eclipse/runtime-EclipseApplication/bubble_sort-sut/bubble_sort.py|pytest=true|Different|false|1|1
+/bubble_sort/aor_sub/Output10|bubble_sort|C:/eclipse/runtime-EclipseApplication/bubble_sort-sut/bubble_sort.py|pytest=true|Different|false|1|1
+/bubble_sort/aor_sub/Output11|bubble_sort|C:/eclipse/runtime-EclipseApplication/bubble_sort-sut/bubble_sort.py|pytest=true|Different|false|1|1
+/bubble_sort/aor_sub/Output12|bubble_sort|C:/eclipse/runtime-EclipseApplication/bubble_sort-sut/bubble_sort.py|pytest=true|Different|false|1|1
+/bubble_sort/aor_sub/Output13|bubble_sort|C:/eclipse/runtime-EclipseApplication/bubble_sort-sut/bubble_sort.py|pytest=true|Different|false|1|1
+/bubble_sort/aor_sub/Output14|bubble_sort|C:/eclipse/runtime-EclipseApplication/bubble_sort-sut/bubble_sort.py|pytest=true|Different|false|1|1
+/bubble_sort/aor_sub/Output15|bubble_sort|C:/eclipse/runtime-EclipseApplication/bubble_sort-sut/bubble_sort.py|pytest=true|Different|false|1|1
+/bubble_sort/aor_sub/Output16|bubble_sort|C:/eclipse/runtime-EclipseApplication/bubble_sort-sut/bubble_sort.py|pytest=true|Different|false|1|1
+/bubble_sort/aor_sub/Output17|bubble_sort|C:/eclipse/runtime-EclipseApplication/bubble_sort-sut/bubble_sort.py|pytest=true|Different|false|1|1
+/bubble_sort/aor_sub/Output2|bubble_sort|C:/eclipse/runtime-EclipseApplication/bubble_sort-sut/bubble_sort.py|pytest=true|Different|false|1|1
+/bubble_sort/aor_sub/Output3|bubble_sort|C:/eclipse/runtime-EclipseApplication/bubble_sort-sut/bubble_sort.py|pytest=true|Different|false|1|1
+/bubble_sort/aor_sub/Output4|bubble_sort|C:/eclipse/runtime-EclipseApplication/bubble_sort-sut/bubble_sort.py|pytest=true|Different|false|1|1
+/bubble_sort/aor_sub/Output5|bubble_sort|C:/eclipse/runtime-EclipseApplication/bubble_sort-sut/bubble_sort.py|pytest=true|Different|false|1|1
+/bubble_sort/aor_sub/Output6|bubble_sort|C:/eclipse/runtime-EclipseApplication/bubble_sort-sut/bubble_sort.py|pytest=true|Different|false|1|1
+/bubble_sort/aor_sub/Output7|bubble_sort|C:/eclipse/runtime-EclipseApplication/bubble_sort-sut/bubble_sort.py|pytest=true|Different|false|1|1
+/bubble_sort/aor_sub/Output8|bubble_sort|C:/eclipse/runtime-EclipseApplication/bubble_sort-sut/bubble_sort.py|pytest=true|Different|false|1|1
+/bubble_sort/aor_sub/Output9|bubble_sort|C:/eclipse/runtime-EclipseApplication/bubble_sort-sut/bubble_sort.py|pytest=true|Different|false|1|1
+/bubble_sort/bcr_break/Output0|bubble_sort|C:/eclipse/runtime-EclipseApplication/bubble_sort-sut/bubble_sort.py|test_lista_vacia=false:test_un_elemento=false:test_ya_ordenada=false:test_orden_inverso=false:test_con_repetidos=false:test_con_negativos=false:test_dos_elementos_desordenados=false|Equals; Equals; Equals; Equals; Equals; Equals; Equals|false; false; false; false; false; false; false|7|0
+/bubble_sort/ror_gt/Output0|bubble_sort|C:/eclipse/runtime-EclipseApplication/bubble_sort-sut/bubble_sort.py|test_lista_vacia=false:test_un_elemento=false:test_ya_ordenada=false:test_orden_inverso=false:test_con_repetidos=false:test_con_negativos=false:test_dos_elementos_desordenados=false|Equals; Equals; Equals; Equals; Equals; Equals; Equals|false; false; false; false; false; false; false|7|0
+/bubble_sort/ror_gt/Output1|bubble_sort|C:/eclipse/runtime-EclipseApplication/bubble_sort-sut/bubble_sort.py|test_lista_vacia=false:test_un_elemento=false:test_ya_ordenada=true:test_orden_inverso=true:test_con_repetidos=true:test_con_negativos=true:test_dos_elementos_desordenados=true|Equals; Equals; Different; Different; Different; Different; Different|false; false; false; false; false; false; false|7|5
+/bubble_sort/ror_gt/Output2|bubble_sort|C:/eclipse/runtime-EclipseApplication/bubble_sort-sut/bubble_sort.py|test_lista_vacia=false:test_un_elemento=false:test_ya_ordenada=true:test_orden_inverso=true:test_con_repetidos=true:test_con_negativos=true:test_dos_elementos_desordenados=true|Equals; Equals; Different; Different; Different; Different; Different|false; false; false; false; false; false; false|7|5
+/bubble_sort/ror_gt/Output3|bubble_sort|C:/eclipse/runtime-EclipseApplication/bubble_sort-sut/bubble_sort.py|test_lista_vacia=false:test_un_elemento=false:test_ya_ordenada=true:test_orden_inverso=true:test_con_repetidos=true:test_con_negativos=true:test_dos_elementos_desordenados=true|Equals; Equals; Different; Different; Different; Different; Different|false; false; false; false; false; false; false|7|5
+/bubble_sort/ror_gt/Output4|bubble_sort|C:/eclipse/runtime-EclipseApplication/bubble_sort-sut/bubble_sort.py|test_lista_vacia=false:test_un_elemento=false:test_ya_ordenada=true:test_orden_inverso=true:test_con_repetidos=true:test_con_negativos=true:test_dos_elementos_desordenados=true|Equals; Equals; Different; Different; Different; Different; Different|false; false; false; false; false; false; false|7|5
+/bubble_sort/uor_not/Output0|bubble_sort|C:/eclipse/runtime-EclipseApplication/bubble_sort-sut/bubble_sort.py|test_lista_vacia=false:test_un_elemento=false:test_ya_ordenada=false:test_orden_inverso=true:test_con_repetidos=true:test_con_negativos=true:test_dos_elementos_desordenados=false|Equals; Equals; Equals; Different; Different; Different; Equals|false; false; false; false; false; false; false|7|3
+/bubble_sort/uor_not/Output1|bubble_sort|C:/eclipse/runtime-EclipseApplication/bubble_sort-sut/bubble_sort.py|test_lista_vacia=false:test_un_elemento=false:test_ya_ordenada=false:test_orden_inverso=true:test_con_repetidos=true:test_con_negativos=true:test_dos_elementos_desordenados=false|Equals; Equals; Equals; Different; Different; Different; Equals|false; false; false; false; false; false; false|7|3
+/bubble_sort/uor_not/Output2|bubble_sort|C:/eclipse/runtime-EclipseApplication/bubble_sort-sut/bubble_sort.py|test_lista_vacia=false:test_un_elemento=false:test_ya_ordenada=false:test_orden_inverso=true:test_con_repetidos=true:test_con_negativos=true:test_dos_elementos_desordenados=false|Equals; Equals; Equals; Different; Different; Different; Equals|false; false; false; false; false; false; false|7|3

@@ -1,0 +1,282 @@
+(base) alvaro@alvaro-Aspire-A315-23:~/Descargas/pruebas otras herramientas/cosmic-ray/bubble_sort-sut$ cosmic-ray init cr_bubble.toml session_bubble.sqlite
+cosmic-ray exec cr_bubble.toml session_bubble.sqlite
+cr-report session_bubble.sqlite
+cr-rate session_bubble.sqlite
+[job-id] 9d8a45eebb394bcbb531506bbec8165b
+bubble_sort.py core/ReplaceBinaryOperator_Add_Sub 0
+worker outcome: normal, test outcome: killed
+[job-id] f6ffa82800fa46a9a9d7814275eebb16
+bubble_sort.py core/ReplaceBinaryOperator_Add_Sub 1
+worker outcome: normal, test outcome: killed
+[job-id] f494a68879084dcaabb5405ab388dbd7
+bubble_sort.py core/ReplaceBinaryOperator_Add_Sub 2
+worker outcome: normal, test outcome: killed
+[job-id] 9a93ec7e6702497b98c264c88b00d769
+bubble_sort.py core/ReplaceBinaryOperator_Add_Mul 0
+worker outcome: normal, test outcome: killed
+[job-id] 09e73d8cfc784379b5431ac0dfc8cf9b
+bubble_sort.py core/ReplaceBinaryOperator_Add_Mul 1
+worker outcome: normal, test outcome: killed
+[job-id] a5eccb42248d4730b4fe3d84a8b39ec8
+bubble_sort.py core/ReplaceBinaryOperator_Add_Mul 2
+worker outcome: normal, test outcome: killed
+[job-id] 2ab11ba50d2c4f03b71e68a72690966f
+bubble_sort.py core/ReplaceBinaryOperator_Add_Div 0
+worker outcome: normal, test outcome: killed
+[job-id] 9fe2ee0c683c42be8ceceb0eb0e86450
+bubble_sort.py core/ReplaceBinaryOperator_Add_Div 1
+worker outcome: normal, test outcome: killed
+[job-id] 9df8a38f3d1b4b22944d010a8235fcd4
+bubble_sort.py core/ReplaceBinaryOperator_Add_Div 2
+worker outcome: normal, test outcome: killed
+[job-id] 648e79f024b0444ebcc9c837c957e11c
+bubble_sort.py core/ReplaceBinaryOperator_Add_FloorDiv 0
+worker outcome: normal, test outcome: killed
+[job-id] c442b6d400914c3f9ee5ac264504f9d0
+bubble_sort.py core/ReplaceBinaryOperator_Add_FloorDiv 1
+worker outcome: normal, test outcome: killed
+[job-id] d850d18fb29d42bbbf7f27df82971ad8
+bubble_sort.py core/ReplaceBinaryOperator_Add_FloorDiv 2
+worker outcome: normal, test outcome: killed
+[job-id] eb07c85eba244f34b3d3a7b954d804c4
+bubble_sort.py core/ReplaceBinaryOperator_Add_Mod 0
+worker outcome: normal, test outcome: killed
+[job-id] 32148ef71eb2457fad000f5e68c6e96f
+bubble_sort.py core/ReplaceBinaryOperator_Add_Mod 1
+worker outcome: normal, test outcome: killed
+[job-id] af705019d5944aeba6e831d076c791ae
+bubble_sort.py core/ReplaceBinaryOperator_Add_Mod 2
+worker outcome: normal, test outcome: killed
+[job-id] 17a9c70e5e404e04844805c6709e782c
+bubble_sort.py core/ReplaceBinaryOperator_Add_Pow 0
+worker outcome: normal, test outcome: killed
+[job-id] 0ae4268cc9f84dc386adfe4098009e49
+bubble_sort.py core/ReplaceBinaryOperator_Add_Pow 1
+worker outcome: normal, test outcome: killed
+[job-id] a52ef37617d04d1bad8eb35daa74f945
+bubble_sort.py core/ReplaceBinaryOperator_Add_Pow 2
+worker outcome: normal, test outcome: killed
+[job-id] cc231313e0f74a4c9e3c4fed6abd9525
+bubble_sort.py core/ReplaceBinaryOperator_Add_RShift 0
+worker outcome: normal, test outcome: killed
+[job-id] 3a884235d5464d28943b59fbf9ec529c
+bubble_sort.py core/ReplaceBinaryOperator_Add_RShift 1
+worker outcome: normal, test outcome: killed
+[job-id] cc55d245016f42af8895f01beb68b61f
+bubble_sort.py core/ReplaceBinaryOperator_Add_RShift 2
+worker outcome: normal, test outcome: killed
+[job-id] 3cdbf39acbe04a788592901b848ad4a1
+bubble_sort.py core/ReplaceBinaryOperator_Add_LShift 0
+worker outcome: normal, test outcome: killed
+[job-id] 474d718278914c48a0d7b738dd5310cf
+bubble_sort.py core/ReplaceBinaryOperator_Add_LShift 1
+worker outcome: normal, test outcome: killed
+[job-id] eba5fa2ebf3e4b5bb689726ab0f8a0d0
+bubble_sort.py core/ReplaceBinaryOperator_Add_LShift 2
+worker outcome: normal, test outcome: killed
+[job-id] e6cb9c6787ff45ad9d27c50b25ac8a26
+bubble_sort.py core/ReplaceBinaryOperator_Add_BitOr 0
+worker outcome: normal, test outcome: killed
+[job-id] a5b5fa42bdad47749338b219e0a57cdb
+bubble_sort.py core/ReplaceBinaryOperator_Add_BitOr 1
+worker outcome: normal, test outcome: killed
+[job-id] 2f526e09041a4c9f841c2d7694e7641a
+bubble_sort.py core/ReplaceBinaryOperator_Add_BitOr 2
+worker outcome: normal, test outcome: killed
+[job-id] 4b95cb57d9fc4736a99f3fd993612781
+bubble_sort.py core/ReplaceBinaryOperator_Add_BitAnd 0
+worker outcome: normal, test outcome: killed
+[job-id] 246273e90205404aaddf874e2743e782
+bubble_sort.py core/ReplaceBinaryOperator_Add_BitAnd 1
+worker outcome: normal, test outcome: killed
+[job-id] f0e162971d3e458d88ecacc9c58bcdf3
+bubble_sort.py core/ReplaceBinaryOperator_Add_BitAnd 2
+worker outcome: normal, test outcome: killed
+[job-id] 40456724b494455dbf3a97b18364c91d
+bubble_sort.py core/ReplaceBinaryOperator_Add_BitXor 0
+worker outcome: normal, test outcome: killed
+[job-id] 0f98bf888d494e47a1bd6fdf310cf299
+bubble_sort.py core/ReplaceBinaryOperator_Add_BitXor 1
+worker outcome: normal, test outcome: killed
+[job-id] 1cb6c6f0916543599dad1fb543bcff3c
+bubble_sort.py core/ReplaceBinaryOperator_Add_BitXor 2
+worker outcome: normal, test outcome: killed
+[job-id] 385ef3145fbb4946857a394a2f96681a
+bubble_sort.py core/ReplaceBinaryOperator_Sub_Add 0
+worker outcome: normal, test outcome: survived
+[job-id] 695ded59380b470887a0023d726c19b8
+bubble_sort.py core/ReplaceBinaryOperator_Sub_Add 1
+worker outcome: normal, test outcome: killed
+[job-id] c788f6b785c14fa9aa1bf90d61351d4c
+bubble_sort.py core/ReplaceBinaryOperator_Sub_Add 2
+worker outcome: normal, test outcome: killed
+[job-id] 012f0eef10b84f4f9e782c0343fa83b3
+bubble_sort.py core/ReplaceBinaryOperator_Sub_Mul 0
+worker outcome: normal, test outcome: survived
+[job-id] 2ffa483b4d044869bcb42486ea8f972a
+bubble_sort.py core/ReplaceBinaryOperator_Sub_Mul 1
+worker outcome: normal, test outcome: killed
+[job-id] 7cc1c0f3a32a426badfd21f0799f533a
+bubble_sort.py core/ReplaceBinaryOperator_Sub_Mul 2
+worker outcome: normal, test outcome: killed
+[job-id] 68565b797c584f44a1f434dd3efaac10
+bubble_sort.py core/ReplaceBinaryOperator_Sub_Div 0
+worker outcome: normal, test outcome: killed
+[job-id] d07d21255f5d474bbe53deef7877f640
+bubble_sort.py core/ReplaceBinaryOperator_Sub_Div 1
+worker outcome: normal, test outcome: killed
+[job-id] 551671d56b684a8295038fedb869b2bb
+bubble_sort.py core/ReplaceBinaryOperator_Sub_Div 2
+worker outcome: normal, test outcome: killed
+[job-id] 794aaf5fe601479eb0c7492c647be602
+bubble_sort.py core/ReplaceBinaryOperator_Sub_FloorDiv 0
+worker outcome: normal, test outcome: survived
+[job-id] 77c859b665ed4f3393b3cabcbd6f7642
+bubble_sort.py core/ReplaceBinaryOperator_Sub_FloorDiv 1
+worker outcome: normal, test outcome: killed
+[job-id] 468ceec06e8e409c974778ed9174ca26
+bubble_sort.py core/ReplaceBinaryOperator_Sub_FloorDiv 2
+worker outcome: normal, test outcome: killed
+[job-id] b96df12386ce4ddda468935ecccaa8b7
+bubble_sort.py core/ReplaceBinaryOperator_Sub_Mod 0
+worker outcome: normal, test outcome: killed
+[job-id] eb15b2cd1e244a21bb62d79a680476e0
+bubble_sort.py core/ReplaceBinaryOperator_Sub_Mod 1
+worker outcome: normal, test outcome: killed
+[job-id] e6f95d3c98c34334bfdc0bfa7ae00973
+bubble_sort.py core/ReplaceBinaryOperator_Sub_Mod 2
+worker outcome: normal, test outcome: killed
+[job-id] f930e7c457c74a2d8daed3b7c6aa3f5e
+bubble_sort.py core/ReplaceBinaryOperator_Sub_Pow 0
+worker outcome: normal, test outcome: survived
+[job-id] 5c13b393211c488d9186fd4e6b3a6ccc
+bubble_sort.py core/ReplaceBinaryOperator_Sub_Pow 1
+worker outcome: normal, test outcome: killed
+[job-id] 569bf34890c34c41b9ea1fc96b8caefb
+bubble_sort.py core/ReplaceBinaryOperator_Sub_Pow 2
+worker outcome: normal, test outcome: killed
+[job-id] 52d10adbe1c94a6dae64cb5d85360ec1
+bubble_sort.py core/ReplaceBinaryOperator_Sub_RShift 0
+worker outcome: normal, test outcome: killed
+[job-id] 8d5e8bdffe914b5e8a3f565ab3b20826
+bubble_sort.py core/ReplaceBinaryOperator_Sub_RShift 1
+worker outcome: normal, test outcome: killed
+[job-id] 255dee7b9ba5423885d5f9fb21bd995d
+bubble_sort.py core/ReplaceBinaryOperator_Sub_RShift 2
+worker outcome: normal, test outcome: killed
+[job-id] e639d537a0de4be6a8189a4ea42172a1
+bubble_sort.py core/ReplaceBinaryOperator_Sub_LShift 0
+worker outcome: normal, test outcome: survived
+[job-id] 853faf5906ce4c1fac7d06597220550b
+bubble_sort.py core/ReplaceBinaryOperator_Sub_LShift 1
+worker outcome: normal, test outcome: killed
+[job-id] 9ee6d5d3480d4522bcf96997e5d884a0
+bubble_sort.py core/ReplaceBinaryOperator_Sub_LShift 2
+worker outcome: normal, test outcome: killed
+[job-id] 8199e6754c304ce986e68a594c22a050
+bubble_sort.py core/ReplaceBinaryOperator_Sub_BitOr 0
+worker outcome: normal, test outcome: survived
+[job-id] 7b66d67552d242a3af04ceac88f5dded
+bubble_sort.py core/ReplaceBinaryOperator_Sub_BitOr 1
+worker outcome: normal, test outcome: killed
+[job-id] f2d2518420db43eb886d73cf9ab7e6ce
+bubble_sort.py core/ReplaceBinaryOperator_Sub_BitOr 2
+worker outcome: normal, test outcome: killed
+[job-id] e2a78ed5904c4f1a90a184932d74b14e
+bubble_sort.py core/ReplaceBinaryOperator_Sub_BitAnd 0
+worker outcome: normal, test outcome: killed
+[job-id] f5f88992b48446bd8c2d5f62ae098a4b
+bubble_sort.py core/ReplaceBinaryOperator_Sub_BitAnd 1
+worker outcome: normal, test outcome: killed
+[job-id] 59dfacf8c4f249bd826d72e4a6a717e3
+bubble_sort.py core/ReplaceBinaryOperator_Sub_BitAnd 2
+worker outcome: normal, test outcome: killed
+[job-id] 043fc8f0dcf44b7eb87085961fe211f5
+bubble_sort.py core/ReplaceBinaryOperator_Sub_BitXor 0
+worker outcome: normal, test outcome: survived
+[job-id] 0575a2cb417f4e50bb1ab09943c58ca0
+bubble_sort.py core/ReplaceBinaryOperator_Sub_BitXor 1
+worker outcome: normal, test outcome: killed
+[job-id] 0cbe216e9088424c82c5438dba11bfed
+bubble_sort.py core/ReplaceBinaryOperator_Sub_BitXor 2
+worker outcome: normal, test outcome: killed
+[job-id] 24adcec54cb24209bb58d8e92d2160c2
+bubble_sort.py core/ReplaceComparisonOperator_Gt_Eq 0
+worker outcome: normal, test outcome: killed
+[job-id] b2d3c8112c3d4f03b16a628c5ce2bd07
+bubble_sort.py core/ReplaceComparisonOperator_Gt_NotEq 0
+worker outcome: normal, test outcome: killed
+[job-id] 6b46608149bd44d7a1cfe7e3b5337cad
+bubble_sort.py core/ReplaceComparisonOperator_Gt_Lt 0
+worker outcome: normal, test outcome: killed
+[job-id] d0d6fc3f19e941a89faf2435497bed1f
+bubble_sort.py core/ReplaceComparisonOperator_Gt_LtE 0
+worker outcome: normal, test outcome: killed
+[job-id] 650d78966df0443d883be36d0a3420da
+bubble_sort.py core/ReplaceComparisonOperator_Gt_GtE 0
+worker outcome: normal, test outcome: survived
+[job-id] de8b93ee32b54e539a9282403d819139
+bubble_sort.py core/ReplaceComparisonOperator_Gt_Is 0
+worker outcome: normal, test outcome: killed
+[job-id] a44545f1e2c84393827c7f6820ecbc21
+bubble_sort.py core/ReplaceComparisonOperator_Gt_IsNot 0
+worker outcome: normal, test outcome: killed
+[job-id] 3a96c7fa23f44a95982a90817deedf96
+bubble_sort.py core/ReplaceUnaryOperator_Delete_Not 0
+worker outcome: normal, test outcome: killed
+[job-id] c5f7b26b051e41cbae20c5d29ff21fd9
+bubble_sort.py core/AddNot 0
+worker outcome: normal, test outcome: killed
+[job-id] b611f0cd0a7e4957bc892bad5d3d87ac
+bubble_sort.py core/AddNot 1
+worker outcome: normal, test outcome: killed
+[job-id] a065c8260ff64e8eac8a9bb756ce20eb
+bubble_sort.py core/ReplaceTrueWithFalse 0
+worker outcome: normal, test outcome: killed
+[job-id] 2247e40cf305454a8a36f0f9d8f8836b
+bubble_sort.py core/ReplaceFalseWithTrue 0
+worker outcome: normal, test outcome: survived
+[job-id] e2b10bf8e99442f9b8038ac27398ace2
+bubble_sort.py core/ReplaceBreakWithContinue 0
+worker outcome: normal, test outcome: survived
+[job-id] ba3d68daecd6447ca2010c584eb62445
+bubble_sort.py core/NumberReplacer 0
+worker outcome: normal, test outcome: killed
+[job-id] 38935c7b85324930998f69d64db8c168
+bubble_sort.py core/NumberReplacer 1
+worker outcome: normal, test outcome: survived
+[job-id] c67fd93a7bea4076b2ed5186fb7b7d01
+bubble_sort.py core/NumberReplacer 2
+worker outcome: normal, test outcome: killed
+[job-id] 57d5b6959bf94a37b27f921cc2fc79f9
+bubble_sort.py core/NumberReplacer 3
+worker outcome: normal, test outcome: killed
+[job-id] ce839b93a8a14cac8d4263a190177418
+bubble_sort.py core/NumberReplacer 4
+worker outcome: normal, test outcome: killed
+[job-id] aa22f8ac917349a0a8028fe5493f05fc
+bubble_sort.py core/NumberReplacer 5
+worker outcome: normal, test outcome: killed
+[job-id] 11bcb4b25ae9496083cf50f1819933b8
+bubble_sort.py core/NumberReplacer 6
+worker outcome: normal, test outcome: killed
+[job-id] 7f3ffd2083064bc3a27d35d80e79d826
+bubble_sort.py core/NumberReplacer 7
+worker outcome: normal, test outcome: killed
+[job-id] 6d02828323d44a978b8c327f74d635d3
+bubble_sort.py core/NumberReplacer 8
+worker outcome: normal, test outcome: killed
+[job-id] f5d98a7e7c40404fb44d59c29c755b13
+bubble_sort.py core/NumberReplacer 9
+worker outcome: normal, test outcome: killed
+[job-id] 254e8a93f24d4938bfcd9c2c29e8ab94
+bubble_sort.py core/ZeroIterationForLoop 0
+worker outcome: normal, test outcome: killed
+[job-id] 0205f9216da54499a3a85795e3dbec37
+bubble_sort.py core/ZeroIterationForLoop 1
+worker outcome: normal, test outcome: killed
+total jobs: 91
+complete: 91 (100.00%)
+surviving mutants: 11 (12.09%)
+12.09
+

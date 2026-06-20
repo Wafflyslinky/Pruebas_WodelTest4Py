@@ -1,0 +1,1892 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" /><link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css" integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T" crossorigin="anonymous" /><title>Cosmic Ray Report</title></head><body><div class="container"><h1><p class="text-dark">Cosmic Ray Report</p></h1></div><div class="container"><div class="mb-1" id="summary_info___accordion"><div class="card"><a data-toggle="collapse" data-target="#summary_info___collapse_1" aria-expanded="true" aria-controls="summary_info___collapse_1" href="#"><div class="card-header" id="summary_info___heading_1"><button class="btn btn-outline-dark"><h4 class="m-0">Summary info</h4></button></div></a><div aria-labelledby="summary_info___heading_1" data-parent="#summary_info___accordion" class="collapse show" id="summary_info___collapse_1"><div class="card-body"><p>Date time: 19/06/2026 01:37:46</p><p>Total jobs: 94</p><p>Complete: 94 (100.00%)</p><p>Surviving mutants: 10 (10.64%)</p></div></div></div></div><div class="mb-1" id="job_list___accordion"><div class="card"><a data-toggle="collapse" data-target="#job_list___collapse_1" aria-expanded="false" aria-controls="job_list___collapse_1" href="#"><div class="card-header" id="job_list___heading_1"><button class="btn btn-outline-dark"><h4 class="m-0">Job list</h4></button></div></a><div aria-labelledby="job_list___heading_1" data-parent="#job_list___accordion" class="collapse" id="job_list___collapse_1"><div class="card-body"><div class="text-right mb-1"><div class="mx-1" id="job_item_expand_all"><a href="#" onclick="$('div.job_list___sub_multi_collapse').collapse('show');"><button class="btn btn-outline-dark"><span>Expand All</span></button></a></div><div class="mx-1" id="job_item_collapse_all"><a href="#" onclick="$('div.job_list___sub_multi_collapse').collapse('hide');"><button class="btn btn-outline-dark"><span>Collapse All</span></button></a></div></div><div class="mb-1" id="job_list___sub_accordion_1"><div class="card"><a data-toggle="collapse" data-target="#job_list___sub_collapse_1_1" aria-expanded="false" aria-controls="job_list___sub_collapse_1_1" href="#" class="job_list___sub_multi_heading"><div role="alert" class="card-header alert-success" id="job_list___sub_heading_1_1"><button class="btn btn-outline-success"><span class="job_id">1 : Job ID e8d870d6581d413882320b441f134ad8</span></button></div></a><div aria-labelledby="job_list___sub_heading_1_1" data-parent="#job_list___sub_accordion_1" class="collapse job_list___sub_multi_collapse" id="job_list___sub_collapse_1_1"><div class="card-body"><div class="work-item"><div class="alert alert-success test-outcome" role="alert"><p>worker outcome: normal</p><p>test outcome: killed</p></div></div><pre class="location"><a href="pycharm://open?file=busqueda_binaria.py&amp;line=5" class="text-secondary"><button class="btn btn-outline-dark">busqueda_binaria.py, start pos: (5, 27), end pos: (5, 28)</button></a></pre><pre>operator: core/ReplaceBinaryOperator_Add_Sub, occurrence: 0, definition_name: busqueda_binaria</pre><div class="alert alert-secondary"><pre class="diff">--- mutation diff ---
+--- abusqueda_binaria.py
++++ bbusqueda_binaria.py
+@@ -2,7 +2,7 @@
+     izquierda = 0
+     derecha = len(lista) - 1
+     while izquierda &lt;= derecha:
+-        medio = (izquierda + derecha) // 2
++        medio = (izquierda - derecha) // 2
+         if lista[medio] == objetivo:
+             return medio
+         elif lista[medio] &lt; objetivo:</pre></div><div class="alert alert-secondary"><pre class="diff">F
+=================================== FAILURES ===================================
+___________________________ test_elemento_en_inicio ____________________________
+
+    def test_elemento_en_inicio():
+&gt;       assert busqueda_binaria([1, 3, 5, 7, 9], 1) == 0
+E       assert -1 == 0
+E        +  where -1 = busqueda_binaria([1, 3, 5, 7, 9], 1)
+
+test_busqueda_binaria.py:4: AssertionError
+=========================== short test summary info ============================
+FAILED test_busqueda_binaria.py::test_elemento_en_inicio - assert -1 == 0
+!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!
+1 failed in 0.04s
+</pre></div></div></div></div></div><div class="mb-1" id="job_list___sub_accordion_2"><div class="card"><a data-toggle="collapse" data-target="#job_list___sub_collapse_2_1" aria-expanded="false" aria-controls="job_list___sub_collapse_2_1" href="#" class="job_list___sub_multi_heading"><div role="alert" class="card-header alert-success" id="job_list___sub_heading_2_1"><button class="btn btn-outline-success"><span class="job_id">2 : Job ID 18b1afadc4c64c8d823fc6e4ee343786</span></button></div></a><div aria-labelledby="job_list___sub_heading_2_1" data-parent="#job_list___sub_accordion_2" class="collapse job_list___sub_multi_collapse" id="job_list___sub_collapse_2_1"><div class="card-body"><div class="work-item"><div class="alert alert-success test-outcome" role="alert"><p>worker outcome: normal</p><p>test outcome: killed</p></div></div><pre class="location"><a href="pycharm://open?file=busqueda_binaria.py&amp;line=9" class="text-secondary"><button class="btn btn-outline-dark">busqueda_binaria.py, start pos: (9, 30), end pos: (9, 31)</button></a></pre><pre>operator: core/ReplaceBinaryOperator_Add_Sub, occurrence: 1, definition_name: busqueda_binaria</pre><div class="alert alert-secondary"><pre class="diff">--- mutation diff ---
+--- abusqueda_binaria.py
++++ bbusqueda_binaria.py
+@@ -6,7 +6,7 @@
+         if lista[medio] == objetivo:
+             return medio
+         elif lista[medio] &lt; objetivo:
+-            izquierda = medio + 1
++            izquierda = medio - 1
+         else:
+             derecha = medio - 1
+     return -1</pre></div><div class="alert alert-secondary"><pre class="diff">timeout</pre></div></div></div></div></div><div class="mb-1" id="job_list___sub_accordion_3"><div class="card"><a data-toggle="collapse" data-target="#job_list___sub_collapse_3_1" aria-expanded="false" aria-controls="job_list___sub_collapse_3_1" href="#" class="job_list___sub_multi_heading"><div role="alert" class="card-header alert-success" id="job_list___sub_heading_3_1"><button class="btn btn-outline-success"><span class="job_id">3 : Job ID df6f191eb2cc4cbfb00d5e3a0588e77b</span></button></div></a><div aria-labelledby="job_list___sub_heading_3_1" data-parent="#job_list___sub_accordion_3" class="collapse job_list___sub_multi_collapse" id="job_list___sub_collapse_3_1"><div class="card-body"><div class="work-item"><div class="alert alert-success test-outcome" role="alert"><p>worker outcome: normal</p><p>test outcome: killed</p></div></div><pre class="location"><a href="pycharm://open?file=busqueda_binaria.py&amp;line=5" class="text-secondary"><button class="btn btn-outline-dark">busqueda_binaria.py, start pos: (5, 27), end pos: (5, 28)</button></a></pre><pre>operator: core/ReplaceBinaryOperator_Add_Mul, occurrence: 0, definition_name: busqueda_binaria</pre><div class="alert alert-secondary"><pre class="diff">--- mutation diff ---
+--- abusqueda_binaria.py
++++ bbusqueda_binaria.py
+@@ -2,7 +2,7 @@
+     izquierda = 0
+     derecha = len(lista) - 1
+     while izquierda &lt;= derecha:
+-        medio = (izquierda + derecha) // 2
++        medio = (izquierda * derecha) // 2
+         if lista[medio] == objetivo:
+             return medio
+         elif lista[medio] &lt; objetivo:</pre></div><div class="alert alert-secondary"><pre class="diff">..F
+=================================== FAILURES ===================================
+____________________________ test_elemento_al_final ____________________________
+
+    def test_elemento_al_final():
+&gt;       assert busqueda_binaria([1, 3, 5, 7, 9], 9) == 4
+
+test_busqueda_binaria.py:10: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+lista = [1, 3, 5, 7, 9], objetivo = 9
+
+    def busqueda_binaria(lista, objetivo):
+        izquierda = 0
+        derecha = len(lista) - 1
+        while izquierda &lt;= derecha:
+            medio = (izquierda * derecha) // 2
+&gt;           if lista[medio] == objetivo:
+E           IndexError: list index out of range
+
+busqueda_binaria.py:6: IndexError
+=========================== short test summary info ============================
+FAILED test_busqueda_binaria.py::test_elemento_al_final - IndexError: list in...
+!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!
+1 failed, 2 passed in 0.04s
+</pre></div></div></div></div></div><div class="mb-1" id="job_list___sub_accordion_4"><div class="card"><a data-toggle="collapse" data-target="#job_list___sub_collapse_4_1" aria-expanded="false" aria-controls="job_list___sub_collapse_4_1" href="#" class="job_list___sub_multi_heading"><div role="alert" class="card-header alert-success" id="job_list___sub_heading_4_1"><button class="btn btn-outline-success"><span class="job_id">4 : Job ID 9b300080f46c4af6b1998619da17f00b</span></button></div></a><div aria-labelledby="job_list___sub_heading_4_1" data-parent="#job_list___sub_accordion_4" class="collapse job_list___sub_multi_collapse" id="job_list___sub_collapse_4_1"><div class="card-body"><div class="work-item"><div class="alert alert-success test-outcome" role="alert"><p>worker outcome: normal</p><p>test outcome: killed</p></div></div><pre class="location"><a href="pycharm://open?file=busqueda_binaria.py&amp;line=9" class="text-secondary"><button class="btn btn-outline-dark">busqueda_binaria.py, start pos: (9, 30), end pos: (9, 31)</button></a></pre><pre>operator: core/ReplaceBinaryOperator_Add_Mul, occurrence: 1, definition_name: busqueda_binaria</pre><div class="alert alert-secondary"><pre class="diff">--- mutation diff ---
+--- abusqueda_binaria.py
++++ bbusqueda_binaria.py
+@@ -6,7 +6,7 @@
+         if lista[medio] == objetivo:
+             return medio
+         elif lista[medio] &lt; objetivo:
+-            izquierda = medio + 1
++            izquierda = medio * 1
+         else:
+             derecha = medio - 1
+     return -1</pre></div><div class="alert alert-secondary"><pre class="diff">timeout</pre></div></div></div></div></div><div class="mb-1" id="job_list___sub_accordion_5"><div class="card"><a data-toggle="collapse" data-target="#job_list___sub_collapse_5_1" aria-expanded="false" aria-controls="job_list___sub_collapse_5_1" href="#" class="job_list___sub_multi_heading"><div role="alert" class="card-header alert-success" id="job_list___sub_heading_5_1"><button class="btn btn-outline-success"><span class="job_id">5 : Job ID 7c358bb6dda84100b37f6361e7e10e24</span></button></div></a><div aria-labelledby="job_list___sub_heading_5_1" data-parent="#job_list___sub_accordion_5" class="collapse job_list___sub_multi_collapse" id="job_list___sub_collapse_5_1"><div class="card-body"><div class="work-item"><div class="alert alert-success test-outcome" role="alert"><p>worker outcome: normal</p><p>test outcome: killed</p></div></div><pre class="location"><a href="pycharm://open?file=busqueda_binaria.py&amp;line=5" class="text-secondary"><button class="btn btn-outline-dark">busqueda_binaria.py, start pos: (5, 27), end pos: (5, 28)</button></a></pre><pre>operator: core/ReplaceBinaryOperator_Add_Div, occurrence: 0, definition_name: busqueda_binaria</pre><div class="alert alert-secondary"><pre class="diff">--- mutation diff ---
+--- abusqueda_binaria.py
++++ bbusqueda_binaria.py
+@@ -2,7 +2,7 @@
+     izquierda = 0
+     derecha = len(lista) - 1
+     while izquierda &lt;= derecha:
+-        medio = (izquierda + derecha) // 2
++        medio = (izquierda / derecha) // 2
+         if lista[medio] == objetivo:
+             return medio
+         elif lista[medio] &lt; objetivo:</pre></div><div class="alert alert-secondary"><pre class="diff">F
+=================================== FAILURES ===================================
+___________________________ test_elemento_en_inicio ____________________________
+
+    def test_elemento_en_inicio():
+&gt;       assert busqueda_binaria([1, 3, 5, 7, 9], 1) == 0
+
+test_busqueda_binaria.py:4: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+lista = [1, 3, 5, 7, 9], objetivo = 1
+
+    def busqueda_binaria(lista, objetivo):
+        izquierda = 0
+        derecha = len(lista) - 1
+        while izquierda &lt;= derecha:
+            medio = (izquierda / derecha) // 2
+&gt;           if lista[medio] == objetivo:
+E           TypeError: list indices must be integers or slices, not float
+
+busqueda_binaria.py:6: TypeError
+=========================== short test summary info ============================
+FAILED test_busqueda_binaria.py::test_elemento_en_inicio - TypeError: list in...
+!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!
+1 failed in 0.04s
+</pre></div></div></div></div></div><div class="mb-1" id="job_list___sub_accordion_6"><div class="card"><a data-toggle="collapse" data-target="#job_list___sub_collapse_6_1" aria-expanded="false" aria-controls="job_list___sub_collapse_6_1" href="#" class="job_list___sub_multi_heading"><div role="alert" class="card-header alert-success" id="job_list___sub_heading_6_1"><button class="btn btn-outline-success"><span class="job_id">6 : Job ID 4d057e8b83d94cd3bcd9d90c464b6e28</span></button></div></a><div aria-labelledby="job_list___sub_heading_6_1" data-parent="#job_list___sub_accordion_6" class="collapse job_list___sub_multi_collapse" id="job_list___sub_collapse_6_1"><div class="card-body"><div class="work-item"><div class="alert alert-success test-outcome" role="alert"><p>worker outcome: normal</p><p>test outcome: killed</p></div></div><pre class="location"><a href="pycharm://open?file=busqueda_binaria.py&amp;line=9" class="text-secondary"><button class="btn btn-outline-dark">busqueda_binaria.py, start pos: (9, 30), end pos: (9, 31)</button></a></pre><pre>operator: core/ReplaceBinaryOperator_Add_Div, occurrence: 1, definition_name: busqueda_binaria</pre><div class="alert alert-secondary"><pre class="diff">--- mutation diff ---
+--- abusqueda_binaria.py
++++ bbusqueda_binaria.py
+@@ -6,7 +6,7 @@
+         if lista[medio] == objetivo:
+             return medio
+         elif lista[medio] &lt; objetivo:
+-            izquierda = medio + 1
++            izquierda = medio / 1
+         else:
+             derecha = medio - 1
+     return -1</pre></div><div class="alert alert-secondary"><pre class="diff">..F
+=================================== FAILURES ===================================
+____________________________ test_elemento_al_final ____________________________
+
+    def test_elemento_al_final():
+&gt;       assert busqueda_binaria([1, 3, 5, 7, 9], 9) == 4
+
+test_busqueda_binaria.py:10: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+lista = [1, 3, 5, 7, 9], objetivo = 9
+
+    def busqueda_binaria(lista, objetivo):
+        izquierda = 0
+        derecha = len(lista) - 1
+        while izquierda &lt;= derecha:
+            medio = (izquierda + derecha) // 2
+&gt;           if lista[medio] == objetivo:
+E           TypeError: list indices must be integers or slices, not float
+
+busqueda_binaria.py:6: TypeError
+=========================== short test summary info ============================
+FAILED test_busqueda_binaria.py::test_elemento_al_final - TypeError: list ind...
+!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!
+1 failed, 2 passed in 0.05s
+</pre></div></div></div></div></div><div class="mb-1" id="job_list___sub_accordion_7"><div class="card"><a data-toggle="collapse" data-target="#job_list___sub_collapse_7_1" aria-expanded="false" aria-controls="job_list___sub_collapse_7_1" href="#" class="job_list___sub_multi_heading"><div role="alert" class="card-header alert-success" id="job_list___sub_heading_7_1"><button class="btn btn-outline-success"><span class="job_id">7 : Job ID 9df343d6ddf84d609bcb721d8e4d10c3</span></button></div></a><div aria-labelledby="job_list___sub_heading_7_1" data-parent="#job_list___sub_accordion_7" class="collapse job_list___sub_multi_collapse" id="job_list___sub_collapse_7_1"><div class="card-body"><div class="work-item"><div class="alert alert-success test-outcome" role="alert"><p>worker outcome: normal</p><p>test outcome: killed</p></div></div><pre class="location"><a href="pycharm://open?file=busqueda_binaria.py&amp;line=5" class="text-secondary"><button class="btn btn-outline-dark">busqueda_binaria.py, start pos: (5, 27), end pos: (5, 28)</button></a></pre><pre>operator: core/ReplaceBinaryOperator_Add_FloorDiv, occurrence: 0, definition_name: busqueda_binaria</pre><div class="alert alert-secondary"><pre class="diff">--- mutation diff ---
+--- abusqueda_binaria.py
++++ bbusqueda_binaria.py
+@@ -2,7 +2,7 @@
+     izquierda = 0
+     derecha = len(lista) - 1
+     while izquierda &lt;= derecha:
+-        medio = (izquierda + derecha) // 2
++        medio = (izquierda // derecha) // 2
+         if lista[medio] == objetivo:
+             return medio
+         elif lista[medio] &lt; objetivo:</pre></div><div class="alert alert-secondary"><pre class="diff">timeout</pre></div></div></div></div></div><div class="mb-1" id="job_list___sub_accordion_8"><div class="card"><a data-toggle="collapse" data-target="#job_list___sub_collapse_8_1" aria-expanded="false" aria-controls="job_list___sub_collapse_8_1" href="#" class="job_list___sub_multi_heading"><div role="alert" class="card-header alert-success" id="job_list___sub_heading_8_1"><button class="btn btn-outline-success"><span class="job_id">8 : Job ID efc36f8f734443438e2850eb697bf5ab</span></button></div></a><div aria-labelledby="job_list___sub_heading_8_1" data-parent="#job_list___sub_accordion_8" class="collapse job_list___sub_multi_collapse" id="job_list___sub_collapse_8_1"><div class="card-body"><div class="work-item"><div class="alert alert-success test-outcome" role="alert"><p>worker outcome: normal</p><p>test outcome: killed</p></div></div><pre class="location"><a href="pycharm://open?file=busqueda_binaria.py&amp;line=9" class="text-secondary"><button class="btn btn-outline-dark">busqueda_binaria.py, start pos: (9, 30), end pos: (9, 31)</button></a></pre><pre>operator: core/ReplaceBinaryOperator_Add_FloorDiv, occurrence: 1, definition_name: busqueda_binaria</pre><div class="alert alert-secondary"><pre class="diff">--- mutation diff ---
+--- abusqueda_binaria.py
++++ bbusqueda_binaria.py
+@@ -6,7 +6,7 @@
+         if lista[medio] == objetivo:
+             return medio
+         elif lista[medio] &lt; objetivo:
+-            izquierda = medio + 1
++            izquierda = medio // 1
+         else:
+             derecha = medio - 1
+     return -1</pre></div><div class="alert alert-secondary"><pre class="diff">timeout</pre></div></div></div></div></div><div class="mb-1" id="job_list___sub_accordion_9"><div class="card"><a data-toggle="collapse" data-target="#job_list___sub_collapse_9_1" aria-expanded="false" aria-controls="job_list___sub_collapse_9_1" href="#" class="job_list___sub_multi_heading"><div role="alert" class="card-header alert-success" id="job_list___sub_heading_9_1"><button class="btn btn-outline-success"><span class="job_id">9 : Job ID 705430fd65c744db9b4baa533d7bb66a</span></button></div></a><div aria-labelledby="job_list___sub_heading_9_1" data-parent="#job_list___sub_accordion_9" class="collapse job_list___sub_multi_collapse" id="job_list___sub_collapse_9_1"><div class="card-body"><div class="work-item"><div class="alert alert-success test-outcome" role="alert"><p>worker outcome: normal</p><p>test outcome: killed</p></div></div><pre class="location"><a href="pycharm://open?file=busqueda_binaria.py&amp;line=5" class="text-secondary"><button class="btn btn-outline-dark">busqueda_binaria.py, start pos: (5, 27), end pos: (5, 28)</button></a></pre><pre>operator: core/ReplaceBinaryOperator_Add_Mod, occurrence: 0, definition_name: busqueda_binaria</pre><div class="alert alert-secondary"><pre class="diff">--- mutation diff ---
+--- abusqueda_binaria.py
++++ bbusqueda_binaria.py
+@@ -2,7 +2,7 @@
+     izquierda = 0
+     derecha = len(lista) - 1
+     while izquierda &lt;= derecha:
+-        medio = (izquierda + derecha) // 2
++        medio = (izquierda % derecha) // 2
+         if lista[medio] == objetivo:
+             return medio
+         elif lista[medio] &lt; objetivo:</pre></div><div class="alert alert-secondary"><pre class="diff">timeout</pre></div></div></div></div></div><div class="mb-1" id="job_list___sub_accordion_10"><div class="card"><a data-toggle="collapse" data-target="#job_list___sub_collapse_10_1" aria-expanded="false" aria-controls="job_list___sub_collapse_10_1" href="#" class="job_list___sub_multi_heading"><div role="alert" class="card-header alert-success" id="job_list___sub_heading_10_1"><button class="btn btn-outline-success"><span class="job_id">10 : Job ID aa7c0adfe04049e491dffcf7ce826b0b</span></button></div></a><div aria-labelledby="job_list___sub_heading_10_1" data-parent="#job_list___sub_accordion_10" class="collapse job_list___sub_multi_collapse" id="job_list___sub_collapse_10_1"><div class="card-body"><div class="work-item"><div class="alert alert-success test-outcome" role="alert"><p>worker outcome: normal</p><p>test outcome: killed</p></div></div><pre class="location"><a href="pycharm://open?file=busqueda_binaria.py&amp;line=9" class="text-secondary"><button class="btn btn-outline-dark">busqueda_binaria.py, start pos: (9, 30), end pos: (9, 31)</button></a></pre><pre>operator: core/ReplaceBinaryOperator_Add_Mod, occurrence: 1, definition_name: busqueda_binaria</pre><div class="alert alert-secondary"><pre class="diff">--- mutation diff ---
+--- abusqueda_binaria.py
++++ bbusqueda_binaria.py
+@@ -6,7 +6,7 @@
+         if lista[medio] == objetivo:
+             return medio
+         elif lista[medio] &lt; objetivo:
+-            izquierda = medio + 1
++            izquierda = medio % 1
+         else:
+             derecha = medio - 1
+     return -1</pre></div><div class="alert alert-secondary"><pre class="diff">timeout</pre></div></div></div></div></div><div class="mb-1" id="job_list___sub_accordion_11"><div class="card"><a data-toggle="collapse" data-target="#job_list___sub_collapse_11_1" aria-expanded="false" aria-controls="job_list___sub_collapse_11_1" href="#" class="job_list___sub_multi_heading"><div role="alert" class="card-header alert-success" id="job_list___sub_heading_11_1"><button class="btn btn-outline-success"><span class="job_id">11 : Job ID 8e0753dedc5a4eb484fa4d0a2725bd7d</span></button></div></a><div aria-labelledby="job_list___sub_heading_11_1" data-parent="#job_list___sub_accordion_11" class="collapse job_list___sub_multi_collapse" id="job_list___sub_collapse_11_1"><div class="card-body"><div class="work-item"><div class="alert alert-success test-outcome" role="alert"><p>worker outcome: normal</p><p>test outcome: killed</p></div></div><pre class="location"><a href="pycharm://open?file=busqueda_binaria.py&amp;line=5" class="text-secondary"><button class="btn btn-outline-dark">busqueda_binaria.py, start pos: (5, 27), end pos: (5, 28)</button></a></pre><pre>operator: core/ReplaceBinaryOperator_Add_Pow, occurrence: 0, definition_name: busqueda_binaria</pre><div class="alert alert-secondary"><pre class="diff">--- mutation diff ---
+--- abusqueda_binaria.py
++++ bbusqueda_binaria.py
+@@ -2,7 +2,7 @@
+     izquierda = 0
+     derecha = len(lista) - 1
+     while izquierda &lt;= derecha:
+-        medio = (izquierda + derecha) // 2
++        medio = (izquierda ** derecha) // 2
+         if lista[medio] == objetivo:
+             return medio
+         elif lista[medio] &lt; objetivo:</pre></div><div class="alert alert-secondary"><pre class="diff">timeout</pre></div></div></div></div></div><div class="mb-1" id="job_list___sub_accordion_12"><div class="card"><a data-toggle="collapse" data-target="#job_list___sub_collapse_12_1" aria-expanded="false" aria-controls="job_list___sub_collapse_12_1" href="#" class="job_list___sub_multi_heading"><div role="alert" class="card-header alert-success" id="job_list___sub_heading_12_1"><button class="btn btn-outline-success"><span class="job_id">12 : Job ID d2a93d23dc1a49ab86a45e2badfe1357</span></button></div></a><div aria-labelledby="job_list___sub_heading_12_1" data-parent="#job_list___sub_accordion_12" class="collapse job_list___sub_multi_collapse" id="job_list___sub_collapse_12_1"><div class="card-body"><div class="work-item"><div class="alert alert-success test-outcome" role="alert"><p>worker outcome: normal</p><p>test outcome: killed</p></div></div><pre class="location"><a href="pycharm://open?file=busqueda_binaria.py&amp;line=9" class="text-secondary"><button class="btn btn-outline-dark">busqueda_binaria.py, start pos: (9, 30), end pos: (9, 31)</button></a></pre><pre>operator: core/ReplaceBinaryOperator_Add_Pow, occurrence: 1, definition_name: busqueda_binaria</pre><div class="alert alert-secondary"><pre class="diff">--- mutation diff ---
+--- abusqueda_binaria.py
++++ bbusqueda_binaria.py
+@@ -6,7 +6,7 @@
+         if lista[medio] == objetivo:
+             return medio
+         elif lista[medio] &lt; objetivo:
+-            izquierda = medio + 1
++            izquierda = medio ** 1
+         else:
+             derecha = medio - 1
+     return -1</pre></div><div class="alert alert-secondary"><pre class="diff">timeout</pre></div></div></div></div></div><div class="mb-1" id="job_list___sub_accordion_13"><div class="card"><a data-toggle="collapse" data-target="#job_list___sub_collapse_13_1" aria-expanded="false" aria-controls="job_list___sub_collapse_13_1" href="#" class="job_list___sub_multi_heading"><div role="alert" class="card-header alert-success" id="job_list___sub_heading_13_1"><button class="btn btn-outline-success"><span class="job_id">13 : Job ID b6041ba25d9143e4872e41d400f0fb3b</span></button></div></a><div aria-labelledby="job_list___sub_heading_13_1" data-parent="#job_list___sub_accordion_13" class="collapse job_list___sub_multi_collapse" id="job_list___sub_collapse_13_1"><div class="card-body"><div class="work-item"><div class="alert alert-success test-outcome" role="alert"><p>worker outcome: normal</p><p>test outcome: killed</p></div></div><pre class="location"><a href="pycharm://open?file=busqueda_binaria.py&amp;line=5" class="text-secondary"><button class="btn btn-outline-dark">busqueda_binaria.py, start pos: (5, 27), end pos: (5, 28)</button></a></pre><pre>operator: core/ReplaceBinaryOperator_Add_RShift, occurrence: 0, definition_name: busqueda_binaria</pre><div class="alert alert-secondary"><pre class="diff">--- mutation diff ---
+--- abusqueda_binaria.py
++++ bbusqueda_binaria.py
+@@ -2,7 +2,7 @@
+     izquierda = 0
+     derecha = len(lista) - 1
+     while izquierda &lt;= derecha:
+-        medio = (izquierda + derecha) // 2
++        medio = (izquierda &gt;&gt; derecha) // 2
+         if lista[medio] == objetivo:
+             return medio
+         elif lista[medio] &lt; objetivo:</pre></div><div class="alert alert-secondary"><pre class="diff">timeout</pre></div></div></div></div></div><div class="mb-1" id="job_list___sub_accordion_14"><div class="card"><a data-toggle="collapse" data-target="#job_list___sub_collapse_14_1" aria-expanded="false" aria-controls="job_list___sub_collapse_14_1" href="#" class="job_list___sub_multi_heading"><div role="alert" class="card-header alert-success" id="job_list___sub_heading_14_1"><button class="btn btn-outline-success"><span class="job_id">14 : Job ID 624ae8715bac491b80de5333837d6b0e</span></button></div></a><div aria-labelledby="job_list___sub_heading_14_1" data-parent="#job_list___sub_accordion_14" class="collapse job_list___sub_multi_collapse" id="job_list___sub_collapse_14_1"><div class="card-body"><div class="work-item"><div class="alert alert-success test-outcome" role="alert"><p>worker outcome: normal</p><p>test outcome: killed</p></div></div><pre class="location"><a href="pycharm://open?file=busqueda_binaria.py&amp;line=9" class="text-secondary"><button class="btn btn-outline-dark">busqueda_binaria.py, start pos: (9, 30), end pos: (9, 31)</button></a></pre><pre>operator: core/ReplaceBinaryOperator_Add_RShift, occurrence: 1, definition_name: busqueda_binaria</pre><div class="alert alert-secondary"><pre class="diff">--- mutation diff ---
+--- abusqueda_binaria.py
++++ bbusqueda_binaria.py
+@@ -6,7 +6,7 @@
+         if lista[medio] == objetivo:
+             return medio
+         elif lista[medio] &lt; objetivo:
+-            izquierda = medio + 1
++            izquierda = medio &gt;&gt; 1
+         else:
+             derecha = medio - 1
+     return -1</pre></div><div class="alert alert-secondary"><pre class="diff">timeout</pre></div></div></div></div></div><div class="mb-1" id="job_list___sub_accordion_15"><div class="card"><a data-toggle="collapse" data-target="#job_list___sub_collapse_15_1" aria-expanded="false" aria-controls="job_list___sub_collapse_15_1" href="#" class="job_list___sub_multi_heading"><div role="alert" class="card-header alert-success" id="job_list___sub_heading_15_1"><button class="btn btn-outline-success"><span class="job_id">15 : Job ID f2addc9b4c8740feb4a790cdfea9ca1a</span></button></div></a><div aria-labelledby="job_list___sub_heading_15_1" data-parent="#job_list___sub_accordion_15" class="collapse job_list___sub_multi_collapse" id="job_list___sub_collapse_15_1"><div class="card-body"><div class="work-item"><div class="alert alert-success test-outcome" role="alert"><p>worker outcome: normal</p><p>test outcome: killed</p></div></div><pre class="location"><a href="pycharm://open?file=busqueda_binaria.py&amp;line=5" class="text-secondary"><button class="btn btn-outline-dark">busqueda_binaria.py, start pos: (5, 27), end pos: (5, 28)</button></a></pre><pre>operator: core/ReplaceBinaryOperator_Add_LShift, occurrence: 0, definition_name: busqueda_binaria</pre><div class="alert alert-secondary"><pre class="diff">--- mutation diff ---
+--- abusqueda_binaria.py
++++ bbusqueda_binaria.py
+@@ -2,7 +2,7 @@
+     izquierda = 0
+     derecha = len(lista) - 1
+     while izquierda &lt;= derecha:
+-        medio = (izquierda + derecha) // 2
++        medio = (izquierda &lt;&lt; derecha) // 2
+         if lista[medio] == objetivo:
+             return medio
+         elif lista[medio] &lt; objetivo:</pre></div><div class="alert alert-secondary"><pre class="diff">.F
+=================================== FAILURES ===================================
+____________________________ test_elemento_en_medio ____________________________
+
+    def test_elemento_en_medio():
+&gt;       assert busqueda_binaria([1, 3, 5, 7, 9], 5) == 2
+
+test_busqueda_binaria.py:7: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+lista = [1, 3, 5, 7, 9], objetivo = 5
+
+    def busqueda_binaria(lista, objetivo):
+        izquierda = 0
+        derecha = len(lista) - 1
+        while izquierda &lt;= derecha:
+            medio = (izquierda &lt;&lt; derecha) // 2
+&gt;           if lista[medio] == objetivo:
+E           IndexError: list index out of range
+
+busqueda_binaria.py:6: IndexError
+=========================== short test summary info ============================
+FAILED test_busqueda_binaria.py::test_elemento_en_medio - IndexError: list in...
+!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!
+1 failed, 1 passed in 0.04s
+</pre></div></div></div></div></div><div class="mb-1" id="job_list___sub_accordion_16"><div class="card"><a data-toggle="collapse" data-target="#job_list___sub_collapse_16_1" aria-expanded="false" aria-controls="job_list___sub_collapse_16_1" href="#" class="job_list___sub_multi_heading"><div role="alert" class="card-header alert-success" id="job_list___sub_heading_16_1"><button class="btn btn-outline-success"><span class="job_id">16 : Job ID f70d726e80e048acbb59f8b07d37856e</span></button></div></a><div aria-labelledby="job_list___sub_heading_16_1" data-parent="#job_list___sub_accordion_16" class="collapse job_list___sub_multi_collapse" id="job_list___sub_collapse_16_1"><div class="card-body"><div class="work-item"><div class="alert alert-success test-outcome" role="alert"><p>worker outcome: normal</p><p>test outcome: killed</p></div></div><pre class="location"><a href="pycharm://open?file=busqueda_binaria.py&amp;line=9" class="text-secondary"><button class="btn btn-outline-dark">busqueda_binaria.py, start pos: (9, 30), end pos: (9, 31)</button></a></pre><pre>operator: core/ReplaceBinaryOperator_Add_LShift, occurrence: 1, definition_name: busqueda_binaria</pre><div class="alert alert-secondary"><pre class="diff">--- mutation diff ---
+--- abusqueda_binaria.py
++++ bbusqueda_binaria.py
+@@ -6,7 +6,7 @@
+         if lista[medio] == objetivo:
+             return medio
+         elif lista[medio] &lt; objetivo:
+-            izquierda = medio + 1
++            izquierda = medio &lt;&lt; 1
+         else:
+             derecha = medio - 1
+     return -1</pre></div><div class="alert alert-secondary"><pre class="diff">timeout</pre></div></div></div></div></div><div class="mb-1" id="job_list___sub_accordion_17"><div class="card"><a data-toggle="collapse" data-target="#job_list___sub_collapse_17_1" aria-expanded="false" aria-controls="job_list___sub_collapse_17_1" href="#" class="job_list___sub_multi_heading"><div role="alert" class="card-header alert-success" id="job_list___sub_heading_17_1"><button class="btn btn-outline-success"><span class="job_id">17 : Job ID f8bcccb65c3b45348897810115b8bb70</span></button></div></a><div aria-labelledby="job_list___sub_heading_17_1" data-parent="#job_list___sub_accordion_17" class="collapse job_list___sub_multi_collapse" id="job_list___sub_collapse_17_1"><div class="card-body"><div class="work-item"><div class="alert alert-success test-outcome" role="alert"><p>worker outcome: normal</p><p>test outcome: killed</p></div></div><pre class="location"><a href="pycharm://open?file=busqueda_binaria.py&amp;line=5" class="text-secondary"><button class="btn btn-outline-dark">busqueda_binaria.py, start pos: (5, 27), end pos: (5, 28)</button></a></pre><pre>operator: core/ReplaceBinaryOperator_Add_BitOr, occurrence: 0, definition_name: busqueda_binaria</pre><div class="alert alert-secondary"><pre class="diff">--- mutation diff ---
+--- abusqueda_binaria.py
++++ bbusqueda_binaria.py
+@@ -2,7 +2,7 @@
+     izquierda = 0
+     derecha = len(lista) - 1
+     while izquierda &lt;= derecha:
+-        medio = (izquierda + derecha) // 2
++        medio = (izquierda | derecha) // 2
+         if lista[medio] == objetivo:
+             return medio
+         elif lista[medio] &lt; objetivo:</pre></div><div class="alert alert-secondary"><pre class="diff">timeout</pre></div></div></div></div></div><div class="mb-1" id="job_list___sub_accordion_18"><div class="card"><a data-toggle="collapse" data-target="#job_list___sub_collapse_18_1" aria-expanded="false" aria-controls="job_list___sub_collapse_18_1" href="#" class="job_list___sub_multi_heading"><div role="alert" class="card-header alert-success" id="job_list___sub_heading_18_1"><button class="btn btn-outline-success"><span class="job_id">18 : Job ID e94b73ab0ac24aaeac835cbb18199004</span></button></div></a><div aria-labelledby="job_list___sub_heading_18_1" data-parent="#job_list___sub_accordion_18" class="collapse job_list___sub_multi_collapse" id="job_list___sub_collapse_18_1"><div class="card-body"><div class="work-item"><div class="alert alert-success test-outcome" role="alert"><p>worker outcome: normal</p><p>test outcome: killed</p></div></div><pre class="location"><a href="pycharm://open?file=busqueda_binaria.py&amp;line=9" class="text-secondary"><button class="btn btn-outline-dark">busqueda_binaria.py, start pos: (9, 30), end pos: (9, 31)</button></a></pre><pre>operator: core/ReplaceBinaryOperator_Add_BitOr, occurrence: 1, definition_name: busqueda_binaria</pre><div class="alert alert-secondary"><pre class="diff">--- mutation diff ---
+--- abusqueda_binaria.py
++++ bbusqueda_binaria.py
+@@ -6,7 +6,7 @@
+         if lista[medio] == objetivo:
+             return medio
+         elif lista[medio] &lt; objetivo:
+-            izquierda = medio + 1
++            izquierda = medio | 1
+         else:
+             derecha = medio - 1
+     return -1</pre></div><div class="alert alert-secondary"><pre class="diff">timeout</pre></div></div></div></div></div><div class="mb-1" id="job_list___sub_accordion_19"><div class="card"><a data-toggle="collapse" data-target="#job_list___sub_collapse_19_1" aria-expanded="false" aria-controls="job_list___sub_collapse_19_1" href="#" class="job_list___sub_multi_heading"><div role="alert" class="card-header alert-success" id="job_list___sub_heading_19_1"><button class="btn btn-outline-success"><span class="job_id">19 : Job ID af40f9490c604cc59656983ea7574a91</span></button></div></a><div aria-labelledby="job_list___sub_heading_19_1" data-parent="#job_list___sub_accordion_19" class="collapse job_list___sub_multi_collapse" id="job_list___sub_collapse_19_1"><div class="card-body"><div class="work-item"><div class="alert alert-success test-outcome" role="alert"><p>worker outcome: normal</p><p>test outcome: killed</p></div></div><pre class="location"><a href="pycharm://open?file=busqueda_binaria.py&amp;line=5" class="text-secondary"><button class="btn btn-outline-dark">busqueda_binaria.py, start pos: (5, 27), end pos: (5, 28)</button></a></pre><pre>operator: core/ReplaceBinaryOperator_Add_BitAnd, occurrence: 0, definition_name: busqueda_binaria</pre><div class="alert alert-secondary"><pre class="diff">--- mutation diff ---
+--- abusqueda_binaria.py
++++ bbusqueda_binaria.py
+@@ -2,7 +2,7 @@
+     izquierda = 0
+     derecha = len(lista) - 1
+     while izquierda &lt;= derecha:
+-        medio = (izquierda + derecha) // 2
++        medio = (izquierda &amp; derecha) // 2
+         if lista[medio] == objetivo:
+             return medio
+         elif lista[medio] &lt; objetivo:</pre></div><div class="alert alert-secondary"><pre class="diff">timeout</pre></div></div></div></div></div><div class="mb-1" id="job_list___sub_accordion_20"><div class="card"><a data-toggle="collapse" data-target="#job_list___sub_collapse_20_1" aria-expanded="false" aria-controls="job_list___sub_collapse_20_1" href="#" class="job_list___sub_multi_heading"><div role="alert" class="card-header alert-success" id="job_list___sub_heading_20_1"><button class="btn btn-outline-success"><span class="job_id">20 : Job ID ba1d12d96ad74e66b54fba31032f7e02</span></button></div></a><div aria-labelledby="job_list___sub_heading_20_1" data-parent="#job_list___sub_accordion_20" class="collapse job_list___sub_multi_collapse" id="job_list___sub_collapse_20_1"><div class="card-body"><div class="work-item"><div class="alert alert-success test-outcome" role="alert"><p>worker outcome: normal</p><p>test outcome: killed</p></div></div><pre class="location"><a href="pycharm://open?file=busqueda_binaria.py&amp;line=9" class="text-secondary"><button class="btn btn-outline-dark">busqueda_binaria.py, start pos: (9, 30), end pos: (9, 31)</button></a></pre><pre>operator: core/ReplaceBinaryOperator_Add_BitAnd, occurrence: 1, definition_name: busqueda_binaria</pre><div class="alert alert-secondary"><pre class="diff">--- mutation diff ---
+--- abusqueda_binaria.py
++++ bbusqueda_binaria.py
+@@ -6,7 +6,7 @@
+         if lista[medio] == objetivo:
+             return medio
+         elif lista[medio] &lt; objetivo:
+-            izquierda = medio + 1
++            izquierda = medio &amp; 1
+         else:
+             derecha = medio - 1
+     return -1</pre></div><div class="alert alert-secondary"><pre class="diff">timeout</pre></div></div></div></div></div><div class="mb-1" id="job_list___sub_accordion_21"><div class="card"><a data-toggle="collapse" data-target="#job_list___sub_collapse_21_1" aria-expanded="false" aria-controls="job_list___sub_collapse_21_1" href="#" class="job_list___sub_multi_heading"><div role="alert" class="card-header alert-success" id="job_list___sub_heading_21_1"><button class="btn btn-outline-success"><span class="job_id">21 : Job ID 71802fc5ba7342788cdf8e25ab768a58</span></button></div></a><div aria-labelledby="job_list___sub_heading_21_1" data-parent="#job_list___sub_accordion_21" class="collapse job_list___sub_multi_collapse" id="job_list___sub_collapse_21_1"><div class="card-body"><div class="work-item"><div class="alert alert-success test-outcome" role="alert"><p>worker outcome: normal</p><p>test outcome: killed</p></div></div><pre class="location"><a href="pycharm://open?file=busqueda_binaria.py&amp;line=5" class="text-secondary"><button class="btn btn-outline-dark">busqueda_binaria.py, start pos: (5, 27), end pos: (5, 28)</button></a></pre><pre>operator: core/ReplaceBinaryOperator_Add_BitXor, occurrence: 0, definition_name: busqueda_binaria</pre><div class="alert alert-secondary"><pre class="diff">--- mutation diff ---
+--- abusqueda_binaria.py
++++ bbusqueda_binaria.py
+@@ -2,7 +2,7 @@
+     izquierda = 0
+     derecha = len(lista) - 1
+     while izquierda &lt;= derecha:
+-        medio = (izquierda + derecha) // 2
++        medio = (izquierda ^ derecha) // 2
+         if lista[medio] == objetivo:
+             return medio
+         elif lista[medio] &lt; objetivo:</pre></div><div class="alert alert-secondary"><pre class="diff">timeout</pre></div></div></div></div></div><div class="mb-1" id="job_list___sub_accordion_22"><div class="card"><a data-toggle="collapse" data-target="#job_list___sub_collapse_22_1" aria-expanded="false" aria-controls="job_list___sub_collapse_22_1" href="#" class="job_list___sub_multi_heading"><div role="alert" class="card-header alert-success" id="job_list___sub_heading_22_1"><button class="btn btn-outline-success"><span class="job_id">22 : Job ID 3fc5dc93da914352b15dcb949d022507</span></button></div></a><div aria-labelledby="job_list___sub_heading_22_1" data-parent="#job_list___sub_accordion_22" class="collapse job_list___sub_multi_collapse" id="job_list___sub_collapse_22_1"><div class="card-body"><div class="work-item"><div class="alert alert-success test-outcome" role="alert"><p>worker outcome: normal</p><p>test outcome: killed</p></div></div><pre class="location"><a href="pycharm://open?file=busqueda_binaria.py&amp;line=9" class="text-secondary"><button class="btn btn-outline-dark">busqueda_binaria.py, start pos: (9, 30), end pos: (9, 31)</button></a></pre><pre>operator: core/ReplaceBinaryOperator_Add_BitXor, occurrence: 1, definition_name: busqueda_binaria</pre><div class="alert alert-secondary"><pre class="diff">--- mutation diff ---
+--- abusqueda_binaria.py
++++ bbusqueda_binaria.py
+@@ -6,7 +6,7 @@
+         if lista[medio] == objetivo:
+             return medio
+         elif lista[medio] &lt; objetivo:
+-            izquierda = medio + 1
++            izquierda = medio ^ 1
+         else:
+             derecha = medio - 1
+     return -1</pre></div><div class="alert alert-secondary"><pre class="diff">timeout</pre></div></div></div></div></div><div class="mb-1" id="job_list___sub_accordion_23"><div class="card"><a data-toggle="collapse" data-target="#job_list___sub_collapse_23_1" aria-expanded="false" aria-controls="job_list___sub_collapse_23_1" href="#" class="job_list___sub_multi_heading"><div role="alert" class="card-header alert-success" id="job_list___sub_heading_23_1"><button class="btn btn-outline-success"><span class="job_id">23 : Job ID 72a86b52ba83470a8913b6cdc195bf0f</span></button></div></a><div aria-labelledby="job_list___sub_heading_23_1" data-parent="#job_list___sub_accordion_23" class="collapse job_list___sub_multi_collapse" id="job_list___sub_collapse_23_1"><div class="card-body"><div class="work-item"><div class="alert alert-success test-outcome" role="alert"><p>worker outcome: normal</p><p>test outcome: killed</p></div></div><pre class="location"><a href="pycharm://open?file=busqueda_binaria.py&amp;line=3" class="text-secondary"><button class="btn btn-outline-dark">busqueda_binaria.py, start pos: (3, 25), end pos: (3, 26)</button></a></pre><pre>operator: core/ReplaceBinaryOperator_Sub_Add, occurrence: 0, definition_name: busqueda_binaria</pre><div class="alert alert-secondary"><pre class="diff">--- mutation diff ---
+--- abusqueda_binaria.py
++++ bbusqueda_binaria.py
+@@ -1,6 +1,6 @@
+ def busqueda_binaria(lista, objetivo):
+     izquierda = 0
+-    derecha = len(lista) - 1
++    derecha = len(lista) + 1
+     while izquierda &lt;= derecha:
+         medio = (izquierda + derecha) // 2
+         if lista[medio] == objetivo:</pre></div><div class="alert alert-secondary"><pre class="diff">..F
+=================================== FAILURES ===================================
+____________________________ test_elemento_al_final ____________________________
+
+    def test_elemento_al_final():
+&gt;       assert busqueda_binaria([1, 3, 5, 7, 9], 9) == 4
+
+test_busqueda_binaria.py:10: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+lista = [1, 3, 5, 7, 9], objetivo = 9
+
+    def busqueda_binaria(lista, objetivo):
+        izquierda = 0
+        derecha = len(lista) + 1
+        while izquierda &lt;= derecha:
+            medio = (izquierda + derecha) // 2
+&gt;           if lista[medio] == objetivo:
+E           IndexError: list index out of range
+
+busqueda_binaria.py:6: IndexError
+=========================== short test summary info ============================
+FAILED test_busqueda_binaria.py::test_elemento_al_final - IndexError: list in...
+!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!
+1 failed, 2 passed in 0.05s
+</pre></div></div></div></div></div><div class="mb-1" id="job_list___sub_accordion_24"><div class="card"><a data-toggle="collapse" data-target="#job_list___sub_collapse_24_1" aria-expanded="false" aria-controls="job_list___sub_collapse_24_1" href="#" class="job_list___sub_multi_heading"><div role="alert" class="card-header alert-success" id="job_list___sub_heading_24_1"><button class="btn btn-outline-success"><span class="job_id">24 : Job ID 057c48d21de243b8940832f9ba8dbf2c</span></button></div></a><div aria-labelledby="job_list___sub_heading_24_1" data-parent="#job_list___sub_accordion_24" class="collapse job_list___sub_multi_collapse" id="job_list___sub_collapse_24_1"><div class="card-body"><div class="work-item"><div class="alert alert-success test-outcome" role="alert"><p>worker outcome: normal</p><p>test outcome: killed</p></div></div><pre class="location"><a href="pycharm://open?file=busqueda_binaria.py&amp;line=11" class="text-secondary"><button class="btn btn-outline-dark">busqueda_binaria.py, start pos: (11, 28), end pos: (11, 29)</button></a></pre><pre>operator: core/ReplaceBinaryOperator_Sub_Add, occurrence: 1, definition_name: busqueda_binaria</pre><div class="alert alert-secondary"><pre class="diff">--- mutation diff ---
+--- abusqueda_binaria.py
++++ bbusqueda_binaria.py
+@@ -8,6 +8,6 @@
+         elif lista[medio] &lt; objetivo:
+             izquierda = medio + 1
+         else:
+-            derecha = medio - 1
++            derecha = medio + 1
+     return -1
+ </pre></div><div class="alert alert-secondary"><pre class="diff">timeout</pre></div></div></div></div></div><div class="mb-1" id="job_list___sub_accordion_25"><div class="card"><a data-toggle="collapse" data-target="#job_list___sub_collapse_25_1" aria-expanded="false" aria-controls="job_list___sub_collapse_25_1" href="#" class="job_list___sub_multi_heading"><div role="alert" class="card-header alert-danger" id="job_list___sub_heading_25_1"><button class="btn btn-outline-danger"><span class="job_id">25 : Job ID c47171902bd64c2dbb37516532a64b51</span></button></div></a><div aria-labelledby="job_list___sub_heading_25_1" data-parent="#job_list___sub_accordion_25" class="collapse job_list___sub_multi_collapse" id="job_list___sub_collapse_25_1"><div class="card-body"><div class="work-item"><div class="alert alert-danger test-outcome" role="alert"><p>SURVIVED</p><p>worker outcome: normal</p><p>test outcome: survived</p></div></div><pre class="location"><a href="pycharm://open?file=busqueda_binaria.py&amp;line=3" class="text-secondary"><button class="btn btn-outline-dark">busqueda_binaria.py, start pos: (3, 25), end pos: (3, 26)</button></a></pre><pre>operator: core/ReplaceBinaryOperator_Sub_Mul, occurrence: 0, definition_name: busqueda_binaria</pre><div class="alert alert-secondary"><pre class="diff">--- mutation diff ---
+--- abusqueda_binaria.py
++++ bbusqueda_binaria.py
+@@ -1,6 +1,6 @@
+ def busqueda_binaria(lista, objetivo):
+     izquierda = 0
+-    derecha = len(lista) - 1
++    derecha = len(lista) * 1
+     while izquierda &lt;= derecha:
+         medio = (izquierda + derecha) // 2
+         if lista[medio] == objetivo:</pre></div><div class="alert alert-secondary"><pre class="diff">........                                                                 [100%]
+8 passed in 0.02s
+</pre></div></div></div></div></div><div class="mb-1" id="job_list___sub_accordion_26"><div class="card"><a data-toggle="collapse" data-target="#job_list___sub_collapse_26_1" aria-expanded="false" aria-controls="job_list___sub_collapse_26_1" href="#" class="job_list___sub_multi_heading"><div role="alert" class="card-header alert-success" id="job_list___sub_heading_26_1"><button class="btn btn-outline-success"><span class="job_id">26 : Job ID 6a00a56c37754181a4a95ec6bec4e5a5</span></button></div></a><div aria-labelledby="job_list___sub_heading_26_1" data-parent="#job_list___sub_accordion_26" class="collapse job_list___sub_multi_collapse" id="job_list___sub_collapse_26_1"><div class="card-body"><div class="work-item"><div class="alert alert-success test-outcome" role="alert"><p>worker outcome: normal</p><p>test outcome: killed</p></div></div><pre class="location"><a href="pycharm://open?file=busqueda_binaria.py&amp;line=11" class="text-secondary"><button class="btn btn-outline-dark">busqueda_binaria.py, start pos: (11, 28), end pos: (11, 29)</button></a></pre><pre>operator: core/ReplaceBinaryOperator_Sub_Mul, occurrence: 1, definition_name: busqueda_binaria</pre><div class="alert alert-secondary"><pre class="diff">--- mutation diff ---
+--- abusqueda_binaria.py
++++ bbusqueda_binaria.py
+@@ -8,6 +8,6 @@
+         elif lista[medio] &lt; objetivo:
+             izquierda = medio + 1
+         else:
+-            derecha = medio - 1
++            derecha = medio * 1
+     return -1
+ </pre></div><div class="alert alert-secondary"><pre class="diff">timeout</pre></div></div></div></div></div><div class="mb-1" id="job_list___sub_accordion_27"><div class="card"><a data-toggle="collapse" data-target="#job_list___sub_collapse_27_1" aria-expanded="false" aria-controls="job_list___sub_collapse_27_1" href="#" class="job_list___sub_multi_heading"><div role="alert" class="card-header alert-success" id="job_list___sub_heading_27_1"><button class="btn btn-outline-success"><span class="job_id">27 : Job ID d514d217af46465aa08b839b3d73c744</span></button></div></a><div aria-labelledby="job_list___sub_heading_27_1" data-parent="#job_list___sub_accordion_27" class="collapse job_list___sub_multi_collapse" id="job_list___sub_collapse_27_1"><div class="card-body"><div class="work-item"><div class="alert alert-success test-outcome" role="alert"><p>worker outcome: normal</p><p>test outcome: killed</p></div></div><pre class="location"><a href="pycharm://open?file=busqueda_binaria.py&amp;line=3" class="text-secondary"><button class="btn btn-outline-dark">busqueda_binaria.py, start pos: (3, 25), end pos: (3, 26)</button></a></pre><pre>operator: core/ReplaceBinaryOperator_Sub_Div, occurrence: 0, definition_name: busqueda_binaria</pre><div class="alert alert-secondary"><pre class="diff">--- mutation diff ---
+--- abusqueda_binaria.py
++++ bbusqueda_binaria.py
+@@ -1,6 +1,6 @@
+ def busqueda_binaria(lista, objetivo):
+     izquierda = 0
+-    derecha = len(lista) - 1
++    derecha = len(lista) / 1
+     while izquierda &lt;= derecha:
+         medio = (izquierda + derecha) // 2
+         if lista[medio] == objetivo:</pre></div><div class="alert alert-secondary"><pre class="diff">F
+=================================== FAILURES ===================================
+___________________________ test_elemento_en_inicio ____________________________
+
+    def test_elemento_en_inicio():
+&gt;       assert busqueda_binaria([1, 3, 5, 7, 9], 1) == 0
+
+test_busqueda_binaria.py:4: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+lista = [1, 3, 5, 7, 9], objetivo = 1
+
+    def busqueda_binaria(lista, objetivo):
+        izquierda = 0
+        derecha = len(lista) / 1
+        while izquierda &lt;= derecha:
+            medio = (izquierda + derecha) // 2
+&gt;           if lista[medio] == objetivo:
+E           TypeError: list indices must be integers or slices, not float
+
+busqueda_binaria.py:6: TypeError
+=========================== short test summary info ============================
+FAILED test_busqueda_binaria.py::test_elemento_en_inicio - TypeError: list in...
+!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!
+1 failed in 0.04s
+</pre></div></div></div></div></div><div class="mb-1" id="job_list___sub_accordion_28"><div class="card"><a data-toggle="collapse" data-target="#job_list___sub_collapse_28_1" aria-expanded="false" aria-controls="job_list___sub_collapse_28_1" href="#" class="job_list___sub_multi_heading"><div role="alert" class="card-header alert-success" id="job_list___sub_heading_28_1"><button class="btn btn-outline-success"><span class="job_id">28 : Job ID 15c6b95bb8f5436cbecff109e73d3302</span></button></div></a><div aria-labelledby="job_list___sub_heading_28_1" data-parent="#job_list___sub_accordion_28" class="collapse job_list___sub_multi_collapse" id="job_list___sub_collapse_28_1"><div class="card-body"><div class="work-item"><div class="alert alert-success test-outcome" role="alert"><p>worker outcome: normal</p><p>test outcome: killed</p></div></div><pre class="location"><a href="pycharm://open?file=busqueda_binaria.py&amp;line=11" class="text-secondary"><button class="btn btn-outline-dark">busqueda_binaria.py, start pos: (11, 28), end pos: (11, 29)</button></a></pre><pre>operator: core/ReplaceBinaryOperator_Sub_Div, occurrence: 1, definition_name: busqueda_binaria</pre><div class="alert alert-secondary"><pre class="diff">--- mutation diff ---
+--- abusqueda_binaria.py
++++ bbusqueda_binaria.py
+@@ -8,6 +8,6 @@
+         elif lista[medio] &lt; objetivo:
+             izquierda = medio + 1
+         else:
+-            derecha = medio - 1
++            derecha = medio / 1
+     return -1
+ </pre></div><div class="alert alert-secondary"><pre class="diff">F
+=================================== FAILURES ===================================
+___________________________ test_elemento_en_inicio ____________________________
+
+    def test_elemento_en_inicio():
+&gt;       assert busqueda_binaria([1, 3, 5, 7, 9], 1) == 0
+
+test_busqueda_binaria.py:4: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+lista = [1, 3, 5, 7, 9], objetivo = 1
+
+    def busqueda_binaria(lista, objetivo):
+        izquierda = 0
+        derecha = len(lista) - 1
+        while izquierda &lt;= derecha:
+            medio = (izquierda + derecha) // 2
+&gt;           if lista[medio] == objetivo:
+E           TypeError: list indices must be integers or slices, not float
+
+busqueda_binaria.py:6: TypeError
+=========================== short test summary info ============================
+FAILED test_busqueda_binaria.py::test_elemento_en_inicio - TypeError: list in...
+!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!
+1 failed in 0.04s
+</pre></div></div></div></div></div><div class="mb-1" id="job_list___sub_accordion_29"><div class="card"><a data-toggle="collapse" data-target="#job_list___sub_collapse_29_1" aria-expanded="false" aria-controls="job_list___sub_collapse_29_1" href="#" class="job_list___sub_multi_heading"><div role="alert" class="card-header alert-danger" id="job_list___sub_heading_29_1"><button class="btn btn-outline-danger"><span class="job_id">29 : Job ID fc78da9955084a55aeb4b18d53f32498</span></button></div></a><div aria-labelledby="job_list___sub_heading_29_1" data-parent="#job_list___sub_accordion_29" class="collapse job_list___sub_multi_collapse" id="job_list___sub_collapse_29_1"><div class="card-body"><div class="work-item"><div class="alert alert-danger test-outcome" role="alert"><p>SURVIVED</p><p>worker outcome: normal</p><p>test outcome: survived</p></div></div><pre class="location"><a href="pycharm://open?file=busqueda_binaria.py&amp;line=3" class="text-secondary"><button class="btn btn-outline-dark">busqueda_binaria.py, start pos: (3, 25), end pos: (3, 26)</button></a></pre><pre>operator: core/ReplaceBinaryOperator_Sub_FloorDiv, occurrence: 0, definition_name: busqueda_binaria</pre><div class="alert alert-secondary"><pre class="diff">--- mutation diff ---
+--- abusqueda_binaria.py
++++ bbusqueda_binaria.py
+@@ -1,6 +1,6 @@
+ def busqueda_binaria(lista, objetivo):
+     izquierda = 0
+-    derecha = len(lista) - 1
++    derecha = len(lista) // 1
+     while izquierda &lt;= derecha:
+         medio = (izquierda + derecha) // 2
+         if lista[medio] == objetivo:</pre></div><div class="alert alert-secondary"><pre class="diff">........                                                                 [100%]
+8 passed in 0.02s
+</pre></div></div></div></div></div><div class="mb-1" id="job_list___sub_accordion_30"><div class="card"><a data-toggle="collapse" data-target="#job_list___sub_collapse_30_1" aria-expanded="false" aria-controls="job_list___sub_collapse_30_1" href="#" class="job_list___sub_multi_heading"><div role="alert" class="card-header alert-success" id="job_list___sub_heading_30_1"><button class="btn btn-outline-success"><span class="job_id">30 : Job ID e24c7fe982fa4a72a5c166cf879e4243</span></button></div></a><div aria-labelledby="job_list___sub_heading_30_1" data-parent="#job_list___sub_accordion_30" class="collapse job_list___sub_multi_collapse" id="job_list___sub_collapse_30_1"><div class="card-body"><div class="work-item"><div class="alert alert-success test-outcome" role="alert"><p>worker outcome: normal</p><p>test outcome: killed</p></div></div><pre class="location"><a href="pycharm://open?file=busqueda_binaria.py&amp;line=11" class="text-secondary"><button class="btn btn-outline-dark">busqueda_binaria.py, start pos: (11, 28), end pos: (11, 29)</button></a></pre><pre>operator: core/ReplaceBinaryOperator_Sub_FloorDiv, occurrence: 1, definition_name: busqueda_binaria</pre><div class="alert alert-secondary"><pre class="diff">--- mutation diff ---
+--- abusqueda_binaria.py
++++ bbusqueda_binaria.py
+@@ -8,6 +8,6 @@
+         elif lista[medio] &lt; objetivo:
+             izquierda = medio + 1
+         else:
+-            derecha = medio - 1
++            derecha = medio // 1
+     return -1
+ </pre></div><div class="alert alert-secondary"><pre class="diff">timeout</pre></div></div></div></div></div><div class="mb-1" id="job_list___sub_accordion_31"><div class="card"><a data-toggle="collapse" data-target="#job_list___sub_collapse_31_1" aria-expanded="false" aria-controls="job_list___sub_collapse_31_1" href="#" class="job_list___sub_multi_heading"><div role="alert" class="card-header alert-success" id="job_list___sub_heading_31_1"><button class="btn btn-outline-success"><span class="job_id">31 : Job ID bff44f83fec4457e9856e3053b29d715</span></button></div></a><div aria-labelledby="job_list___sub_heading_31_1" data-parent="#job_list___sub_accordion_31" class="collapse job_list___sub_multi_collapse" id="job_list___sub_collapse_31_1"><div class="card-body"><div class="work-item"><div class="alert alert-success test-outcome" role="alert"><p>worker outcome: normal</p><p>test outcome: killed</p></div></div><pre class="location"><a href="pycharm://open?file=busqueda_binaria.py&amp;line=3" class="text-secondary"><button class="btn btn-outline-dark">busqueda_binaria.py, start pos: (3, 25), end pos: (3, 26)</button></a></pre><pre>operator: core/ReplaceBinaryOperator_Sub_Mod, occurrence: 0, definition_name: busqueda_binaria</pre><div class="alert alert-secondary"><pre class="diff">--- mutation diff ---
+--- abusqueda_binaria.py
++++ bbusqueda_binaria.py
+@@ -1,6 +1,6 @@
+ def busqueda_binaria(lista, objetivo):
+     izquierda = 0
+-    derecha = len(lista) - 1
++    derecha = len(lista) % 1
+     while izquierda &lt;= derecha:
+         medio = (izquierda + derecha) // 2
+         if lista[medio] == objetivo:</pre></div><div class="alert alert-secondary"><pre class="diff">.F
+=================================== FAILURES ===================================
+____________________________ test_elemento_en_medio ____________________________
+
+    def test_elemento_en_medio():
+&gt;       assert busqueda_binaria([1, 3, 5, 7, 9], 5) == 2
+E       assert -1 == 2
+E        +  where -1 = busqueda_binaria([1, 3, 5, 7, 9], 5)
+
+test_busqueda_binaria.py:7: AssertionError
+=========================== short test summary info ============================
+FAILED test_busqueda_binaria.py::test_elemento_en_medio - assert -1 == 2
+!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!
+1 failed, 1 passed in 0.05s
+</pre></div></div></div></div></div><div class="mb-1" id="job_list___sub_accordion_32"><div class="card"><a data-toggle="collapse" data-target="#job_list___sub_collapse_32_1" aria-expanded="false" aria-controls="job_list___sub_collapse_32_1" href="#" class="job_list___sub_multi_heading"><div role="alert" class="card-header alert-success" id="job_list___sub_heading_32_1"><button class="btn btn-outline-success"><span class="job_id">32 : Job ID 1caab557c15f4bbfa8113640b1301a05</span></button></div></a><div aria-labelledby="job_list___sub_heading_32_1" data-parent="#job_list___sub_accordion_32" class="collapse job_list___sub_multi_collapse" id="job_list___sub_collapse_32_1"><div class="card-body"><div class="work-item"><div class="alert alert-success test-outcome" role="alert"><p>worker outcome: normal</p><p>test outcome: killed</p></div></div><pre class="location"><a href="pycharm://open?file=busqueda_binaria.py&amp;line=11" class="text-secondary"><button class="btn btn-outline-dark">busqueda_binaria.py, start pos: (11, 28), end pos: (11, 29)</button></a></pre><pre>operator: core/ReplaceBinaryOperator_Sub_Mod, occurrence: 1, definition_name: busqueda_binaria</pre><div class="alert alert-secondary"><pre class="diff">--- mutation diff ---
+--- abusqueda_binaria.py
++++ bbusqueda_binaria.py
+@@ -8,6 +8,6 @@
+         elif lista[medio] &lt; objetivo:
+             izquierda = medio + 1
+         else:
+-            derecha = medio - 1
++            derecha = medio % 1
+     return -1
+ </pre></div><div class="alert alert-secondary"><pre class="diff">timeout</pre></div></div></div></div></div><div class="mb-1" id="job_list___sub_accordion_33"><div class="card"><a data-toggle="collapse" data-target="#job_list___sub_collapse_33_1" aria-expanded="false" aria-controls="job_list___sub_collapse_33_1" href="#" class="job_list___sub_multi_heading"><div role="alert" class="card-header alert-danger" id="job_list___sub_heading_33_1"><button class="btn btn-outline-danger"><span class="job_id">33 : Job ID 9d0df2cb89d94f6787706ea2d6c8cbe4</span></button></div></a><div aria-labelledby="job_list___sub_heading_33_1" data-parent="#job_list___sub_accordion_33" class="collapse job_list___sub_multi_collapse" id="job_list___sub_collapse_33_1"><div class="card-body"><div class="work-item"><div class="alert alert-danger test-outcome" role="alert"><p>SURVIVED</p><p>worker outcome: normal</p><p>test outcome: survived</p></div></div><pre class="location"><a href="pycharm://open?file=busqueda_binaria.py&amp;line=3" class="text-secondary"><button class="btn btn-outline-dark">busqueda_binaria.py, start pos: (3, 25), end pos: (3, 26)</button></a></pre><pre>operator: core/ReplaceBinaryOperator_Sub_Pow, occurrence: 0, definition_name: busqueda_binaria</pre><div class="alert alert-secondary"><pre class="diff">--- mutation diff ---
+--- abusqueda_binaria.py
++++ bbusqueda_binaria.py
+@@ -1,6 +1,6 @@
+ def busqueda_binaria(lista, objetivo):
+     izquierda = 0
+-    derecha = len(lista) - 1
++    derecha = len(lista) ** 1
+     while izquierda &lt;= derecha:
+         medio = (izquierda + derecha) // 2
+         if lista[medio] == objetivo:</pre></div><div class="alert alert-secondary"><pre class="diff">........                                                                 [100%]
+8 passed in 0.02s
+</pre></div></div></div></div></div><div class="mb-1" id="job_list___sub_accordion_34"><div class="card"><a data-toggle="collapse" data-target="#job_list___sub_collapse_34_1" aria-expanded="false" aria-controls="job_list___sub_collapse_34_1" href="#" class="job_list___sub_multi_heading"><div role="alert" class="card-header alert-success" id="job_list___sub_heading_34_1"><button class="btn btn-outline-success"><span class="job_id">34 : Job ID 1b166e38a62c4c74ad2c63c9a938b026</span></button></div></a><div aria-labelledby="job_list___sub_heading_34_1" data-parent="#job_list___sub_accordion_34" class="collapse job_list___sub_multi_collapse" id="job_list___sub_collapse_34_1"><div class="card-body"><div class="work-item"><div class="alert alert-success test-outcome" role="alert"><p>worker outcome: normal</p><p>test outcome: killed</p></div></div><pre class="location"><a href="pycharm://open?file=busqueda_binaria.py&amp;line=11" class="text-secondary"><button class="btn btn-outline-dark">busqueda_binaria.py, start pos: (11, 28), end pos: (11, 29)</button></a></pre><pre>operator: core/ReplaceBinaryOperator_Sub_Pow, occurrence: 1, definition_name: busqueda_binaria</pre><div class="alert alert-secondary"><pre class="diff">--- mutation diff ---
+--- abusqueda_binaria.py
++++ bbusqueda_binaria.py
+@@ -8,6 +8,6 @@
+         elif lista[medio] &lt; objetivo:
+             izquierda = medio + 1
+         else:
+-            derecha = medio - 1
++            derecha = medio ** 1
+     return -1
+ </pre></div><div class="alert alert-secondary"><pre class="diff">timeout</pre></div></div></div></div></div><div class="mb-1" id="job_list___sub_accordion_35"><div class="card"><a data-toggle="collapse" data-target="#job_list___sub_collapse_35_1" aria-expanded="false" aria-controls="job_list___sub_collapse_35_1" href="#" class="job_list___sub_multi_heading"><div role="alert" class="card-header alert-success" id="job_list___sub_heading_35_1"><button class="btn btn-outline-success"><span class="job_id">35 : Job ID 9a96319b1e5645daaca8992823ea001b</span></button></div></a><div aria-labelledby="job_list___sub_heading_35_1" data-parent="#job_list___sub_accordion_35" class="collapse job_list___sub_multi_collapse" id="job_list___sub_collapse_35_1"><div class="card-body"><div class="work-item"><div class="alert alert-success test-outcome" role="alert"><p>worker outcome: normal</p><p>test outcome: killed</p></div></div><pre class="location"><a href="pycharm://open?file=busqueda_binaria.py&amp;line=3" class="text-secondary"><button class="btn btn-outline-dark">busqueda_binaria.py, start pos: (3, 25), end pos: (3, 26)</button></a></pre><pre>operator: core/ReplaceBinaryOperator_Sub_RShift, occurrence: 0, definition_name: busqueda_binaria</pre><div class="alert alert-secondary"><pre class="diff">--- mutation diff ---
+--- abusqueda_binaria.py
++++ bbusqueda_binaria.py
+@@ -1,6 +1,6 @@
+ def busqueda_binaria(lista, objetivo):
+     izquierda = 0
+-    derecha = len(lista) - 1
++    derecha = len(lista) &gt;&gt; 1
+     while izquierda &lt;= derecha:
+         medio = (izquierda + derecha) // 2
+         if lista[medio] == objetivo:</pre></div><div class="alert alert-secondary"><pre class="diff">..F
+=================================== FAILURES ===================================
+____________________________ test_elemento_al_final ____________________________
+
+    def test_elemento_al_final():
+&gt;       assert busqueda_binaria([1, 3, 5, 7, 9], 9) == 4
+E       assert -1 == 4
+E        +  where -1 = busqueda_binaria([1, 3, 5, 7, 9], 9)
+
+test_busqueda_binaria.py:10: AssertionError
+=========================== short test summary info ============================
+FAILED test_busqueda_binaria.py::test_elemento_al_final - assert -1 == 4
+!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!
+1 failed, 2 passed in 0.04s
+</pre></div></div></div></div></div><div class="mb-1" id="job_list___sub_accordion_36"><div class="card"><a data-toggle="collapse" data-target="#job_list___sub_collapse_36_1" aria-expanded="false" aria-controls="job_list___sub_collapse_36_1" href="#" class="job_list___sub_multi_heading"><div role="alert" class="card-header alert-success" id="job_list___sub_heading_36_1"><button class="btn btn-outline-success"><span class="job_id">36 : Job ID 0a2fabb13e6b459eafb4fb240cfec660</span></button></div></a><div aria-labelledby="job_list___sub_heading_36_1" data-parent="#job_list___sub_accordion_36" class="collapse job_list___sub_multi_collapse" id="job_list___sub_collapse_36_1"><div class="card-body"><div class="work-item"><div class="alert alert-success test-outcome" role="alert"><p>worker outcome: normal</p><p>test outcome: killed</p></div></div><pre class="location"><a href="pycharm://open?file=busqueda_binaria.py&amp;line=11" class="text-secondary"><button class="btn btn-outline-dark">busqueda_binaria.py, start pos: (11, 28), end pos: (11, 29)</button></a></pre><pre>operator: core/ReplaceBinaryOperator_Sub_RShift, occurrence: 1, definition_name: busqueda_binaria</pre><div class="alert alert-secondary"><pre class="diff">--- mutation diff ---
+--- abusqueda_binaria.py
++++ bbusqueda_binaria.py
+@@ -8,6 +8,6 @@
+         elif lista[medio] &lt; objetivo:
+             izquierda = medio + 1
+         else:
+-            derecha = medio - 1
++            derecha = medio &gt;&gt; 1
+     return -1
+ </pre></div><div class="alert alert-secondary"><pre class="diff">timeout</pre></div></div></div></div></div><div class="mb-1" id="job_list___sub_accordion_37"><div class="card"><a data-toggle="collapse" data-target="#job_list___sub_collapse_37_1" aria-expanded="false" aria-controls="job_list___sub_collapse_37_1" href="#" class="job_list___sub_multi_heading"><div role="alert" class="card-header alert-success" id="job_list___sub_heading_37_1"><button class="btn btn-outline-success"><span class="job_id">37 : Job ID e25793ab0d3b4345994c08367fde3f03</span></button></div></a><div aria-labelledby="job_list___sub_heading_37_1" data-parent="#job_list___sub_accordion_37" class="collapse job_list___sub_multi_collapse" id="job_list___sub_collapse_37_1"><div class="card-body"><div class="work-item"><div class="alert alert-success test-outcome" role="alert"><p>worker outcome: normal</p><p>test outcome: killed</p></div></div><pre class="location"><a href="pycharm://open?file=busqueda_binaria.py&amp;line=3" class="text-secondary"><button class="btn btn-outline-dark">busqueda_binaria.py, start pos: (3, 25), end pos: (3, 26)</button></a></pre><pre>operator: core/ReplaceBinaryOperator_Sub_LShift, occurrence: 0, definition_name: busqueda_binaria</pre><div class="alert alert-secondary"><pre class="diff">--- mutation diff ---
+--- abusqueda_binaria.py
++++ bbusqueda_binaria.py
+@@ -1,6 +1,6 @@
+ def busqueda_binaria(lista, objetivo):
+     izquierda = 0
+-    derecha = len(lista) - 1
++    derecha = len(lista) &lt;&lt; 1
+     while izquierda &lt;= derecha:
+         medio = (izquierda + derecha) // 2
+         if lista[medio] == objetivo:</pre></div><div class="alert alert-secondary"><pre class="diff">F
+=================================== FAILURES ===================================
+___________________________ test_elemento_en_inicio ____________________________
+
+    def test_elemento_en_inicio():
+&gt;       assert busqueda_binaria([1, 3, 5, 7, 9], 1) == 0
+
+test_busqueda_binaria.py:4: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+lista = [1, 3, 5, 7, 9], objetivo = 1
+
+    def busqueda_binaria(lista, objetivo):
+        izquierda = 0
+        derecha = len(lista) &lt;&lt; 1
+        while izquierda &lt;= derecha:
+            medio = (izquierda + derecha) // 2
+&gt;           if lista[medio] == objetivo:
+E           IndexError: list index out of range
+
+busqueda_binaria.py:6: IndexError
+=========================== short test summary info ============================
+FAILED test_busqueda_binaria.py::test_elemento_en_inicio - IndexError: list i...
+!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!
+1 failed in 0.06s
+</pre></div></div></div></div></div><div class="mb-1" id="job_list___sub_accordion_38"><div class="card"><a data-toggle="collapse" data-target="#job_list___sub_collapse_38_1" aria-expanded="false" aria-controls="job_list___sub_collapse_38_1" href="#" class="job_list___sub_multi_heading"><div role="alert" class="card-header alert-success" id="job_list___sub_heading_38_1"><button class="btn btn-outline-success"><span class="job_id">38 : Job ID 3a4a092e314d489d904f19cd7be4232e</span></button></div></a><div aria-labelledby="job_list___sub_heading_38_1" data-parent="#job_list___sub_accordion_38" class="collapse job_list___sub_multi_collapse" id="job_list___sub_collapse_38_1"><div class="card-body"><div class="work-item"><div class="alert alert-success test-outcome" role="alert"><p>worker outcome: normal</p><p>test outcome: killed</p></div></div><pre class="location"><a href="pycharm://open?file=busqueda_binaria.py&amp;line=11" class="text-secondary"><button class="btn btn-outline-dark">busqueda_binaria.py, start pos: (11, 28), end pos: (11, 29)</button></a></pre><pre>operator: core/ReplaceBinaryOperator_Sub_LShift, occurrence: 1, definition_name: busqueda_binaria</pre><div class="alert alert-secondary"><pre class="diff">--- mutation diff ---
+--- abusqueda_binaria.py
++++ bbusqueda_binaria.py
+@@ -8,6 +8,6 @@
+         elif lista[medio] &lt; objetivo:
+             izquierda = medio + 1
+         else:
+-            derecha = medio - 1
++            derecha = medio &lt;&lt; 1
+     return -1
+ </pre></div><div class="alert alert-secondary"><pre class="diff">timeout</pre></div></div></div></div></div><div class="mb-1" id="job_list___sub_accordion_39"><div class="card"><a data-toggle="collapse" data-target="#job_list___sub_collapse_39_1" aria-expanded="false" aria-controls="job_list___sub_collapse_39_1" href="#" class="job_list___sub_multi_heading"><div role="alert" class="card-header alert-danger" id="job_list___sub_heading_39_1"><button class="btn btn-outline-danger"><span class="job_id">39 : Job ID 6a5a0226abdd441f9a0754d551ba5818</span></button></div></a><div aria-labelledby="job_list___sub_heading_39_1" data-parent="#job_list___sub_accordion_39" class="collapse job_list___sub_multi_collapse" id="job_list___sub_collapse_39_1"><div class="card-body"><div class="work-item"><div class="alert alert-danger test-outcome" role="alert"><p>SURVIVED</p><p>worker outcome: normal</p><p>test outcome: survived</p></div></div><pre class="location"><a href="pycharm://open?file=busqueda_binaria.py&amp;line=3" class="text-secondary"><button class="btn btn-outline-dark">busqueda_binaria.py, start pos: (3, 25), end pos: (3, 26)</button></a></pre><pre>operator: core/ReplaceBinaryOperator_Sub_BitOr, occurrence: 0, definition_name: busqueda_binaria</pre><div class="alert alert-secondary"><pre class="diff">--- mutation diff ---
+--- abusqueda_binaria.py
++++ bbusqueda_binaria.py
+@@ -1,6 +1,6 @@
+ def busqueda_binaria(lista, objetivo):
+     izquierda = 0
+-    derecha = len(lista) - 1
++    derecha = len(lista) | 1
+     while izquierda &lt;= derecha:
+         medio = (izquierda + derecha) // 2
+         if lista[medio] == objetivo:</pre></div><div class="alert alert-secondary"><pre class="diff">........                                                                 [100%]
+8 passed in 0.02s
+</pre></div></div></div></div></div><div class="mb-1" id="job_list___sub_accordion_40"><div class="card"><a data-toggle="collapse" data-target="#job_list___sub_collapse_40_1" aria-expanded="false" aria-controls="job_list___sub_collapse_40_1" href="#" class="job_list___sub_multi_heading"><div role="alert" class="card-header alert-success" id="job_list___sub_heading_40_1"><button class="btn btn-outline-success"><span class="job_id">40 : Job ID 9fb80f5832a04a76bdae40116c4ef0c0</span></button></div></a><div aria-labelledby="job_list___sub_heading_40_1" data-parent="#job_list___sub_accordion_40" class="collapse job_list___sub_multi_collapse" id="job_list___sub_collapse_40_1"><div class="card-body"><div class="work-item"><div class="alert alert-success test-outcome" role="alert"><p>worker outcome: normal</p><p>test outcome: killed</p></div></div><pre class="location"><a href="pycharm://open?file=busqueda_binaria.py&amp;line=11" class="text-secondary"><button class="btn btn-outline-dark">busqueda_binaria.py, start pos: (11, 28), end pos: (11, 29)</button></a></pre><pre>operator: core/ReplaceBinaryOperator_Sub_BitOr, occurrence: 1, definition_name: busqueda_binaria</pre><div class="alert alert-secondary"><pre class="diff">--- mutation diff ---
+--- abusqueda_binaria.py
++++ bbusqueda_binaria.py
+@@ -8,6 +8,6 @@
+         elif lista[medio] &lt; objetivo:
+             izquierda = medio + 1
+         else:
+-            derecha = medio - 1
++            derecha = medio | 1
+     return -1
+ </pre></div><div class="alert alert-secondary"><pre class="diff">timeout</pre></div></div></div></div></div><div class="mb-1" id="job_list___sub_accordion_41"><div class="card"><a data-toggle="collapse" data-target="#job_list___sub_collapse_41_1" aria-expanded="false" aria-controls="job_list___sub_collapse_41_1" href="#" class="job_list___sub_multi_heading"><div role="alert" class="card-header alert-success" id="job_list___sub_heading_41_1"><button class="btn btn-outline-success"><span class="job_id">41 : Job ID 083ef2c3d7a6446eb1346f591e8eef78</span></button></div></a><div aria-labelledby="job_list___sub_heading_41_1" data-parent="#job_list___sub_accordion_41" class="collapse job_list___sub_multi_collapse" id="job_list___sub_collapse_41_1"><div class="card-body"><div class="work-item"><div class="alert alert-success test-outcome" role="alert"><p>worker outcome: normal</p><p>test outcome: killed</p></div></div><pre class="location"><a href="pycharm://open?file=busqueda_binaria.py&amp;line=3" class="text-secondary"><button class="btn btn-outline-dark">busqueda_binaria.py, start pos: (3, 25), end pos: (3, 26)</button></a></pre><pre>operator: core/ReplaceBinaryOperator_Sub_BitAnd, occurrence: 0, definition_name: busqueda_binaria</pre><div class="alert alert-secondary"><pre class="diff">--- mutation diff ---
+--- abusqueda_binaria.py
++++ bbusqueda_binaria.py
+@@ -1,6 +1,6 @@
+ def busqueda_binaria(lista, objetivo):
+     izquierda = 0
+-    derecha = len(lista) - 1
++    derecha = len(lista) &amp; 1
+     while izquierda &lt;= derecha:
+         medio = (izquierda + derecha) // 2
+         if lista[medio] == objetivo:</pre></div><div class="alert alert-secondary"><pre class="diff">.F
+=================================== FAILURES ===================================
+____________________________ test_elemento_en_medio ____________________________
+
+    def test_elemento_en_medio():
+&gt;       assert busqueda_binaria([1, 3, 5, 7, 9], 5) == 2
+E       assert -1 == 2
+E        +  where -1 = busqueda_binaria([1, 3, 5, 7, 9], 5)
+
+test_busqueda_binaria.py:7: AssertionError
+=========================== short test summary info ============================
+FAILED test_busqueda_binaria.py::test_elemento_en_medio - assert -1 == 2
+!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!
+1 failed, 1 passed in 0.04s
+</pre></div></div></div></div></div><div class="mb-1" id="job_list___sub_accordion_42"><div class="card"><a data-toggle="collapse" data-target="#job_list___sub_collapse_42_1" aria-expanded="false" aria-controls="job_list___sub_collapse_42_1" href="#" class="job_list___sub_multi_heading"><div role="alert" class="card-header alert-success" id="job_list___sub_heading_42_1"><button class="btn btn-outline-success"><span class="job_id">42 : Job ID 2485b2a1a1ad4c68922d5a1f165e73bb</span></button></div></a><div aria-labelledby="job_list___sub_heading_42_1" data-parent="#job_list___sub_accordion_42" class="collapse job_list___sub_multi_collapse" id="job_list___sub_collapse_42_1"><div class="card-body"><div class="work-item"><div class="alert alert-success test-outcome" role="alert"><p>worker outcome: normal</p><p>test outcome: killed</p></div></div><pre class="location"><a href="pycharm://open?file=busqueda_binaria.py&amp;line=11" class="text-secondary"><button class="btn btn-outline-dark">busqueda_binaria.py, start pos: (11, 28), end pos: (11, 29)</button></a></pre><pre>operator: core/ReplaceBinaryOperator_Sub_BitAnd, occurrence: 1, definition_name: busqueda_binaria</pre><div class="alert alert-secondary"><pre class="diff">--- mutation diff ---
+--- abusqueda_binaria.py
++++ bbusqueda_binaria.py
+@@ -8,6 +8,6 @@
+         elif lista[medio] &lt; objetivo:
+             izquierda = medio + 1
+         else:
+-            derecha = medio - 1
++            derecha = medio &amp; 1
+     return -1
+ </pre></div><div class="alert alert-secondary"><pre class="diff">timeout</pre></div></div></div></div></div><div class="mb-1" id="job_list___sub_accordion_43"><div class="card"><a data-toggle="collapse" data-target="#job_list___sub_collapse_43_1" aria-expanded="false" aria-controls="job_list___sub_collapse_43_1" href="#" class="job_list___sub_multi_heading"><div role="alert" class="card-header alert-danger" id="job_list___sub_heading_43_1"><button class="btn btn-outline-danger"><span class="job_id">43 : Job ID c021f0f8615143ad9529fb8bff0eaf54</span></button></div></a><div aria-labelledby="job_list___sub_heading_43_1" data-parent="#job_list___sub_accordion_43" class="collapse job_list___sub_multi_collapse" id="job_list___sub_collapse_43_1"><div class="card-body"><div class="work-item"><div class="alert alert-danger test-outcome" role="alert"><p>SURVIVED</p><p>worker outcome: normal</p><p>test outcome: survived</p></div></div><pre class="location"><a href="pycharm://open?file=busqueda_binaria.py&amp;line=3" class="text-secondary"><button class="btn btn-outline-dark">busqueda_binaria.py, start pos: (3, 25), end pos: (3, 26)</button></a></pre><pre>operator: core/ReplaceBinaryOperator_Sub_BitXor, occurrence: 0, definition_name: busqueda_binaria</pre><div class="alert alert-secondary"><pre class="diff">--- mutation diff ---
+--- abusqueda_binaria.py
++++ bbusqueda_binaria.py
+@@ -1,6 +1,6 @@
+ def busqueda_binaria(lista, objetivo):
+     izquierda = 0
+-    derecha = len(lista) - 1
++    derecha = len(lista) ^ 1
+     while izquierda &lt;= derecha:
+         medio = (izquierda + derecha) // 2
+         if lista[medio] == objetivo:</pre></div><div class="alert alert-secondary"><pre class="diff">........                                                                 [100%]
+8 passed in 0.02s
+</pre></div></div></div></div></div><div class="mb-1" id="job_list___sub_accordion_44"><div class="card"><a data-toggle="collapse" data-target="#job_list___sub_collapse_44_1" aria-expanded="false" aria-controls="job_list___sub_collapse_44_1" href="#" class="job_list___sub_multi_heading"><div role="alert" class="card-header alert-success" id="job_list___sub_heading_44_1"><button class="btn btn-outline-success"><span class="job_id">44 : Job ID 906318c43291404a96eaf2601bf61e66</span></button></div></a><div aria-labelledby="job_list___sub_heading_44_1" data-parent="#job_list___sub_accordion_44" class="collapse job_list___sub_multi_collapse" id="job_list___sub_collapse_44_1"><div class="card-body"><div class="work-item"><div class="alert alert-success test-outcome" role="alert"><p>worker outcome: normal</p><p>test outcome: killed</p></div></div><pre class="location"><a href="pycharm://open?file=busqueda_binaria.py&amp;line=11" class="text-secondary"><button class="btn btn-outline-dark">busqueda_binaria.py, start pos: (11, 28), end pos: (11, 29)</button></a></pre><pre>operator: core/ReplaceBinaryOperator_Sub_BitXor, occurrence: 1, definition_name: busqueda_binaria</pre><div class="alert alert-secondary"><pre class="diff">--- mutation diff ---
+--- abusqueda_binaria.py
++++ bbusqueda_binaria.py
+@@ -8,6 +8,6 @@
+         elif lista[medio] &lt; objetivo:
+             izquierda = medio + 1
+         else:
+-            derecha = medio - 1
++            derecha = medio ^ 1
+     return -1
+ </pre></div><div class="alert alert-secondary"><pre class="diff">timeout</pre></div></div></div></div></div><div class="mb-1" id="job_list___sub_accordion_45"><div class="card"><a data-toggle="collapse" data-target="#job_list___sub_collapse_45_1" aria-expanded="false" aria-controls="job_list___sub_collapse_45_1" href="#" class="job_list___sub_multi_heading"><div role="alert" class="card-header alert-success" id="job_list___sub_heading_45_1"><button class="btn btn-outline-success"><span class="job_id">45 : Job ID b9bec38d7c7544ababc9d59fa1dad2ed</span></button></div></a><div aria-labelledby="job_list___sub_heading_45_1" data-parent="#job_list___sub_accordion_45" class="collapse job_list___sub_multi_collapse" id="job_list___sub_collapse_45_1"><div class="card-body"><div class="work-item"><div class="alert alert-success test-outcome" role="alert"><p>worker outcome: normal</p><p>test outcome: killed</p></div></div><pre class="location"><a href="pycharm://open?file=busqueda_binaria.py&amp;line=5" class="text-secondary"><button class="btn btn-outline-dark">busqueda_binaria.py, start pos: (5, 38), end pos: (5, 40)</button></a></pre><pre>operator: core/ReplaceBinaryOperator_FloorDiv_Add, occurrence: 0, definition_name: busqueda_binaria</pre><div class="alert alert-secondary"><pre class="diff">--- mutation diff ---
+--- abusqueda_binaria.py
++++ bbusqueda_binaria.py
+@@ -2,7 +2,7 @@
+     izquierda = 0
+     derecha = len(lista) - 1
+     while izquierda &lt;= derecha:
+-        medio = (izquierda + derecha) // 2
++        medio = (izquierda + derecha) + 2
+         if lista[medio] == objetivo:
+             return medio
+         elif lista[medio] &lt; objetivo:</pre></div><div class="alert alert-secondary"><pre class="diff">F
+=================================== FAILURES ===================================
+___________________________ test_elemento_en_inicio ____________________________
+
+    def test_elemento_en_inicio():
+&gt;       assert busqueda_binaria([1, 3, 5, 7, 9], 1) == 0
+
+test_busqueda_binaria.py:4: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+lista = [1, 3, 5, 7, 9], objetivo = 1
+
+    def busqueda_binaria(lista, objetivo):
+        izquierda = 0
+        derecha = len(lista) - 1
+        while izquierda &lt;= derecha:
+            medio = (izquierda + derecha) + 2
+&gt;           if lista[medio] == objetivo:
+E           IndexError: list index out of range
+
+busqueda_binaria.py:6: IndexError
+=========================== short test summary info ============================
+FAILED test_busqueda_binaria.py::test_elemento_en_inicio - IndexError: list i...
+!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!
+1 failed in 0.04s
+</pre></div></div></div></div></div><div class="mb-1" id="job_list___sub_accordion_46"><div class="card"><a data-toggle="collapse" data-target="#job_list___sub_collapse_46_1" aria-expanded="false" aria-controls="job_list___sub_collapse_46_1" href="#" class="job_list___sub_multi_heading"><div role="alert" class="card-header alert-success" id="job_list___sub_heading_46_1"><button class="btn btn-outline-success"><span class="job_id">46 : Job ID f8fde6f32276459b9144940fdcb91e74</span></button></div></a><div aria-labelledby="job_list___sub_heading_46_1" data-parent="#job_list___sub_accordion_46" class="collapse job_list___sub_multi_collapse" id="job_list___sub_collapse_46_1"><div class="card-body"><div class="work-item"><div class="alert alert-success test-outcome" role="alert"><p>worker outcome: normal</p><p>test outcome: killed</p></div></div><pre class="location"><a href="pycharm://open?file=busqueda_binaria.py&amp;line=5" class="text-secondary"><button class="btn btn-outline-dark">busqueda_binaria.py, start pos: (5, 38), end pos: (5, 40)</button></a></pre><pre>operator: core/ReplaceBinaryOperator_FloorDiv_Sub, occurrence: 0, definition_name: busqueda_binaria</pre><div class="alert alert-secondary"><pre class="diff">--- mutation diff ---
+--- abusqueda_binaria.py
++++ bbusqueda_binaria.py
+@@ -2,7 +2,7 @@
+     izquierda = 0
+     derecha = len(lista) - 1
+     while izquierda &lt;= derecha:
+-        medio = (izquierda + derecha) // 2
++        medio = (izquierda + derecha) - 2
+         if lista[medio] == objetivo:
+             return medio
+         elif lista[medio] &lt; objetivo:</pre></div><div class="alert alert-secondary"><pre class="diff">F
+=================================== FAILURES ===================================
+___________________________ test_elemento_en_inicio ____________________________
+
+    def test_elemento_en_inicio():
+&gt;       assert busqueda_binaria([1, 3, 5, 7, 9], 1) == 0
+E       assert -1 == 0
+E        +  where -1 = busqueda_binaria([1, 3, 5, 7, 9], 1)
+
+test_busqueda_binaria.py:4: AssertionError
+=========================== short test summary info ============================
+FAILED test_busqueda_binaria.py::test_elemento_en_inicio - assert -1 == 0
+!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!
+1 failed in 0.05s
+</pre></div></div></div></div></div><div class="mb-1" id="job_list___sub_accordion_47"><div class="card"><a data-toggle="collapse" data-target="#job_list___sub_collapse_47_1" aria-expanded="false" aria-controls="job_list___sub_collapse_47_1" href="#" class="job_list___sub_multi_heading"><div role="alert" class="card-header alert-success" id="job_list___sub_heading_47_1"><button class="btn btn-outline-success"><span class="job_id">47 : Job ID 87dd660dde5f4214870ff18c2f3faaf8</span></button></div></a><div aria-labelledby="job_list___sub_heading_47_1" data-parent="#job_list___sub_accordion_47" class="collapse job_list___sub_multi_collapse" id="job_list___sub_collapse_47_1"><div class="card-body"><div class="work-item"><div class="alert alert-success test-outcome" role="alert"><p>worker outcome: normal</p><p>test outcome: killed</p></div></div><pre class="location"><a href="pycharm://open?file=busqueda_binaria.py&amp;line=5" class="text-secondary"><button class="btn btn-outline-dark">busqueda_binaria.py, start pos: (5, 38), end pos: (5, 40)</button></a></pre><pre>operator: core/ReplaceBinaryOperator_FloorDiv_Mul, occurrence: 0, definition_name: busqueda_binaria</pre><div class="alert alert-secondary"><pre class="diff">--- mutation diff ---
+--- abusqueda_binaria.py
++++ bbusqueda_binaria.py
+@@ -2,7 +2,7 @@
+     izquierda = 0
+     derecha = len(lista) - 1
+     while izquierda &lt;= derecha:
+-        medio = (izquierda + derecha) // 2
++        medio = (izquierda + derecha) * 2
+         if lista[medio] == objetivo:
+             return medio
+         elif lista[medio] &lt; objetivo:</pre></div><div class="alert alert-secondary"><pre class="diff">F
+=================================== FAILURES ===================================
+___________________________ test_elemento_en_inicio ____________________________
+
+    def test_elemento_en_inicio():
+&gt;       assert busqueda_binaria([1, 3, 5, 7, 9], 1) == 0
+
+test_busqueda_binaria.py:4: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+lista = [1, 3, 5, 7, 9], objetivo = 1
+
+    def busqueda_binaria(lista, objetivo):
+        izquierda = 0
+        derecha = len(lista) - 1
+        while izquierda &lt;= derecha:
+            medio = (izquierda + derecha) * 2
+&gt;           if lista[medio] == objetivo:
+E           IndexError: list index out of range
+
+busqueda_binaria.py:6: IndexError
+=========================== short test summary info ============================
+FAILED test_busqueda_binaria.py::test_elemento_en_inicio - IndexError: list i...
+!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!
+1 failed in 0.04s
+</pre></div></div></div></div></div><div class="mb-1" id="job_list___sub_accordion_48"><div class="card"><a data-toggle="collapse" data-target="#job_list___sub_collapse_48_1" aria-expanded="false" aria-controls="job_list___sub_collapse_48_1" href="#" class="job_list___sub_multi_heading"><div role="alert" class="card-header alert-success" id="job_list___sub_heading_48_1"><button class="btn btn-outline-success"><span class="job_id">48 : Job ID 3ca3a9999dc146bcad9d48198f0f5388</span></button></div></a><div aria-labelledby="job_list___sub_heading_48_1" data-parent="#job_list___sub_accordion_48" class="collapse job_list___sub_multi_collapse" id="job_list___sub_collapse_48_1"><div class="card-body"><div class="work-item"><div class="alert alert-success test-outcome" role="alert"><p>worker outcome: normal</p><p>test outcome: killed</p></div></div><pre class="location"><a href="pycharm://open?file=busqueda_binaria.py&amp;line=5" class="text-secondary"><button class="btn btn-outline-dark">busqueda_binaria.py, start pos: (5, 38), end pos: (5, 40)</button></a></pre><pre>operator: core/ReplaceBinaryOperator_FloorDiv_Div, occurrence: 0, definition_name: busqueda_binaria</pre><div class="alert alert-secondary"><pre class="diff">--- mutation diff ---
+--- abusqueda_binaria.py
++++ bbusqueda_binaria.py
+@@ -2,7 +2,7 @@
+     izquierda = 0
+     derecha = len(lista) - 1
+     while izquierda &lt;= derecha:
+-        medio = (izquierda + derecha) // 2
++        medio = (izquierda + derecha) / 2
+         if lista[medio] == objetivo:
+             return medio
+         elif lista[medio] &lt; objetivo:</pre></div><div class="alert alert-secondary"><pre class="diff">F
+=================================== FAILURES ===================================
+___________________________ test_elemento_en_inicio ____________________________
+
+    def test_elemento_en_inicio():
+&gt;       assert busqueda_binaria([1, 3, 5, 7, 9], 1) == 0
+
+test_busqueda_binaria.py:4: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+lista = [1, 3, 5, 7, 9], objetivo = 1
+
+    def busqueda_binaria(lista, objetivo):
+        izquierda = 0
+        derecha = len(lista) - 1
+        while izquierda &lt;= derecha:
+            medio = (izquierda + derecha) / 2
+&gt;           if lista[medio] == objetivo:
+E           TypeError: list indices must be integers or slices, not float
+
+busqueda_binaria.py:6: TypeError
+=========================== short test summary info ============================
+FAILED test_busqueda_binaria.py::test_elemento_en_inicio - TypeError: list in...
+!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!
+1 failed in 0.05s
+</pre></div></div></div></div></div><div class="mb-1" id="job_list___sub_accordion_49"><div class="card"><a data-toggle="collapse" data-target="#job_list___sub_collapse_49_1" aria-expanded="false" aria-controls="job_list___sub_collapse_49_1" href="#" class="job_list___sub_multi_heading"><div role="alert" class="card-header alert-success" id="job_list___sub_heading_49_1"><button class="btn btn-outline-success"><span class="job_id">49 : Job ID 7d84898e21ed446a9dfc15949518386d</span></button></div></a><div aria-labelledby="job_list___sub_heading_49_1" data-parent="#job_list___sub_accordion_49" class="collapse job_list___sub_multi_collapse" id="job_list___sub_collapse_49_1"><div class="card-body"><div class="work-item"><div class="alert alert-success test-outcome" role="alert"><p>worker outcome: normal</p><p>test outcome: killed</p></div></div><pre class="location"><a href="pycharm://open?file=busqueda_binaria.py&amp;line=5" class="text-secondary"><button class="btn btn-outline-dark">busqueda_binaria.py, start pos: (5, 38), end pos: (5, 40)</button></a></pre><pre>operator: core/ReplaceBinaryOperator_FloorDiv_Mod, occurrence: 0, definition_name: busqueda_binaria</pre><div class="alert alert-secondary"><pre class="diff">--- mutation diff ---
+--- abusqueda_binaria.py
++++ bbusqueda_binaria.py
+@@ -2,7 +2,7 @@
+     izquierda = 0
+     derecha = len(lista) - 1
+     while izquierda &lt;= derecha:
+-        medio = (izquierda + derecha) // 2
++        medio = (izquierda + derecha) % 2
+         if lista[medio] == objetivo:
+             return medio
+         elif lista[medio] &lt; objetivo:</pre></div><div class="alert alert-secondary"><pre class="diff">timeout</pre></div></div></div></div></div><div class="mb-1" id="job_list___sub_accordion_50"><div class="card"><a data-toggle="collapse" data-target="#job_list___sub_collapse_50_1" aria-expanded="false" aria-controls="job_list___sub_collapse_50_1" href="#" class="job_list___sub_multi_heading"><div role="alert" class="card-header alert-success" id="job_list___sub_heading_50_1"><button class="btn btn-outline-success"><span class="job_id">50 : Job ID f1a3f14b86e94989bbc755bbe962fc0c</span></button></div></a><div aria-labelledby="job_list___sub_heading_50_1" data-parent="#job_list___sub_accordion_50" class="collapse job_list___sub_multi_collapse" id="job_list___sub_collapse_50_1"><div class="card-body"><div class="work-item"><div class="alert alert-success test-outcome" role="alert"><p>worker outcome: normal</p><p>test outcome: killed</p></div></div><pre class="location"><a href="pycharm://open?file=busqueda_binaria.py&amp;line=5" class="text-secondary"><button class="btn btn-outline-dark">busqueda_binaria.py, start pos: (5, 38), end pos: (5, 40)</button></a></pre><pre>operator: core/ReplaceBinaryOperator_FloorDiv_Pow, occurrence: 0, definition_name: busqueda_binaria</pre><div class="alert alert-secondary"><pre class="diff">--- mutation diff ---
+--- abusqueda_binaria.py
++++ bbusqueda_binaria.py
+@@ -2,7 +2,7 @@
+     izquierda = 0
+     derecha = len(lista) - 1
+     while izquierda &lt;= derecha:
+-        medio = (izquierda + derecha) // 2
++        medio = (izquierda + derecha) ** 2
+         if lista[medio] == objetivo:
+             return medio
+         elif lista[medio] &lt; objetivo:</pre></div><div class="alert alert-secondary"><pre class="diff">F
+=================================== FAILURES ===================================
+___________________________ test_elemento_en_inicio ____________________________
+
+    def test_elemento_en_inicio():
+&gt;       assert busqueda_binaria([1, 3, 5, 7, 9], 1) == 0
+
+test_busqueda_binaria.py:4: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+lista = [1, 3, 5, 7, 9], objetivo = 1
+
+    def busqueda_binaria(lista, objetivo):
+        izquierda = 0
+        derecha = len(lista) - 1
+        while izquierda &lt;= derecha:
+            medio = (izquierda + derecha) ** 2
+&gt;           if lista[medio] == objetivo:
+E           IndexError: list index out of range
+
+busqueda_binaria.py:6: IndexError
+=========================== short test summary info ============================
+FAILED test_busqueda_binaria.py::test_elemento_en_inicio - IndexError: list i...
+!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!
+1 failed in 0.04s
+</pre></div></div></div></div></div><div class="mb-1" id="job_list___sub_accordion_51"><div class="card"><a data-toggle="collapse" data-target="#job_list___sub_collapse_51_1" aria-expanded="false" aria-controls="job_list___sub_collapse_51_1" href="#" class="job_list___sub_multi_heading"><div role="alert" class="card-header alert-success" id="job_list___sub_heading_51_1"><button class="btn btn-outline-success"><span class="job_id">51 : Job ID ba83a7a433cb4f0ba3cebb2c4140665c</span></button></div></a><div aria-labelledby="job_list___sub_heading_51_1" data-parent="#job_list___sub_accordion_51" class="collapse job_list___sub_multi_collapse" id="job_list___sub_collapse_51_1"><div class="card-body"><div class="work-item"><div class="alert alert-success test-outcome" role="alert"><p>worker outcome: normal</p><p>test outcome: killed</p></div></div><pre class="location"><a href="pycharm://open?file=busqueda_binaria.py&amp;line=5" class="text-secondary"><button class="btn btn-outline-dark">busqueda_binaria.py, start pos: (5, 38), end pos: (5, 40)</button></a></pre><pre>operator: core/ReplaceBinaryOperator_FloorDiv_RShift, occurrence: 0, definition_name: busqueda_binaria</pre><div class="alert alert-secondary"><pre class="diff">--- mutation diff ---
+--- abusqueda_binaria.py
++++ bbusqueda_binaria.py
+@@ -2,7 +2,7 @@
+     izquierda = 0
+     derecha = len(lista) - 1
+     while izquierda &lt;= derecha:
+-        medio = (izquierda + derecha) // 2
++        medio = (izquierda + derecha) &gt;&gt; 2
+         if lista[medio] == objetivo:
+             return medio
+         elif lista[medio] &lt; objetivo:</pre></div><div class="alert alert-secondary"><pre class="diff">timeout</pre></div></div></div></div></div><div class="mb-1" id="job_list___sub_accordion_52"><div class="card"><a data-toggle="collapse" data-target="#job_list___sub_collapse_52_1" aria-expanded="false" aria-controls="job_list___sub_collapse_52_1" href="#" class="job_list___sub_multi_heading"><div role="alert" class="card-header alert-success" id="job_list___sub_heading_52_1"><button class="btn btn-outline-success"><span class="job_id">52 : Job ID 1997d10a733b4c96a1ace0876aa07387</span></button></div></a><div aria-labelledby="job_list___sub_heading_52_1" data-parent="#job_list___sub_accordion_52" class="collapse job_list___sub_multi_collapse" id="job_list___sub_collapse_52_1"><div class="card-body"><div class="work-item"><div class="alert alert-success test-outcome" role="alert"><p>worker outcome: normal</p><p>test outcome: killed</p></div></div><pre class="location"><a href="pycharm://open?file=busqueda_binaria.py&amp;line=5" class="text-secondary"><button class="btn btn-outline-dark">busqueda_binaria.py, start pos: (5, 38), end pos: (5, 40)</button></a></pre><pre>operator: core/ReplaceBinaryOperator_FloorDiv_LShift, occurrence: 0, definition_name: busqueda_binaria</pre><div class="alert alert-secondary"><pre class="diff">--- mutation diff ---
+--- abusqueda_binaria.py
++++ bbusqueda_binaria.py
+@@ -2,7 +2,7 @@
+     izquierda = 0
+     derecha = len(lista) - 1
+     while izquierda &lt;= derecha:
+-        medio = (izquierda + derecha) // 2
++        medio = (izquierda + derecha) &lt;&lt; 2
+         if lista[medio] == objetivo:
+             return medio
+         elif lista[medio] &lt; objetivo:</pre></div><div class="alert alert-secondary"><pre class="diff">F
+=================================== FAILURES ===================================
+___________________________ test_elemento_en_inicio ____________________________
+
+    def test_elemento_en_inicio():
+&gt;       assert busqueda_binaria([1, 3, 5, 7, 9], 1) == 0
+
+test_busqueda_binaria.py:4: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+lista = [1, 3, 5, 7, 9], objetivo = 1
+
+    def busqueda_binaria(lista, objetivo):
+        izquierda = 0
+        derecha = len(lista) - 1
+        while izquierda &lt;= derecha:
+            medio = (izquierda + derecha) &lt;&lt; 2
+&gt;           if lista[medio] == objetivo:
+E           IndexError: list index out of range
+
+busqueda_binaria.py:6: IndexError
+=========================== short test summary info ============================
+FAILED test_busqueda_binaria.py::test_elemento_en_inicio - IndexError: list i...
+!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!
+1 failed in 0.04s
+</pre></div></div></div></div></div><div class="mb-1" id="job_list___sub_accordion_53"><div class="card"><a data-toggle="collapse" data-target="#job_list___sub_collapse_53_1" aria-expanded="false" aria-controls="job_list___sub_collapse_53_1" href="#" class="job_list___sub_multi_heading"><div role="alert" class="card-header alert-success" id="job_list___sub_heading_53_1"><button class="btn btn-outline-success"><span class="job_id">53 : Job ID 59b8a3f2de9f44cdb8432c5299e3120b</span></button></div></a><div aria-labelledby="job_list___sub_heading_53_1" data-parent="#job_list___sub_accordion_53" class="collapse job_list___sub_multi_collapse" id="job_list___sub_collapse_53_1"><div class="card-body"><div class="work-item"><div class="alert alert-success test-outcome" role="alert"><p>worker outcome: normal</p><p>test outcome: killed</p></div></div><pre class="location"><a href="pycharm://open?file=busqueda_binaria.py&amp;line=5" class="text-secondary"><button class="btn btn-outline-dark">busqueda_binaria.py, start pos: (5, 38), end pos: (5, 40)</button></a></pre><pre>operator: core/ReplaceBinaryOperator_FloorDiv_BitOr, occurrence: 0, definition_name: busqueda_binaria</pre><div class="alert alert-secondary"><pre class="diff">--- mutation diff ---
+--- abusqueda_binaria.py
++++ bbusqueda_binaria.py
+@@ -2,7 +2,7 @@
+     izquierda = 0
+     derecha = len(lista) - 1
+     while izquierda &lt;= derecha:
+-        medio = (izquierda + derecha) // 2
++        medio = (izquierda + derecha) | 2
+         if lista[medio] == objetivo:
+             return medio
+         elif lista[medio] &lt; objetivo:</pre></div><div class="alert alert-secondary"><pre class="diff">F
+=================================== FAILURES ===================================
+___________________________ test_elemento_en_inicio ____________________________
+
+    def test_elemento_en_inicio():
+&gt;       assert busqueda_binaria([1, 3, 5, 7, 9], 1) == 0
+
+test_busqueda_binaria.py:4: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+lista = [1, 3, 5, 7, 9], objetivo = 1
+
+    def busqueda_binaria(lista, objetivo):
+        izquierda = 0
+        derecha = len(lista) - 1
+        while izquierda &lt;= derecha:
+            medio = (izquierda + derecha) | 2
+&gt;           if lista[medio] == objetivo:
+E           IndexError: list index out of range
+
+busqueda_binaria.py:6: IndexError
+=========================== short test summary info ============================
+FAILED test_busqueda_binaria.py::test_elemento_en_inicio - IndexError: list i...
+!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!
+1 failed in 0.04s
+</pre></div></div></div></div></div><div class="mb-1" id="job_list___sub_accordion_54"><div class="card"><a data-toggle="collapse" data-target="#job_list___sub_collapse_54_1" aria-expanded="false" aria-controls="job_list___sub_collapse_54_1" href="#" class="job_list___sub_multi_heading"><div role="alert" class="card-header alert-success" id="job_list___sub_heading_54_1"><button class="btn btn-outline-success"><span class="job_id">54 : Job ID 9206ffa64b2f446cad9078aa698586e8</span></button></div></a><div aria-labelledby="job_list___sub_heading_54_1" data-parent="#job_list___sub_accordion_54" class="collapse job_list___sub_multi_collapse" id="job_list___sub_collapse_54_1"><div class="card-body"><div class="work-item"><div class="alert alert-success test-outcome" role="alert"><p>worker outcome: normal</p><p>test outcome: killed</p></div></div><pre class="location"><a href="pycharm://open?file=busqueda_binaria.py&amp;line=5" class="text-secondary"><button class="btn btn-outline-dark">busqueda_binaria.py, start pos: (5, 38), end pos: (5, 40)</button></a></pre><pre>operator: core/ReplaceBinaryOperator_FloorDiv_BitAnd, occurrence: 0, definition_name: busqueda_binaria</pre><div class="alert alert-secondary"><pre class="diff">--- mutation diff ---
+--- abusqueda_binaria.py
++++ bbusqueda_binaria.py
+@@ -2,7 +2,7 @@
+     izquierda = 0
+     derecha = len(lista) - 1
+     while izquierda &lt;= derecha:
+-        medio = (izquierda + derecha) // 2
++        medio = (izquierda + derecha) &amp; 2
+         if lista[medio] == objetivo:
+             return medio
+         elif lista[medio] &lt; objetivo:</pre></div><div class="alert alert-secondary"><pre class="diff">timeout</pre></div></div></div></div></div><div class="mb-1" id="job_list___sub_accordion_55"><div class="card"><a data-toggle="collapse" data-target="#job_list___sub_collapse_55_1" aria-expanded="false" aria-controls="job_list___sub_collapse_55_1" href="#" class="job_list___sub_multi_heading"><div role="alert" class="card-header alert-success" id="job_list___sub_heading_55_1"><button class="btn btn-outline-success"><span class="job_id">55 : Job ID f957f85e020b47caac453cfe3b6eef4f</span></button></div></a><div aria-labelledby="job_list___sub_heading_55_1" data-parent="#job_list___sub_accordion_55" class="collapse job_list___sub_multi_collapse" id="job_list___sub_collapse_55_1"><div class="card-body"><div class="work-item"><div class="alert alert-success test-outcome" role="alert"><p>worker outcome: normal</p><p>test outcome: killed</p></div></div><pre class="location"><a href="pycharm://open?file=busqueda_binaria.py&amp;line=5" class="text-secondary"><button class="btn btn-outline-dark">busqueda_binaria.py, start pos: (5, 38), end pos: (5, 40)</button></a></pre><pre>operator: core/ReplaceBinaryOperator_FloorDiv_BitXor, occurrence: 0, definition_name: busqueda_binaria</pre><div class="alert alert-secondary"><pre class="diff">--- mutation diff ---
+--- abusqueda_binaria.py
++++ bbusqueda_binaria.py
+@@ -2,7 +2,7 @@
+     izquierda = 0
+     derecha = len(lista) - 1
+     while izquierda &lt;= derecha:
+-        medio = (izquierda + derecha) // 2
++        medio = (izquierda + derecha) ^ 2
+         if lista[medio] == objetivo:
+             return medio
+         elif lista[medio] &lt; objetivo:</pre></div><div class="alert alert-secondary"><pre class="diff">F
+=================================== FAILURES ===================================
+___________________________ test_elemento_en_inicio ____________________________
+
+    def test_elemento_en_inicio():
+&gt;       assert busqueda_binaria([1, 3, 5, 7, 9], 1) == 0
+
+test_busqueda_binaria.py:4: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+lista = [1, 3, 5, 7, 9], objetivo = 1
+
+    def busqueda_binaria(lista, objetivo):
+        izquierda = 0
+        derecha = len(lista) - 1
+        while izquierda &lt;= derecha:
+            medio = (izquierda + derecha) ^ 2
+&gt;           if lista[medio] == objetivo:
+E           IndexError: list index out of range
+
+busqueda_binaria.py:6: IndexError
+=========================== short test summary info ============================
+FAILED test_busqueda_binaria.py::test_elemento_en_inicio - IndexError: list i...
+!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!
+1 failed in 0.04s
+</pre></div></div></div></div></div><div class="mb-1" id="job_list___sub_accordion_56"><div class="card"><a data-toggle="collapse" data-target="#job_list___sub_collapse_56_1" aria-expanded="false" aria-controls="job_list___sub_collapse_56_1" href="#" class="job_list___sub_multi_heading"><div role="alert" class="card-header alert-success" id="job_list___sub_heading_56_1"><button class="btn btn-outline-success"><span class="job_id">56 : Job ID 27f0b6f2f22a4c01a38d066e3381d30a</span></button></div></a><div aria-labelledby="job_list___sub_heading_56_1" data-parent="#job_list___sub_accordion_56" class="collapse job_list___sub_multi_collapse" id="job_list___sub_collapse_56_1"><div class="card-body"><div class="work-item"><div class="alert alert-success test-outcome" role="alert"><p>worker outcome: normal</p><p>test outcome: killed</p></div></div><pre class="location"><a href="pycharm://open?file=busqueda_binaria.py&amp;line=6" class="text-secondary"><button class="btn btn-outline-dark">busqueda_binaria.py, start pos: (6, 24), end pos: (6, 26)</button></a></pre><pre>operator: core/ReplaceComparisonOperator_Eq_NotEq, occurrence: 0, definition_name: busqueda_binaria</pre><div class="alert alert-secondary"><pre class="diff">--- mutation diff ---
+--- abusqueda_binaria.py
++++ bbusqueda_binaria.py
+@@ -3,7 +3,7 @@
+     derecha = len(lista) - 1
+     while izquierda &lt;= derecha:
+         medio = (izquierda + derecha) // 2
+-        if lista[medio] == objetivo:
++        if lista[medio] != objetivo:
+             return medio
+         elif lista[medio] &lt; objetivo:
+             izquierda = medio + 1</pre></div><div class="alert alert-secondary"><pre class="diff">F
+=================================== FAILURES ===================================
+___________________________ test_elemento_en_inicio ____________________________
+
+    def test_elemento_en_inicio():
+&gt;       assert busqueda_binaria([1, 3, 5, 7, 9], 1) == 0
+E       assert 2 == 0
+E        +  where 2 = busqueda_binaria([1, 3, 5, 7, 9], 1)
+
+test_busqueda_binaria.py:4: AssertionError
+=========================== short test summary info ============================
+FAILED test_busqueda_binaria.py::test_elemento_en_inicio - assert 2 == 0
+!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!
+1 failed in 0.04s
+</pre></div></div></div></div></div><div class="mb-1" id="job_list___sub_accordion_57"><div class="card"><a data-toggle="collapse" data-target="#job_list___sub_collapse_57_1" aria-expanded="false" aria-controls="job_list___sub_collapse_57_1" href="#" class="job_list___sub_multi_heading"><div role="alert" class="card-header alert-success" id="job_list___sub_heading_57_1"><button class="btn btn-outline-success"><span class="job_id">57 : Job ID 1505da112d4e4d9597f1a946139a85b0</span></button></div></a><div aria-labelledby="job_list___sub_heading_57_1" data-parent="#job_list___sub_accordion_57" class="collapse job_list___sub_multi_collapse" id="job_list___sub_collapse_57_1"><div class="card-body"><div class="work-item"><div class="alert alert-success test-outcome" role="alert"><p>worker outcome: normal</p><p>test outcome: killed</p></div></div><pre class="location"><a href="pycharm://open?file=busqueda_binaria.py&amp;line=6" class="text-secondary"><button class="btn btn-outline-dark">busqueda_binaria.py, start pos: (6, 24), end pos: (6, 26)</button></a></pre><pre>operator: core/ReplaceComparisonOperator_Eq_Lt, occurrence: 0, definition_name: busqueda_binaria</pre><div class="alert alert-secondary"><pre class="diff">--- mutation diff ---
+--- abusqueda_binaria.py
++++ bbusqueda_binaria.py
+@@ -3,7 +3,7 @@
+     derecha = len(lista) - 1
+     while izquierda &lt;= derecha:
+         medio = (izquierda + derecha) // 2
+-        if lista[medio] == objetivo:
++        if lista[medio] &lt; objetivo:
+             return medio
+         elif lista[medio] &lt; objetivo:
+             izquierda = medio + 1</pre></div><div class="alert alert-secondary"><pre class="diff">F
+=================================== FAILURES ===================================
+___________________________ test_elemento_en_inicio ____________________________
+
+    def test_elemento_en_inicio():
+&gt;       assert busqueda_binaria([1, 3, 5, 7, 9], 1) == 0
+E       assert -1 == 0
+E        +  where -1 = busqueda_binaria([1, 3, 5, 7, 9], 1)
+
+test_busqueda_binaria.py:4: AssertionError
+=========================== short test summary info ============================
+FAILED test_busqueda_binaria.py::test_elemento_en_inicio - assert -1 == 0
+!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!
+1 failed in 0.04s
+</pre></div></div></div></div></div><div class="mb-1" id="job_list___sub_accordion_58"><div class="card"><a data-toggle="collapse" data-target="#job_list___sub_collapse_58_1" aria-expanded="false" aria-controls="job_list___sub_collapse_58_1" href="#" class="job_list___sub_multi_heading"><div role="alert" class="card-header alert-success" id="job_list___sub_heading_58_1"><button class="btn btn-outline-success"><span class="job_id">58 : Job ID 9e9ec12cf6d44ac8bc18f140f1c31b9e</span></button></div></a><div aria-labelledby="job_list___sub_heading_58_1" data-parent="#job_list___sub_accordion_58" class="collapse job_list___sub_multi_collapse" id="job_list___sub_collapse_58_1"><div class="card-body"><div class="work-item"><div class="alert alert-success test-outcome" role="alert"><p>worker outcome: normal</p><p>test outcome: killed</p></div></div><pre class="location"><a href="pycharm://open?file=busqueda_binaria.py&amp;line=6" class="text-secondary"><button class="btn btn-outline-dark">busqueda_binaria.py, start pos: (6, 24), end pos: (6, 26)</button></a></pre><pre>operator: core/ReplaceComparisonOperator_Eq_LtE, occurrence: 0, definition_name: busqueda_binaria</pre><div class="alert alert-secondary"><pre class="diff">--- mutation diff ---
+--- abusqueda_binaria.py
++++ bbusqueda_binaria.py
+@@ -3,7 +3,7 @@
+     derecha = len(lista) - 1
+     while izquierda &lt;= derecha:
+         medio = (izquierda + derecha) // 2
+-        if lista[medio] == objetivo:
++        if lista[medio] &lt;= objetivo:
+             return medio
+         elif lista[medio] &lt; objetivo:
+             izquierda = medio + 1</pre></div><div class="alert alert-secondary"><pre class="diff">..F
+=================================== FAILURES ===================================
+____________________________ test_elemento_al_final ____________________________
+
+    def test_elemento_al_final():
+&gt;       assert busqueda_binaria([1, 3, 5, 7, 9], 9) == 4
+E       assert 2 == 4
+E        +  where 2 = busqueda_binaria([1, 3, 5, 7, 9], 9)
+
+test_busqueda_binaria.py:10: AssertionError
+=========================== short test summary info ============================
+FAILED test_busqueda_binaria.py::test_elemento_al_final - assert 2 == 4
+!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!
+1 failed, 2 passed in 0.05s
+</pre></div></div></div></div></div><div class="mb-1" id="job_list___sub_accordion_59"><div class="card"><a data-toggle="collapse" data-target="#job_list___sub_collapse_59_1" aria-expanded="false" aria-controls="job_list___sub_collapse_59_1" href="#" class="job_list___sub_multi_heading"><div role="alert" class="card-header alert-success" id="job_list___sub_heading_59_1"><button class="btn btn-outline-success"><span class="job_id">59 : Job ID 351a9f0a8bc94d7286c4429c21bf4c3b</span></button></div></a><div aria-labelledby="job_list___sub_heading_59_1" data-parent="#job_list___sub_accordion_59" class="collapse job_list___sub_multi_collapse" id="job_list___sub_collapse_59_1"><div class="card-body"><div class="work-item"><div class="alert alert-success test-outcome" role="alert"><p>worker outcome: normal</p><p>test outcome: killed</p></div></div><pre class="location"><a href="pycharm://open?file=busqueda_binaria.py&amp;line=6" class="text-secondary"><button class="btn btn-outline-dark">busqueda_binaria.py, start pos: (6, 24), end pos: (6, 26)</button></a></pre><pre>operator: core/ReplaceComparisonOperator_Eq_Gt, occurrence: 0, definition_name: busqueda_binaria</pre><div class="alert alert-secondary"><pre class="diff">--- mutation diff ---
+--- abusqueda_binaria.py
++++ bbusqueda_binaria.py
+@@ -3,7 +3,7 @@
+     derecha = len(lista) - 1
+     while izquierda &lt;= derecha:
+         medio = (izquierda + derecha) // 2
+-        if lista[medio] == objetivo:
++        if lista[medio] &gt; objetivo:
+             return medio
+         elif lista[medio] &lt; objetivo:
+             izquierda = medio + 1</pre></div><div class="alert alert-secondary"><pre class="diff">F
+=================================== FAILURES ===================================
+___________________________ test_elemento_en_inicio ____________________________
+
+    def test_elemento_en_inicio():
+&gt;       assert busqueda_binaria([1, 3, 5, 7, 9], 1) == 0
+E       assert 2 == 0
+E        +  where 2 = busqueda_binaria([1, 3, 5, 7, 9], 1)
+
+test_busqueda_binaria.py:4: AssertionError
+=========================== short test summary info ============================
+FAILED test_busqueda_binaria.py::test_elemento_en_inicio - assert 2 == 0
+!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!
+1 failed in 0.05s
+</pre></div></div></div></div></div><div class="mb-1" id="job_list___sub_accordion_60"><div class="card"><a data-toggle="collapse" data-target="#job_list___sub_collapse_60_1" aria-expanded="false" aria-controls="job_list___sub_collapse_60_1" href="#" class="job_list___sub_multi_heading"><div role="alert" class="card-header alert-success" id="job_list___sub_heading_60_1"><button class="btn btn-outline-success"><span class="job_id">60 : Job ID da95edaa101c42338bb1c63373386b86</span></button></div></a><div aria-labelledby="job_list___sub_heading_60_1" data-parent="#job_list___sub_accordion_60" class="collapse job_list___sub_multi_collapse" id="job_list___sub_collapse_60_1"><div class="card-body"><div class="work-item"><div class="alert alert-success test-outcome" role="alert"><p>worker outcome: normal</p><p>test outcome: killed</p></div></div><pre class="location"><a href="pycharm://open?file=busqueda_binaria.py&amp;line=6" class="text-secondary"><button class="btn btn-outline-dark">busqueda_binaria.py, start pos: (6, 24), end pos: (6, 26)</button></a></pre><pre>operator: core/ReplaceComparisonOperator_Eq_GtE, occurrence: 0, definition_name: busqueda_binaria</pre><div class="alert alert-secondary"><pre class="diff">--- mutation diff ---
+--- abusqueda_binaria.py
++++ bbusqueda_binaria.py
+@@ -3,7 +3,7 @@
+     derecha = len(lista) - 1
+     while izquierda &lt;= derecha:
+         medio = (izquierda + derecha) // 2
+-        if lista[medio] == objetivo:
++        if lista[medio] &gt;= objetivo:
+             return medio
+         elif lista[medio] &lt; objetivo:
+             izquierda = medio + 1</pre></div><div class="alert alert-secondary"><pre class="diff">F
+=================================== FAILURES ===================================
+___________________________ test_elemento_en_inicio ____________________________
+
+    def test_elemento_en_inicio():
+&gt;       assert busqueda_binaria([1, 3, 5, 7, 9], 1) == 0
+E       assert 2 == 0
+E        +  where 2 = busqueda_binaria([1, 3, 5, 7, 9], 1)
+
+test_busqueda_binaria.py:4: AssertionError
+=========================== short test summary info ============================
+FAILED test_busqueda_binaria.py::test_elemento_en_inicio - assert 2 == 0
+!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!
+1 failed in 0.04s
+</pre></div></div></div></div></div><div class="mb-1" id="job_list___sub_accordion_61"><div class="card"><a data-toggle="collapse" data-target="#job_list___sub_collapse_61_1" aria-expanded="false" aria-controls="job_list___sub_collapse_61_1" href="#" class="job_list___sub_multi_heading"><div role="alert" class="card-header alert-danger" id="job_list___sub_heading_61_1"><button class="btn btn-outline-danger"><span class="job_id">61 : Job ID 9d9faa5e31c8445890033c95e67a8e23</span></button></div></a><div aria-labelledby="job_list___sub_heading_61_1" data-parent="#job_list___sub_accordion_61" class="collapse job_list___sub_multi_collapse" id="job_list___sub_collapse_61_1"><div class="card-body"><div class="work-item"><div class="alert alert-danger test-outcome" role="alert"><p>SURVIVED</p><p>worker outcome: normal</p><p>test outcome: survived</p></div></div><pre class="location"><a href="pycharm://open?file=busqueda_binaria.py&amp;line=6" class="text-secondary"><button class="btn btn-outline-dark">busqueda_binaria.py, start pos: (6, 24), end pos: (6, 26)</button></a></pre><pre>operator: core/ReplaceComparisonOperator_Eq_Is, occurrence: 0, definition_name: busqueda_binaria</pre><div class="alert alert-secondary"><pre class="diff">--- mutation diff ---
+--- abusqueda_binaria.py
++++ bbusqueda_binaria.py
+@@ -3,7 +3,7 @@
+     derecha = len(lista) - 1
+     while izquierda &lt;= derecha:
+         medio = (izquierda + derecha) // 2
+-        if lista[medio] == objetivo:
++        if lista[medio] is objetivo:
+             return medio
+         elif lista[medio] &lt; objetivo:
+             izquierda = medio + 1</pre></div><div class="alert alert-secondary"><pre class="diff">........                                                                 [100%]
+8 passed in 0.02s
+</pre></div></div></div></div></div><div class="mb-1" id="job_list___sub_accordion_62"><div class="card"><a data-toggle="collapse" data-target="#job_list___sub_collapse_62_1" aria-expanded="false" aria-controls="job_list___sub_collapse_62_1" href="#" class="job_list___sub_multi_heading"><div role="alert" class="card-header alert-success" id="job_list___sub_heading_62_1"><button class="btn btn-outline-success"><span class="job_id">62 : Job ID 1faae589fcd34b09973dd9e43f30ba31</span></button></div></a><div aria-labelledby="job_list___sub_heading_62_1" data-parent="#job_list___sub_accordion_62" class="collapse job_list___sub_multi_collapse" id="job_list___sub_collapse_62_1"><div class="card-body"><div class="work-item"><div class="alert alert-success test-outcome" role="alert"><p>worker outcome: normal</p><p>test outcome: killed</p></div></div><pre class="location"><a href="pycharm://open?file=busqueda_binaria.py&amp;line=6" class="text-secondary"><button class="btn btn-outline-dark">busqueda_binaria.py, start pos: (6, 24), end pos: (6, 26)</button></a></pre><pre>operator: core/ReplaceComparisonOperator_Eq_IsNot, occurrence: 0, definition_name: busqueda_binaria</pre><div class="alert alert-secondary"><pre class="diff">--- mutation diff ---
+--- abusqueda_binaria.py
++++ bbusqueda_binaria.py
+@@ -3,7 +3,7 @@
+     derecha = len(lista) - 1
+     while izquierda &lt;= derecha:
+         medio = (izquierda + derecha) // 2
+-        if lista[medio] == objetivo:
++        if lista[medio] is not objetivo:
+             return medio
+         elif lista[medio] &lt; objetivo:
+             izquierda = medio + 1</pre></div><div class="alert alert-secondary"><pre class="diff">F
+=================================== FAILURES ===================================
+___________________________ test_elemento_en_inicio ____________________________
+
+    def test_elemento_en_inicio():
+&gt;       assert busqueda_binaria([1, 3, 5, 7, 9], 1) == 0
+E       assert 2 == 0
+E        +  where 2 = busqueda_binaria([1, 3, 5, 7, 9], 1)
+
+test_busqueda_binaria.py:4: AssertionError
+=========================== short test summary info ============================
+FAILED test_busqueda_binaria.py::test_elemento_en_inicio - assert 2 == 0
+!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!
+1 failed in 0.05s
+</pre></div></div></div></div></div><div class="mb-1" id="job_list___sub_accordion_63"><div class="card"><a data-toggle="collapse" data-target="#job_list___sub_collapse_63_1" aria-expanded="false" aria-controls="job_list___sub_collapse_63_1" href="#" class="job_list___sub_multi_heading"><div role="alert" class="card-header alert-success" id="job_list___sub_heading_63_1"><button class="btn btn-outline-success"><span class="job_id">63 : Job ID 8788e2da201b43878a0e43945f07e97d</span></button></div></a><div aria-labelledby="job_list___sub_heading_63_1" data-parent="#job_list___sub_accordion_63" class="collapse job_list___sub_multi_collapse" id="job_list___sub_collapse_63_1"><div class="card-body"><div class="work-item"><div class="alert alert-success test-outcome" role="alert"><p>worker outcome: normal</p><p>test outcome: killed</p></div></div><pre class="location"><a href="pycharm://open?file=busqueda_binaria.py&amp;line=8" class="text-secondary"><button class="btn btn-outline-dark">busqueda_binaria.py, start pos: (8, 26), end pos: (8, 27)</button></a></pre><pre>operator: core/ReplaceComparisonOperator_Lt_Eq, occurrence: 0, definition_name: busqueda_binaria</pre><div class="alert alert-secondary"><pre class="diff">--- mutation diff ---
+--- abusqueda_binaria.py
++++ bbusqueda_binaria.py
+@@ -5,7 +5,7 @@
+         medio = (izquierda + derecha) // 2
+         if lista[medio] == objetivo:
+             return medio
+-        elif lista[medio] &lt; objetivo:
++        elif lista[medio] == objetivo:
+             izquierda = medio + 1
+         else:
+             derecha = medio - 1</pre></div><div class="alert alert-secondary"><pre class="diff">..F
+=================================== FAILURES ===================================
+____________________________ test_elemento_al_final ____________________________
+
+    def test_elemento_al_final():
+&gt;       assert busqueda_binaria([1, 3, 5, 7, 9], 9) == 4
+E       assert -1 == 4
+E        +  where -1 = busqueda_binaria([1, 3, 5, 7, 9], 9)
+
+test_busqueda_binaria.py:10: AssertionError
+=========================== short test summary info ============================
+FAILED test_busqueda_binaria.py::test_elemento_al_final - assert -1 == 4
+!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!
+1 failed, 2 passed in 0.04s
+</pre></div></div></div></div></div><div class="mb-1" id="job_list___sub_accordion_64"><div class="card"><a data-toggle="collapse" data-target="#job_list___sub_collapse_64_1" aria-expanded="false" aria-controls="job_list___sub_collapse_64_1" href="#" class="job_list___sub_multi_heading"><div role="alert" class="card-header alert-success" id="job_list___sub_heading_64_1"><button class="btn btn-outline-success"><span class="job_id">64 : Job ID 7d0180cd42ff4ad2ba832c9e5f9f4e44</span></button></div></a><div aria-labelledby="job_list___sub_heading_64_1" data-parent="#job_list___sub_accordion_64" class="collapse job_list___sub_multi_collapse" id="job_list___sub_collapse_64_1"><div class="card-body"><div class="work-item"><div class="alert alert-success test-outcome" role="alert"><p>worker outcome: normal</p><p>test outcome: killed</p></div></div><pre class="location"><a href="pycharm://open?file=busqueda_binaria.py&amp;line=8" class="text-secondary"><button class="btn btn-outline-dark">busqueda_binaria.py, start pos: (8, 26), end pos: (8, 27)</button></a></pre><pre>operator: core/ReplaceComparisonOperator_Lt_NotEq, occurrence: 0, definition_name: busqueda_binaria</pre><div class="alert alert-secondary"><pre class="diff">--- mutation diff ---
+--- abusqueda_binaria.py
++++ bbusqueda_binaria.py
+@@ -5,7 +5,7 @@
+         medio = (izquierda + derecha) // 2
+         if lista[medio] == objetivo:
+             return medio
+-        elif lista[medio] &lt; objetivo:
++        elif lista[medio] != objetivo:
+             izquierda = medio + 1
+         else:
+             derecha = medio - 1</pre></div><div class="alert alert-secondary"><pre class="diff">F
+=================================== FAILURES ===================================
+___________________________ test_elemento_en_inicio ____________________________
+
+    def test_elemento_en_inicio():
+&gt;       assert busqueda_binaria([1, 3, 5, 7, 9], 1) == 0
+E       assert -1 == 0
+E        +  where -1 = busqueda_binaria([1, 3, 5, 7, 9], 1)
+
+test_busqueda_binaria.py:4: AssertionError
+=========================== short test summary info ============================
+FAILED test_busqueda_binaria.py::test_elemento_en_inicio - assert -1 == 0
+!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!
+1 failed in 0.04s
+</pre></div></div></div></div></div><div class="mb-1" id="job_list___sub_accordion_65"><div class="card"><a data-toggle="collapse" data-target="#job_list___sub_collapse_65_1" aria-expanded="false" aria-controls="job_list___sub_collapse_65_1" href="#" class="job_list___sub_multi_heading"><div role="alert" class="card-header alert-danger" id="job_list___sub_heading_65_1"><button class="btn btn-outline-danger"><span class="job_id">65 : Job ID 7852b3c0d8934e0fb724a7f8fe672956</span></button></div></a><div aria-labelledby="job_list___sub_heading_65_1" data-parent="#job_list___sub_accordion_65" class="collapse job_list___sub_multi_collapse" id="job_list___sub_collapse_65_1"><div class="card-body"><div class="work-item"><div class="alert alert-danger test-outcome" role="alert"><p>SURVIVED</p><p>worker outcome: normal</p><p>test outcome: survived</p></div></div><pre class="location"><a href="pycharm://open?file=busqueda_binaria.py&amp;line=8" class="text-secondary"><button class="btn btn-outline-dark">busqueda_binaria.py, start pos: (8, 26), end pos: (8, 27)</button></a></pre><pre>operator: core/ReplaceComparisonOperator_Lt_LtE, occurrence: 0, definition_name: busqueda_binaria</pre><div class="alert alert-secondary"><pre class="diff">--- mutation diff ---
+--- abusqueda_binaria.py
++++ bbusqueda_binaria.py
+@@ -5,7 +5,7 @@
+         medio = (izquierda + derecha) // 2
+         if lista[medio] == objetivo:
+             return medio
+-        elif lista[medio] &lt; objetivo:
++        elif lista[medio] &lt;= objetivo:
+             izquierda = medio + 1
+         else:
+             derecha = medio - 1</pre></div><div class="alert alert-secondary"><pre class="diff">........                                                                 [100%]
+8 passed in 0.02s
+</pre></div></div></div></div></div><div class="mb-1" id="job_list___sub_accordion_66"><div class="card"><a data-toggle="collapse" data-target="#job_list___sub_collapse_66_1" aria-expanded="false" aria-controls="job_list___sub_collapse_66_1" href="#" class="job_list___sub_multi_heading"><div role="alert" class="card-header alert-success" id="job_list___sub_heading_66_1"><button class="btn btn-outline-success"><span class="job_id">66 : Job ID 1f637baaabd640f9af7adcd73b272125</span></button></div></a><div aria-labelledby="job_list___sub_heading_66_1" data-parent="#job_list___sub_accordion_66" class="collapse job_list___sub_multi_collapse" id="job_list___sub_collapse_66_1"><div class="card-body"><div class="work-item"><div class="alert alert-success test-outcome" role="alert"><p>worker outcome: normal</p><p>test outcome: killed</p></div></div><pre class="location"><a href="pycharm://open?file=busqueda_binaria.py&amp;line=8" class="text-secondary"><button class="btn btn-outline-dark">busqueda_binaria.py, start pos: (8, 26), end pos: (8, 27)</button></a></pre><pre>operator: core/ReplaceComparisonOperator_Lt_Gt, occurrence: 0, definition_name: busqueda_binaria</pre><div class="alert alert-secondary"><pre class="diff">--- mutation diff ---
+--- abusqueda_binaria.py
++++ bbusqueda_binaria.py
+@@ -5,7 +5,7 @@
+         medio = (izquierda + derecha) // 2
+         if lista[medio] == objetivo:
+             return medio
+-        elif lista[medio] &lt; objetivo:
++        elif lista[medio] &gt; objetivo:
+             izquierda = medio + 1
+         else:
+             derecha = medio - 1</pre></div><div class="alert alert-secondary"><pre class="diff">F
+=================================== FAILURES ===================================
+___________________________ test_elemento_en_inicio ____________________________
+
+    def test_elemento_en_inicio():
+&gt;       assert busqueda_binaria([1, 3, 5, 7, 9], 1) == 0
+E       assert -1 == 0
+E        +  where -1 = busqueda_binaria([1, 3, 5, 7, 9], 1)
+
+test_busqueda_binaria.py:4: AssertionError
+=========================== short test summary info ============================
+FAILED test_busqueda_binaria.py::test_elemento_en_inicio - assert -1 == 0
+!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!
+1 failed in 0.04s
+</pre></div></div></div></div></div><div class="mb-1" id="job_list___sub_accordion_67"><div class="card"><a data-toggle="collapse" data-target="#job_list___sub_collapse_67_1" aria-expanded="false" aria-controls="job_list___sub_collapse_67_1" href="#" class="job_list___sub_multi_heading"><div role="alert" class="card-header alert-success" id="job_list___sub_heading_67_1"><button class="btn btn-outline-success"><span class="job_id">67 : Job ID c65261ba2e4846c0a6344b04e917e085</span></button></div></a><div aria-labelledby="job_list___sub_heading_67_1" data-parent="#job_list___sub_accordion_67" class="collapse job_list___sub_multi_collapse" id="job_list___sub_collapse_67_1"><div class="card-body"><div class="work-item"><div class="alert alert-success test-outcome" role="alert"><p>worker outcome: normal</p><p>test outcome: killed</p></div></div><pre class="location"><a href="pycharm://open?file=busqueda_binaria.py&amp;line=8" class="text-secondary"><button class="btn btn-outline-dark">busqueda_binaria.py, start pos: (8, 26), end pos: (8, 27)</button></a></pre><pre>operator: core/ReplaceComparisonOperator_Lt_GtE, occurrence: 0, definition_name: busqueda_binaria</pre><div class="alert alert-secondary"><pre class="diff">--- mutation diff ---
+--- abusqueda_binaria.py
++++ bbusqueda_binaria.py
+@@ -5,7 +5,7 @@
+         medio = (izquierda + derecha) // 2
+         if lista[medio] == objetivo:
+             return medio
+-        elif lista[medio] &lt; objetivo:
++        elif lista[medio] &gt;= objetivo:
+             izquierda = medio + 1
+         else:
+             derecha = medio - 1</pre></div><div class="alert alert-secondary"><pre class="diff">F
+=================================== FAILURES ===================================
+___________________________ test_elemento_en_inicio ____________________________
+
+    def test_elemento_en_inicio():
+&gt;       assert busqueda_binaria([1, 3, 5, 7, 9], 1) == 0
+E       assert -1 == 0
+E        +  where -1 = busqueda_binaria([1, 3, 5, 7, 9], 1)
+
+test_busqueda_binaria.py:4: AssertionError
+=========================== short test summary info ============================
+FAILED test_busqueda_binaria.py::test_elemento_en_inicio - assert -1 == 0
+!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!
+1 failed in 0.04s
+</pre></div></div></div></div></div><div class="mb-1" id="job_list___sub_accordion_68"><div class="card"><a data-toggle="collapse" data-target="#job_list___sub_collapse_68_1" aria-expanded="false" aria-controls="job_list___sub_collapse_68_1" href="#" class="job_list___sub_multi_heading"><div role="alert" class="card-header alert-success" id="job_list___sub_heading_68_1"><button class="btn btn-outline-success"><span class="job_id">68 : Job ID 19a80a023b524198b689259229551163</span></button></div></a><div aria-labelledby="job_list___sub_heading_68_1" data-parent="#job_list___sub_accordion_68" class="collapse job_list___sub_multi_collapse" id="job_list___sub_collapse_68_1"><div class="card-body"><div class="work-item"><div class="alert alert-success test-outcome" role="alert"><p>worker outcome: normal</p><p>test outcome: killed</p></div></div><pre class="location"><a href="pycharm://open?file=busqueda_binaria.py&amp;line=8" class="text-secondary"><button class="btn btn-outline-dark">busqueda_binaria.py, start pos: (8, 26), end pos: (8, 27)</button></a></pre><pre>operator: core/ReplaceComparisonOperator_Lt_Is, occurrence: 0, definition_name: busqueda_binaria</pre><div class="alert alert-secondary"><pre class="diff">--- mutation diff ---
+--- abusqueda_binaria.py
++++ bbusqueda_binaria.py
+@@ -5,7 +5,7 @@
+         medio = (izquierda + derecha) // 2
+         if lista[medio] == objetivo:
+             return medio
+-        elif lista[medio] &lt; objetivo:
++        elif lista[medio] is objetivo:
+             izquierda = medio + 1
+         else:
+             derecha = medio - 1</pre></div><div class="alert alert-secondary"><pre class="diff">..F
+=================================== FAILURES ===================================
+____________________________ test_elemento_al_final ____________________________
+
+    def test_elemento_al_final():
+&gt;       assert busqueda_binaria([1, 3, 5, 7, 9], 9) == 4
+E       assert -1 == 4
+E        +  where -1 = busqueda_binaria([1, 3, 5, 7, 9], 9)
+
+test_busqueda_binaria.py:10: AssertionError
+=========================== short test summary info ============================
+FAILED test_busqueda_binaria.py::test_elemento_al_final - assert -1 == 4
+!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!
+1 failed, 2 passed in 0.05s
+</pre></div></div></div></div></div><div class="mb-1" id="job_list___sub_accordion_69"><div class="card"><a data-toggle="collapse" data-target="#job_list___sub_collapse_69_1" aria-expanded="false" aria-controls="job_list___sub_collapse_69_1" href="#" class="job_list___sub_multi_heading"><div role="alert" class="card-header alert-success" id="job_list___sub_heading_69_1"><button class="btn btn-outline-success"><span class="job_id">69 : Job ID cecc122a30db427395b29f6cc3f5d1f9</span></button></div></a><div aria-labelledby="job_list___sub_heading_69_1" data-parent="#job_list___sub_accordion_69" class="collapse job_list___sub_multi_collapse" id="job_list___sub_collapse_69_1"><div class="card-body"><div class="work-item"><div class="alert alert-success test-outcome" role="alert"><p>worker outcome: normal</p><p>test outcome: killed</p></div></div><pre class="location"><a href="pycharm://open?file=busqueda_binaria.py&amp;line=8" class="text-secondary"><button class="btn btn-outline-dark">busqueda_binaria.py, start pos: (8, 26), end pos: (8, 27)</button></a></pre><pre>operator: core/ReplaceComparisonOperator_Lt_IsNot, occurrence: 0, definition_name: busqueda_binaria</pre><div class="alert alert-secondary"><pre class="diff">--- mutation diff ---
+--- abusqueda_binaria.py
++++ bbusqueda_binaria.py
+@@ -5,7 +5,7 @@
+         medio = (izquierda + derecha) // 2
+         if lista[medio] == objetivo:
+             return medio
+-        elif lista[medio] &lt; objetivo:
++        elif lista[medio] is not objetivo:
+             izquierda = medio + 1
+         else:
+             derecha = medio - 1</pre></div><div class="alert alert-secondary"><pre class="diff">F
+=================================== FAILURES ===================================
+___________________________ test_elemento_en_inicio ____________________________
+
+    def test_elemento_en_inicio():
+&gt;       assert busqueda_binaria([1, 3, 5, 7, 9], 1) == 0
+E       assert -1 == 0
+E        +  where -1 = busqueda_binaria([1, 3, 5, 7, 9], 1)
+
+test_busqueda_binaria.py:4: AssertionError
+=========================== short test summary info ============================
+FAILED test_busqueda_binaria.py::test_elemento_en_inicio - assert -1 == 0
+!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!
+1 failed in 0.04s
+</pre></div></div></div></div></div><div class="mb-1" id="job_list___sub_accordion_70"><div class="card"><a data-toggle="collapse" data-target="#job_list___sub_collapse_70_1" aria-expanded="false" aria-controls="job_list___sub_collapse_70_1" href="#" class="job_list___sub_multi_heading"><div role="alert" class="card-header alert-success" id="job_list___sub_heading_70_1"><button class="btn btn-outline-success"><span class="job_id">70 : Job ID ceb8f583ac1446cca675fec284fc53c3</span></button></div></a><div aria-labelledby="job_list___sub_heading_70_1" data-parent="#job_list___sub_accordion_70" class="collapse job_list___sub_multi_collapse" id="job_list___sub_collapse_70_1"><div class="card-body"><div class="work-item"><div class="alert alert-success test-outcome" role="alert"><p>worker outcome: normal</p><p>test outcome: killed</p></div></div><pre class="location"><a href="pycharm://open?file=busqueda_binaria.py&amp;line=4" class="text-secondary"><button class="btn btn-outline-dark">busqueda_binaria.py, start pos: (4, 20), end pos: (4, 22)</button></a></pre><pre>operator: core/ReplaceComparisonOperator_LtE_Eq, occurrence: 0, definition_name: busqueda_binaria</pre><div class="alert alert-secondary"><pre class="diff">--- mutation diff ---
+--- abusqueda_binaria.py
++++ bbusqueda_binaria.py
+@@ -1,7 +1,7 @@
+ def busqueda_binaria(lista, objetivo):
+     izquierda = 0
+     derecha = len(lista) - 1
+-    while izquierda &lt;= derecha:
++    while izquierda == derecha:
+         medio = (izquierda + derecha) // 2
+         if lista[medio] == objetivo:
+             return medio</pre></div><div class="alert alert-secondary"><pre class="diff">F
+=================================== FAILURES ===================================
+___________________________ test_elemento_en_inicio ____________________________
+
+    def test_elemento_en_inicio():
+&gt;       assert busqueda_binaria([1, 3, 5, 7, 9], 1) == 0
+E       assert -1 == 0
+E        +  where -1 = busqueda_binaria([1, 3, 5, 7, 9], 1)
+
+test_busqueda_binaria.py:4: AssertionError
+=========================== short test summary info ============================
+FAILED test_busqueda_binaria.py::test_elemento_en_inicio - assert -1 == 0
+!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!
+1 failed in 0.04s
+</pre></div></div></div></div></div><div class="mb-1" id="job_list___sub_accordion_71"><div class="card"><a data-toggle="collapse" data-target="#job_list___sub_collapse_71_1" aria-expanded="false" aria-controls="job_list___sub_collapse_71_1" href="#" class="job_list___sub_multi_heading"><div role="alert" class="card-header alert-success" id="job_list___sub_heading_71_1"><button class="btn btn-outline-success"><span class="job_id">71 : Job ID feca17957f1e4b05b05e6cae9d367129</span></button></div></a><div aria-labelledby="job_list___sub_heading_71_1" data-parent="#job_list___sub_accordion_71" class="collapse job_list___sub_multi_collapse" id="job_list___sub_collapse_71_1"><div class="card-body"><div class="work-item"><div class="alert alert-success test-outcome" role="alert"><p>worker outcome: normal</p><p>test outcome: killed</p></div></div><pre class="location"><a href="pycharm://open?file=busqueda_binaria.py&amp;line=4" class="text-secondary"><button class="btn btn-outline-dark">busqueda_binaria.py, start pos: (4, 20), end pos: (4, 22)</button></a></pre><pre>operator: core/ReplaceComparisonOperator_LtE_NotEq, occurrence: 0, definition_name: busqueda_binaria</pre><div class="alert alert-secondary"><pre class="diff">--- mutation diff ---
+--- abusqueda_binaria.py
++++ bbusqueda_binaria.py
+@@ -1,7 +1,7 @@
+ def busqueda_binaria(lista, objetivo):
+     izquierda = 0
+     derecha = len(lista) - 1
+-    while izquierda &lt;= derecha:
++    while izquierda != derecha:
+         medio = (izquierda + derecha) // 2
+         if lista[medio] == objetivo:
+             return medio</pre></div><div class="alert alert-secondary"><pre class="diff">..F
+=================================== FAILURES ===================================
+____________________________ test_elemento_al_final ____________________________
+
+    def test_elemento_al_final():
+&gt;       assert busqueda_binaria([1, 3, 5, 7, 9], 9) == 4
+E       assert -1 == 4
+E        +  where -1 = busqueda_binaria([1, 3, 5, 7, 9], 9)
+
+test_busqueda_binaria.py:10: AssertionError
+=========================== short test summary info ============================
+FAILED test_busqueda_binaria.py::test_elemento_al_final - assert -1 == 4
+!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!
+1 failed, 2 passed in 0.04s
+</pre></div></div></div></div></div><div class="mb-1" id="job_list___sub_accordion_72"><div class="card"><a data-toggle="collapse" data-target="#job_list___sub_collapse_72_1" aria-expanded="false" aria-controls="job_list___sub_collapse_72_1" href="#" class="job_list___sub_multi_heading"><div role="alert" class="card-header alert-success" id="job_list___sub_heading_72_1"><button class="btn btn-outline-success"><span class="job_id">72 : Job ID d03b75b0da2e4f519d8b8e23ea57d8d1</span></button></div></a><div aria-labelledby="job_list___sub_heading_72_1" data-parent="#job_list___sub_accordion_72" class="collapse job_list___sub_multi_collapse" id="job_list___sub_collapse_72_1"><div class="card-body"><div class="work-item"><div class="alert alert-success test-outcome" role="alert"><p>worker outcome: normal</p><p>test outcome: killed</p></div></div><pre class="location"><a href="pycharm://open?file=busqueda_binaria.py&amp;line=4" class="text-secondary"><button class="btn btn-outline-dark">busqueda_binaria.py, start pos: (4, 20), end pos: (4, 22)</button></a></pre><pre>operator: core/ReplaceComparisonOperator_LtE_Lt, occurrence: 0, definition_name: busqueda_binaria</pre><div class="alert alert-secondary"><pre class="diff">--- mutation diff ---
+--- abusqueda_binaria.py
++++ bbusqueda_binaria.py
+@@ -1,7 +1,7 @@
+ def busqueda_binaria(lista, objetivo):
+     izquierda = 0
+     derecha = len(lista) - 1
+-    while izquierda &lt;= derecha:
++    while izquierda &lt; derecha:
+         medio = (izquierda + derecha) // 2
+         if lista[medio] == objetivo:
+             return medio</pre></div><div class="alert alert-secondary"><pre class="diff">..F
+=================================== FAILURES ===================================
+____________________________ test_elemento_al_final ____________________________
+
+    def test_elemento_al_final():
+&gt;       assert busqueda_binaria([1, 3, 5, 7, 9], 9) == 4
+E       assert -1 == 4
+E        +  where -1 = busqueda_binaria([1, 3, 5, 7, 9], 9)
+
+test_busqueda_binaria.py:10: AssertionError
+=========================== short test summary info ============================
+FAILED test_busqueda_binaria.py::test_elemento_al_final - assert -1 == 4
+!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!
+1 failed, 2 passed in 0.05s
+</pre></div></div></div></div></div><div class="mb-1" id="job_list___sub_accordion_73"><div class="card"><a data-toggle="collapse" data-target="#job_list___sub_collapse_73_1" aria-expanded="false" aria-controls="job_list___sub_collapse_73_1" href="#" class="job_list___sub_multi_heading"><div role="alert" class="card-header alert-success" id="job_list___sub_heading_73_1"><button class="btn btn-outline-success"><span class="job_id">73 : Job ID dc398e9c3a494a2dbceca98bb8463997</span></button></div></a><div aria-labelledby="job_list___sub_heading_73_1" data-parent="#job_list___sub_accordion_73" class="collapse job_list___sub_multi_collapse" id="job_list___sub_collapse_73_1"><div class="card-body"><div class="work-item"><div class="alert alert-success test-outcome" role="alert"><p>worker outcome: normal</p><p>test outcome: killed</p></div></div><pre class="location"><a href="pycharm://open?file=busqueda_binaria.py&amp;line=4" class="text-secondary"><button class="btn btn-outline-dark">busqueda_binaria.py, start pos: (4, 20), end pos: (4, 22)</button></a></pre><pre>operator: core/ReplaceComparisonOperator_LtE_Gt, occurrence: 0, definition_name: busqueda_binaria</pre><div class="alert alert-secondary"><pre class="diff">--- mutation diff ---
+--- abusqueda_binaria.py
++++ bbusqueda_binaria.py
+@@ -1,7 +1,7 @@
+ def busqueda_binaria(lista, objetivo):
+     izquierda = 0
+     derecha = len(lista) - 1
+-    while izquierda &lt;= derecha:
++    while izquierda &gt; derecha:
+         medio = (izquierda + derecha) // 2
+         if lista[medio] == objetivo:
+             return medio</pre></div><div class="alert alert-secondary"><pre class="diff">F
+=================================== FAILURES ===================================
+___________________________ test_elemento_en_inicio ____________________________
+
+    def test_elemento_en_inicio():
+&gt;       assert busqueda_binaria([1, 3, 5, 7, 9], 1) == 0
+E       assert -1 == 0
+E        +  where -1 = busqueda_binaria([1, 3, 5, 7, 9], 1)
+
+test_busqueda_binaria.py:4: AssertionError
+=========================== short test summary info ============================
+FAILED test_busqueda_binaria.py::test_elemento_en_inicio - assert -1 == 0
+!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!
+1 failed in 0.04s
+</pre></div></div></div></div></div><div class="mb-1" id="job_list___sub_accordion_74"><div class="card"><a data-toggle="collapse" data-target="#job_list___sub_collapse_74_1" aria-expanded="false" aria-controls="job_list___sub_collapse_74_1" href="#" class="job_list___sub_multi_heading"><div role="alert" class="card-header alert-success" id="job_list___sub_heading_74_1"><button class="btn btn-outline-success"><span class="job_id">74 : Job ID bbb8eecc1ff8402c8ec986f267bfb680</span></button></div></a><div aria-labelledby="job_list___sub_heading_74_1" data-parent="#job_list___sub_accordion_74" class="collapse job_list___sub_multi_collapse" id="job_list___sub_collapse_74_1"><div class="card-body"><div class="work-item"><div class="alert alert-success test-outcome" role="alert"><p>worker outcome: normal</p><p>test outcome: killed</p></div></div><pre class="location"><a href="pycharm://open?file=busqueda_binaria.py&amp;line=4" class="text-secondary"><button class="btn btn-outline-dark">busqueda_binaria.py, start pos: (4, 20), end pos: (4, 22)</button></a></pre><pre>operator: core/ReplaceComparisonOperator_LtE_GtE, occurrence: 0, definition_name: busqueda_binaria</pre><div class="alert alert-secondary"><pre class="diff">--- mutation diff ---
+--- abusqueda_binaria.py
++++ bbusqueda_binaria.py
+@@ -1,7 +1,7 @@
+ def busqueda_binaria(lista, objetivo):
+     izquierda = 0
+     derecha = len(lista) - 1
+-    while izquierda &lt;= derecha:
++    while izquierda &gt;= derecha:
+         medio = (izquierda + derecha) // 2
+         if lista[medio] == objetivo:
+             return medio</pre></div><div class="alert alert-secondary"><pre class="diff">F
+=================================== FAILURES ===================================
+___________________________ test_elemento_en_inicio ____________________________
+
+    def test_elemento_en_inicio():
+&gt;       assert busqueda_binaria([1, 3, 5, 7, 9], 1) == 0
+E       assert -1 == 0
+E        +  where -1 = busqueda_binaria([1, 3, 5, 7, 9], 1)
+
+test_busqueda_binaria.py:4: AssertionError
+=========================== short test summary info ============================
+FAILED test_busqueda_binaria.py::test_elemento_en_inicio - assert -1 == 0
+!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!
+1 failed in 0.05s
+</pre></div></div></div></div></div><div class="mb-1" id="job_list___sub_accordion_75"><div class="card"><a data-toggle="collapse" data-target="#job_list___sub_collapse_75_1" aria-expanded="false" aria-controls="job_list___sub_collapse_75_1" href="#" class="job_list___sub_multi_heading"><div role="alert" class="card-header alert-success" id="job_list___sub_heading_75_1"><button class="btn btn-outline-success"><span class="job_id">75 : Job ID ba48df2fb29e4149b0fca4c4df42a64b</span></button></div></a><div aria-labelledby="job_list___sub_heading_75_1" data-parent="#job_list___sub_accordion_75" class="collapse job_list___sub_multi_collapse" id="job_list___sub_collapse_75_1"><div class="card-body"><div class="work-item"><div class="alert alert-success test-outcome" role="alert"><p>worker outcome: normal</p><p>test outcome: killed</p></div></div><pre class="location"><a href="pycharm://open?file=busqueda_binaria.py&amp;line=4" class="text-secondary"><button class="btn btn-outline-dark">busqueda_binaria.py, start pos: (4, 20), end pos: (4, 22)</button></a></pre><pre>operator: core/ReplaceComparisonOperator_LtE_Is, occurrence: 0, definition_name: busqueda_binaria</pre><div class="alert alert-secondary"><pre class="diff">--- mutation diff ---
+--- abusqueda_binaria.py
++++ bbusqueda_binaria.py
+@@ -1,7 +1,7 @@
+ def busqueda_binaria(lista, objetivo):
+     izquierda = 0
+     derecha = len(lista) - 1
+-    while izquierda &lt;= derecha:
++    while izquierda is derecha:
+         medio = (izquierda + derecha) // 2
+         if lista[medio] == objetivo:
+             return medio</pre></div><div class="alert alert-secondary"><pre class="diff">F
+=================================== FAILURES ===================================
+___________________________ test_elemento_en_inicio ____________________________
+
+    def test_elemento_en_inicio():
+&gt;       assert busqueda_binaria([1, 3, 5, 7, 9], 1) == 0
+E       assert -1 == 0
+E        +  where -1 = busqueda_binaria([1, 3, 5, 7, 9], 1)
+
+test_busqueda_binaria.py:4: AssertionError
+=========================== short test summary info ============================
+FAILED test_busqueda_binaria.py::test_elemento_en_inicio - assert -1 == 0
+!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!
+1 failed in 0.04s
+</pre></div></div></div></div></div><div class="mb-1" id="job_list___sub_accordion_76"><div class="card"><a data-toggle="collapse" data-target="#job_list___sub_collapse_76_1" aria-expanded="false" aria-controls="job_list___sub_collapse_76_1" href="#" class="job_list___sub_multi_heading"><div role="alert" class="card-header alert-success" id="job_list___sub_heading_76_1"><button class="btn btn-outline-success"><span class="job_id">76 : Job ID d077d5c294d14d5f88ad32e08c167a6a</span></button></div></a><div aria-labelledby="job_list___sub_heading_76_1" data-parent="#job_list___sub_accordion_76" class="collapse job_list___sub_multi_collapse" id="job_list___sub_collapse_76_1"><div class="card-body"><div class="work-item"><div class="alert alert-success test-outcome" role="alert"><p>worker outcome: normal</p><p>test outcome: killed</p></div></div><pre class="location"><a href="pycharm://open?file=busqueda_binaria.py&amp;line=4" class="text-secondary"><button class="btn btn-outline-dark">busqueda_binaria.py, start pos: (4, 20), end pos: (4, 22)</button></a></pre><pre>operator: core/ReplaceComparisonOperator_LtE_IsNot, occurrence: 0, definition_name: busqueda_binaria</pre><div class="alert alert-secondary"><pre class="diff">--- mutation diff ---
+--- abusqueda_binaria.py
++++ bbusqueda_binaria.py
+@@ -1,7 +1,7 @@
+ def busqueda_binaria(lista, objetivo):
+     izquierda = 0
+     derecha = len(lista) - 1
+-    while izquierda &lt;= derecha:
++    while izquierda is not derecha:
+         medio = (izquierda + derecha) // 2
+         if lista[medio] == objetivo:
+             return medio</pre></div><div class="alert alert-secondary"><pre class="diff">..F
+=================================== FAILURES ===================================
+____________________________ test_elemento_al_final ____________________________
+
+    def test_elemento_al_final():
+&gt;       assert busqueda_binaria([1, 3, 5, 7, 9], 9) == 4
+E       assert -1 == 4
+E        +  where -1 = busqueda_binaria([1, 3, 5, 7, 9], 9)
+
+test_busqueda_binaria.py:10: AssertionError
+=========================== short test summary info ============================
+FAILED test_busqueda_binaria.py::test_elemento_al_final - assert -1 == 4
+!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!
+1 failed, 2 passed in 0.04s
+</pre></div></div></div></div></div><div class="mb-1" id="job_list___sub_accordion_77"><div class="card"><a data-toggle="collapse" data-target="#job_list___sub_collapse_77_1" aria-expanded="false" aria-controls="job_list___sub_collapse_77_1" href="#" class="job_list___sub_multi_heading"><div role="alert" class="card-header alert-success" id="job_list___sub_heading_77_1"><button class="btn btn-outline-success"><span class="job_id">77 : Job ID 7b7b7cd4b8d74fc886b0467239877f0e</span></button></div></a><div aria-labelledby="job_list___sub_heading_77_1" data-parent="#job_list___sub_accordion_77" class="collapse job_list___sub_multi_collapse" id="job_list___sub_collapse_77_1"><div class="card-body"><div class="work-item"><div class="alert alert-success test-outcome" role="alert"><p>worker outcome: normal</p><p>test outcome: killed</p></div></div><pre class="location"><a href="pycharm://open?file=busqueda_binaria.py&amp;line=12" class="text-secondary"><button class="btn btn-outline-dark">busqueda_binaria.py, start pos: (12, 11), end pos: (12, 12)</button></a></pre><pre>operator: core/ReplaceUnaryOperator_USub_UAdd, occurrence: 0, definition_name: busqueda_binaria</pre><div class="alert alert-secondary"><pre class="diff">--- mutation diff ---
+--- abusqueda_binaria.py
++++ bbusqueda_binaria.py
+@@ -9,5 +9,5 @@
+             izquierda = medio + 1
+         else:
+             derecha = medio - 1
+-    return -1
++    return +1
+ </pre></div><div class="alert alert-secondary"><pre class="diff">...F
+=================================== FAILURES ===================================
+_________________________ test_elemento_no_encontrado __________________________
+
+    def test_elemento_no_encontrado():
+&gt;       assert busqueda_binaria([1, 3, 5, 7, 9], 6) == -1
+E       assert 1 == -1
+E        +  where 1 = busqueda_binaria([1, 3, 5, 7, 9], 6)
+
+test_busqueda_binaria.py:13: AssertionError
+=========================== short test summary info ============================
+FAILED test_busqueda_binaria.py::test_elemento_no_encontrado - assert 1 == -1
+!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!
+1 failed, 3 passed in 0.04s
+</pre></div></div></div></div></div><div class="mb-1" id="job_list___sub_accordion_78"><div class="card"><a data-toggle="collapse" data-target="#job_list___sub_collapse_78_1" aria-expanded="false" aria-controls="job_list___sub_collapse_78_1" href="#" class="job_list___sub_multi_heading"><div role="alert" class="card-header alert-success" id="job_list___sub_heading_78_1"><button class="btn btn-outline-success"><span class="job_id">78 : Job ID 18c5e885dcd24e20bea7978a5b67f91c</span></button></div></a><div aria-labelledby="job_list___sub_heading_78_1" data-parent="#job_list___sub_accordion_78" class="collapse job_list___sub_multi_collapse" id="job_list___sub_collapse_78_1"><div class="card-body"><div class="work-item"><div class="alert alert-success test-outcome" role="alert"><p>worker outcome: normal</p><p>test outcome: killed</p></div></div><pre class="location"><a href="pycharm://open?file=busqueda_binaria.py&amp;line=12" class="text-secondary"><button class="btn btn-outline-dark">busqueda_binaria.py, start pos: (12, 11), end pos: (12, 12)</button></a></pre><pre>operator: core/ReplaceUnaryOperator_USub_Invert, occurrence: 0, definition_name: busqueda_binaria</pre><div class="alert alert-secondary"><pre class="diff">--- mutation diff ---
+--- abusqueda_binaria.py
++++ bbusqueda_binaria.py
+@@ -9,5 +9,5 @@
+             izquierda = medio + 1
+         else:
+             derecha = medio - 1
+-    return -1
++    return ~1
+ </pre></div><div class="alert alert-secondary"><pre class="diff">...F
+=================================== FAILURES ===================================
+_________________________ test_elemento_no_encontrado __________________________
+
+    def test_elemento_no_encontrado():
+&gt;       assert busqueda_binaria([1, 3, 5, 7, 9], 6) == -1
+E       assert -2 == -1
+E        +  where -2 = busqueda_binaria([1, 3, 5, 7, 9], 6)
+
+test_busqueda_binaria.py:13: AssertionError
+=========================== short test summary info ============================
+FAILED test_busqueda_binaria.py::test_elemento_no_encontrado - assert -2 == -1
+!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!
+1 failed, 3 passed in 0.05s
+</pre></div></div></div></div></div><div class="mb-1" id="job_list___sub_accordion_79"><div class="card"><a data-toggle="collapse" data-target="#job_list___sub_collapse_79_1" aria-expanded="false" aria-controls="job_list___sub_collapse_79_1" href="#" class="job_list___sub_multi_heading"><div role="alert" class="card-header alert-success" id="job_list___sub_heading_79_1"><button class="btn btn-outline-success"><span class="job_id">79 : Job ID f5a87799f4ba44f98c424cb020e90cef</span></button></div></a><div aria-labelledby="job_list___sub_heading_79_1" data-parent="#job_list___sub_accordion_79" class="collapse job_list___sub_multi_collapse" id="job_list___sub_collapse_79_1"><div class="card-body"><div class="work-item"><div class="alert alert-success test-outcome" role="alert"><p>worker outcome: normal</p><p>test outcome: killed</p></div></div><pre class="location"><a href="pycharm://open?file=busqueda_binaria.py&amp;line=12" class="text-secondary"><button class="btn btn-outline-dark">busqueda_binaria.py, start pos: (12, 11), end pos: (12, 12)</button></a></pre><pre>operator: core/ReplaceUnaryOperator_USub_Not, occurrence: 0, definition_name: busqueda_binaria</pre><div class="alert alert-secondary"><pre class="diff">--- mutation diff ---
+--- abusqueda_binaria.py
++++ bbusqueda_binaria.py
+@@ -9,5 +9,5 @@
+             izquierda = medio + 1
+         else:
+             derecha = medio - 1
+-    return -1
++    return not 1
+ </pre></div><div class="alert alert-secondary"><pre class="diff">...F
+=================================== FAILURES ===================================
+_________________________ test_elemento_no_encontrado __________________________
+
+    def test_elemento_no_encontrado():
+&gt;       assert busqueda_binaria([1, 3, 5, 7, 9], 6) == -1
+E       assert False == -1
+E        +  where False = busqueda_binaria([1, 3, 5, 7, 9], 6)
+
+test_busqueda_binaria.py:13: AssertionError
+=========================== short test summary info ============================
+FAILED test_busqueda_binaria.py::test_elemento_no_encontrado - assert False =...
+!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!
+1 failed, 3 passed in 0.05s
+</pre></div></div></div></div></div><div class="mb-1" id="job_list___sub_accordion_80"><div class="card"><a data-toggle="collapse" data-target="#job_list___sub_collapse_80_1" aria-expanded="false" aria-controls="job_list___sub_collapse_80_1" href="#" class="job_list___sub_multi_heading"><div role="alert" class="card-header alert-success" id="job_list___sub_heading_80_1"><button class="btn btn-outline-success"><span class="job_id">80 : Job ID 93fe645a5b5b4e0baae78ccb71e3c664</span></button></div></a><div aria-labelledby="job_list___sub_heading_80_1" data-parent="#job_list___sub_accordion_80" class="collapse job_list___sub_multi_collapse" id="job_list___sub_collapse_80_1"><div class="card-body"><div class="work-item"><div class="alert alert-success test-outcome" role="alert"><p>worker outcome: normal</p><p>test outcome: killed</p></div></div><pre class="location"><a href="pycharm://open?file=busqueda_binaria.py&amp;line=12" class="text-secondary"><button class="btn btn-outline-dark">busqueda_binaria.py, start pos: (12, 11), end pos: (12, 12)</button></a></pre><pre>operator: core/ReplaceUnaryOperator_Delete_USub, occurrence: 0, definition_name: busqueda_binaria</pre><div class="alert alert-secondary"><pre class="diff">--- mutation diff ---
+--- abusqueda_binaria.py
++++ bbusqueda_binaria.py
+@@ -9,5 +9,5 @@
+             izquierda = medio + 1
+         else:
+             derecha = medio - 1
+-    return -1
++    return 1
+ </pre></div><div class="alert alert-secondary"><pre class="diff">...F
+=================================== FAILURES ===================================
+_________________________ test_elemento_no_encontrado __________________________
+
+    def test_elemento_no_encontrado():
+&gt;       assert busqueda_binaria([1, 3, 5, 7, 9], 6) == -1
+E       assert 1 == -1
+E        +  where 1 = busqueda_binaria([1, 3, 5, 7, 9], 6)
+
+test_busqueda_binaria.py:13: AssertionError
+=========================== short test summary info ============================
+FAILED test_busqueda_binaria.py::test_elemento_no_encontrado - assert 1 == -1
+!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!
+1 failed, 3 passed in 0.05s
+</pre></div></div></div></div></div><div class="mb-1" id="job_list___sub_accordion_81"><div class="card"><a data-toggle="collapse" data-target="#job_list___sub_collapse_81_1" aria-expanded="false" aria-controls="job_list___sub_collapse_81_1" href="#" class="job_list___sub_multi_heading"><div role="alert" class="card-header alert-success" id="job_list___sub_heading_81_1"><button class="btn btn-outline-success"><span class="job_id">81 : Job ID 7fdae40438cd4feaa707a57c65080422</span></button></div></a><div aria-labelledby="job_list___sub_heading_81_1" data-parent="#job_list___sub_accordion_81" class="collapse job_list___sub_multi_collapse" id="job_list___sub_collapse_81_1"><div class="card-body"><div class="work-item"><div class="alert alert-success test-outcome" role="alert"><p>worker outcome: normal</p><p>test outcome: killed</p></div></div><pre class="location"><a href="pycharm://open?file=busqueda_binaria.py&amp;line=4" class="text-secondary"><button class="btn btn-outline-dark">busqueda_binaria.py, start pos: (4, 10), end pos: (4, 30)</button></a></pre><pre>operator: core/AddNot, occurrence: 0, definition_name: busqueda_binaria</pre><div class="alert alert-secondary"><pre class="diff">--- mutation diff ---
+--- abusqueda_binaria.py
++++ bbusqueda_binaria.py
+@@ -1,7 +1,7 @@
+ def busqueda_binaria(lista, objetivo):
+     izquierda = 0
+     derecha = len(lista) - 1
+-    while izquierda &lt;= derecha:
++    while not izquierda &lt;= derecha:
+         medio = (izquierda + derecha) // 2
+         if lista[medio] == objetivo:
+             return medio</pre></div><div class="alert alert-secondary"><pre class="diff">F
+=================================== FAILURES ===================================
+___________________________ test_elemento_en_inicio ____________________________
+
+    def test_elemento_en_inicio():
+&gt;       assert busqueda_binaria([1, 3, 5, 7, 9], 1) == 0
+E       assert -1 == 0
+E        +  where -1 = busqueda_binaria([1, 3, 5, 7, 9], 1)
+
+test_busqueda_binaria.py:4: AssertionError
+=========================== short test summary info ============================
+FAILED test_busqueda_binaria.py::test_elemento_en_inicio - assert -1 == 0
+!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!
+1 failed in 0.05s
+</pre></div></div></div></div></div><div class="mb-1" id="job_list___sub_accordion_82"><div class="card"><a data-toggle="collapse" data-target="#job_list___sub_collapse_82_1" aria-expanded="false" aria-controls="job_list___sub_collapse_82_1" href="#" class="job_list___sub_multi_heading"><div role="alert" class="card-header alert-success" id="job_list___sub_heading_82_1"><button class="btn btn-outline-success"><span class="job_id">82 : Job ID 00caec1ed6b7418d963aba85c9242b83</span></button></div></a><div aria-labelledby="job_list___sub_heading_82_1" data-parent="#job_list___sub_accordion_82" class="collapse job_list___sub_multi_collapse" id="job_list___sub_collapse_82_1"><div class="card-body"><div class="work-item"><div class="alert alert-success test-outcome" role="alert"><p>worker outcome: normal</p><p>test outcome: killed</p></div></div><pre class="location"><a href="pycharm://open?file=busqueda_binaria.py&amp;line=6" class="text-secondary"><button class="btn btn-outline-dark">busqueda_binaria.py, start pos: (6, 11), end pos: (6, 35)</button></a></pre><pre>operator: core/AddNot, occurrence: 1, definition_name: busqueda_binaria</pre><div class="alert alert-secondary"><pre class="diff">--- mutation diff ---
+--- abusqueda_binaria.py
++++ bbusqueda_binaria.py
+@@ -3,7 +3,7 @@
+     derecha = len(lista) - 1
+     while izquierda &lt;= derecha:
+         medio = (izquierda + derecha) // 2
+-        if lista[medio] == objetivo:
++        if not lista[medio] == objetivo:
+             return medio
+         elif lista[medio] &lt; objetivo:
+             izquierda = medio + 1</pre></div><div class="alert alert-secondary"><pre class="diff">F
+=================================== FAILURES ===================================
+___________________________ test_elemento_en_inicio ____________________________
+
+    def test_elemento_en_inicio():
+&gt;       assert busqueda_binaria([1, 3, 5, 7, 9], 1) == 0
+E       assert 2 == 0
+E        +  where 2 = busqueda_binaria([1, 3, 5, 7, 9], 1)
+
+test_busqueda_binaria.py:4: AssertionError
+=========================== short test summary info ============================
+FAILED test_busqueda_binaria.py::test_elemento_en_inicio - assert 2 == 0
+!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!
+1 failed in 0.04s
+</pre></div></div></div></div></div><div class="mb-1" id="job_list___sub_accordion_83"><div class="card"><a data-toggle="collapse" data-target="#job_list___sub_collapse_83_1" aria-expanded="false" aria-controls="job_list___sub_collapse_83_1" href="#" class="job_list___sub_multi_heading"><div role="alert" class="card-header alert-success" id="job_list___sub_heading_83_1"><button class="btn btn-outline-success"><span class="job_id">83 : Job ID 4b3246bc9cdb4217b6a3d9042c3f707a</span></button></div></a><div aria-labelledby="job_list___sub_heading_83_1" data-parent="#job_list___sub_accordion_83" class="collapse job_list___sub_multi_collapse" id="job_list___sub_collapse_83_1"><div class="card-body"><div class="work-item"><div class="alert alert-success test-outcome" role="alert"><p>worker outcome: normal</p><p>test outcome: killed</p></div></div><pre class="location"><a href="pycharm://open?file=busqueda_binaria.py&amp;line=2" class="text-secondary"><button class="btn btn-outline-dark">busqueda_binaria.py, start pos: (2, 16), end pos: (2, 17)</button></a></pre><pre>operator: core/NumberReplacer, occurrence: 0, definition_name: busqueda_binaria</pre><div class="alert alert-secondary"><pre class="diff">--- mutation diff ---
+--- abusqueda_binaria.py
++++ bbusqueda_binaria.py
+@@ -1,5 +1,5 @@
+ def busqueda_binaria(lista, objetivo):
+-    izquierda = 0
++    izquierda = 1
+     derecha = len(lista) - 1
+     while izquierda &lt;= derecha:
+         medio = (izquierda + derecha) // 2</pre></div><div class="alert alert-secondary"><pre class="diff">F
+=================================== FAILURES ===================================
+___________________________ test_elemento_en_inicio ____________________________
+
+    def test_elemento_en_inicio():
+&gt;       assert busqueda_binaria([1, 3, 5, 7, 9], 1) == 0
+E       assert -1 == 0
+E        +  where -1 = busqueda_binaria([1, 3, 5, 7, 9], 1)
+
+test_busqueda_binaria.py:4: AssertionError
+=========================== short test summary info ============================
+FAILED test_busqueda_binaria.py::test_elemento_en_inicio - assert -1 == 0
+!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!
+1 failed in 0.05s
+</pre></div></div></div></div></div><div class="mb-1" id="job_list___sub_accordion_84"><div class="card"><a data-toggle="collapse" data-target="#job_list___sub_collapse_84_1" aria-expanded="false" aria-controls="job_list___sub_collapse_84_1" href="#" class="job_list___sub_multi_heading"><div role="alert" class="card-header alert-success" id="job_list___sub_heading_84_1"><button class="btn btn-outline-success"><span class="job_id">84 : Job ID c07f5a49bb844a50a77ce78659116193</span></button></div></a><div aria-labelledby="job_list___sub_heading_84_1" data-parent="#job_list___sub_accordion_84" class="collapse job_list___sub_multi_collapse" id="job_list___sub_collapse_84_1"><div class="card-body"><div class="work-item"><div class="alert alert-success test-outcome" role="alert"><p>worker outcome: normal</p><p>test outcome: killed</p></div></div><pre class="location"><a href="pycharm://open?file=busqueda_binaria.py&amp;line=2" class="text-secondary"><button class="btn btn-outline-dark">busqueda_binaria.py, start pos: (2, 16), end pos: (2, 17)</button></a></pre><pre>operator: core/NumberReplacer, occurrence: 1, definition_name: busqueda_binaria</pre><div class="alert alert-secondary"><pre class="diff">--- mutation diff ---
+--- abusqueda_binaria.py
++++ bbusqueda_binaria.py
+@@ -1,5 +1,5 @@
+ def busqueda_binaria(lista, objetivo):
+-    izquierda = 0
++    izquierda = -1
+     derecha = len(lista) - 1
+     while izquierda &lt;= derecha:
+         medio = (izquierda + derecha) // 2</pre></div><div class="alert alert-secondary"><pre class="diff">F
+=================================== FAILURES ===================================
+___________________________ test_elemento_en_inicio ____________________________
+
+    def test_elemento_en_inicio():
+&gt;       assert busqueda_binaria([1, 3, 5, 7, 9], 1) == 0
+E       assert -1 == 0
+E        +  where -1 = busqueda_binaria([1, 3, 5, 7, 9], 1)
+
+test_busqueda_binaria.py:4: AssertionError
+=========================== short test summary info ============================
+FAILED test_busqueda_binaria.py::test_elemento_en_inicio - assert -1 == 0
+!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!
+1 failed in 0.04s
+</pre></div></div></div></div></div><div class="mb-1" id="job_list___sub_accordion_85"><div class="card"><a data-toggle="collapse" data-target="#job_list___sub_collapse_85_1" aria-expanded="false" aria-controls="job_list___sub_collapse_85_1" href="#" class="job_list___sub_multi_heading"><div role="alert" class="card-header alert-success" id="job_list___sub_heading_85_1"><button class="btn btn-outline-success"><span class="job_id">85 : Job ID 4d85f99461e9457bb5269276743e09c2</span></button></div></a><div aria-labelledby="job_list___sub_heading_85_1" data-parent="#job_list___sub_accordion_85" class="collapse job_list___sub_multi_collapse" id="job_list___sub_collapse_85_1"><div class="card-body"><div class="work-item"><div class="alert alert-success test-outcome" role="alert"><p>worker outcome: normal</p><p>test outcome: killed</p></div></div><pre class="location"><a href="pycharm://open?file=busqueda_binaria.py&amp;line=3" class="text-secondary"><button class="btn btn-outline-dark">busqueda_binaria.py, start pos: (3, 27), end pos: (3, 28)</button></a></pre><pre>operator: core/NumberReplacer, occurrence: 2, definition_name: busqueda_binaria</pre><div class="alert alert-secondary"><pre class="diff">--- mutation diff ---
+--- abusqueda_binaria.py
++++ bbusqueda_binaria.py
+@@ -1,6 +1,6 @@
+ def busqueda_binaria(lista, objetivo):
+     izquierda = 0
+-    derecha = len(lista) - 1
++    derecha = len(lista) - 2
+     while izquierda &lt;= derecha:
+         medio = (izquierda + derecha) // 2
+         if lista[medio] == objetivo:</pre></div><div class="alert alert-secondary"><pre class="diff">..F
+=================================== FAILURES ===================================
+____________________________ test_elemento_al_final ____________________________
+
+    def test_elemento_al_final():
+&gt;       assert busqueda_binaria([1, 3, 5, 7, 9], 9) == 4
+E       assert -1 == 4
+E        +  where -1 = busqueda_binaria([1, 3, 5, 7, 9], 9)
+
+test_busqueda_binaria.py:10: AssertionError
+=========================== short test summary info ============================
+FAILED test_busqueda_binaria.py::test_elemento_al_final - assert -1 == 4
+!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!
+1 failed, 2 passed in 0.04s
+</pre></div></div></div></div></div><div class="mb-1" id="job_list___sub_accordion_86"><div class="card"><a data-toggle="collapse" data-target="#job_list___sub_collapse_86_1" aria-expanded="false" aria-controls="job_list___sub_collapse_86_1" href="#" class="job_list___sub_multi_heading"><div role="alert" class="card-header alert-danger" id="job_list___sub_heading_86_1"><button class="btn btn-outline-danger"><span class="job_id">86 : Job ID f4f9a3618b804863942df7500f6dff51</span></button></div></a><div aria-labelledby="job_list___sub_heading_86_1" data-parent="#job_list___sub_accordion_86" class="collapse job_list___sub_multi_collapse" id="job_list___sub_collapse_86_1"><div class="card-body"><div class="work-item"><div class="alert alert-danger test-outcome" role="alert"><p>SURVIVED</p><p>worker outcome: normal</p><p>test outcome: survived</p></div></div><pre class="location"><a href="pycharm://open?file=busqueda_binaria.py&amp;line=3" class="text-secondary"><button class="btn btn-outline-dark">busqueda_binaria.py, start pos: (3, 27), end pos: (3, 28)</button></a></pre><pre>operator: core/NumberReplacer, occurrence: 3, definition_name: busqueda_binaria</pre><div class="alert alert-secondary"><pre class="diff">--- mutation diff ---
+--- abusqueda_binaria.py
++++ bbusqueda_binaria.py
+@@ -1,6 +1,6 @@
+ def busqueda_binaria(lista, objetivo):
+     izquierda = 0
+-    derecha = len(lista) - 1
++    derecha = len(lista) - 0
+     while izquierda &lt;= derecha:
+         medio = (izquierda + derecha) // 2
+         if lista[medio] == objetivo:</pre></div><div class="alert alert-secondary"><pre class="diff">........                                                                 [100%]
+8 passed in 0.03s
+</pre></div></div></div></div></div><div class="mb-1" id="job_list___sub_accordion_87"><div class="card"><a data-toggle="collapse" data-target="#job_list___sub_collapse_87_1" aria-expanded="false" aria-controls="job_list___sub_collapse_87_1" href="#" class="job_list___sub_multi_heading"><div role="alert" class="card-header alert-success" id="job_list___sub_heading_87_1"><button class="btn btn-outline-success"><span class="job_id">87 : Job ID 159f54147f894ebdac43244142c7d49c</span></button></div></a><div aria-labelledby="job_list___sub_heading_87_1" data-parent="#job_list___sub_accordion_87" class="collapse job_list___sub_multi_collapse" id="job_list___sub_collapse_87_1"><div class="card-body"><div class="work-item"><div class="alert alert-success test-outcome" role="alert"><p>worker outcome: normal</p><p>test outcome: killed</p></div></div><pre class="location"><a href="pycharm://open?file=busqueda_binaria.py&amp;line=5" class="text-secondary"><button class="btn btn-outline-dark">busqueda_binaria.py, start pos: (5, 41), end pos: (5, 42)</button></a></pre><pre>operator: core/NumberReplacer, occurrence: 4, definition_name: busqueda_binaria</pre><div class="alert alert-secondary"><pre class="diff">--- mutation diff ---
+--- abusqueda_binaria.py
++++ bbusqueda_binaria.py
+@@ -2,7 +2,7 @@
+     izquierda = 0
+     derecha = len(lista) - 1
+     while izquierda &lt;= derecha:
+-        medio = (izquierda + derecha) // 2
++        medio = (izquierda + derecha) // 3
+         if lista[medio] == objetivo:
+             return medio
+         elif lista[medio] &lt; objetivo:</pre></div><div class="alert alert-secondary"><pre class="diff">timeout</pre></div></div></div></div></div><div class="mb-1" id="job_list___sub_accordion_88"><div class="card"><a data-toggle="collapse" data-target="#job_list___sub_collapse_88_1" aria-expanded="false" aria-controls="job_list___sub_collapse_88_1" href="#" class="job_list___sub_multi_heading"><div role="alert" class="card-header alert-danger" id="job_list___sub_heading_88_1"><button class="btn btn-outline-danger"><span class="job_id">88 : Job ID a6e44b57dc914e1691c472fd6d661980</span></button></div></a><div aria-labelledby="job_list___sub_heading_88_1" data-parent="#job_list___sub_accordion_88" class="collapse job_list___sub_multi_collapse" id="job_list___sub_collapse_88_1"><div class="card-body"><div class="work-item"><div class="alert alert-danger test-outcome" role="alert"><p>SURVIVED</p><p>worker outcome: normal</p><p>test outcome: survived</p></div></div><pre class="location"><a href="pycharm://open?file=busqueda_binaria.py&amp;line=5" class="text-secondary"><button class="btn btn-outline-dark">busqueda_binaria.py, start pos: (5, 41), end pos: (5, 42)</button></a></pre><pre>operator: core/NumberReplacer, occurrence: 5, definition_name: busqueda_binaria</pre><div class="alert alert-secondary"><pre class="diff">--- mutation diff ---
+--- abusqueda_binaria.py
++++ bbusqueda_binaria.py
+@@ -2,7 +2,7 @@
+     izquierda = 0
+     derecha = len(lista) - 1
+     while izquierda &lt;= derecha:
+-        medio = (izquierda + derecha) // 2
++        medio = (izquierda + derecha) // 1
+         if lista[medio] == objetivo:
+             return medio
+         elif lista[medio] &lt; objetivo:</pre></div><div class="alert alert-secondary"><pre class="diff">........                                                                 [100%]
+8 passed in 0.02s
+</pre></div></div></div></div></div><div class="mb-1" id="job_list___sub_accordion_89"><div class="card"><a data-toggle="collapse" data-target="#job_list___sub_collapse_89_1" aria-expanded="false" aria-controls="job_list___sub_collapse_89_1" href="#" class="job_list___sub_multi_heading"><div role="alert" class="card-header alert-success" id="job_list___sub_heading_89_1"><button class="btn btn-outline-success"><span class="job_id">89 : Job ID eb847e372ce741e1a9752da70cd50876</span></button></div></a><div aria-labelledby="job_list___sub_heading_89_1" data-parent="#job_list___sub_accordion_89" class="collapse job_list___sub_multi_collapse" id="job_list___sub_collapse_89_1"><div class="card-body"><div class="work-item"><div class="alert alert-success test-outcome" role="alert"><p>worker outcome: normal</p><p>test outcome: killed</p></div></div><pre class="location"><a href="pycharm://open?file=busqueda_binaria.py&amp;line=9" class="text-secondary"><button class="btn btn-outline-dark">busqueda_binaria.py, start pos: (9, 32), end pos: (9, 33)</button></a></pre><pre>operator: core/NumberReplacer, occurrence: 6, definition_name: busqueda_binaria</pre><div class="alert alert-secondary"><pre class="diff">--- mutation diff ---
+--- abusqueda_binaria.py
++++ bbusqueda_binaria.py
+@@ -6,7 +6,7 @@
+         if lista[medio] == objetivo:
+             return medio
+         elif lista[medio] &lt; objetivo:
+-            izquierda = medio + 1
++            izquierda = medio + 2
+         else:
+             derecha = medio - 1
+     return -1</pre></div><div class="alert alert-secondary"><pre class="diff">.......F
+=================================== FAILURES ===================================
+__________________________ test_dos_elementos_segundo __________________________
+
+    def test_dos_elementos_segundo():
+&gt;       assert busqueda_binaria([3, 7], 7) == 1
+E       assert -1 == 1
+E        +  where -1 = busqueda_binaria([3, 7], 7)
+
+test_busqueda_binaria.py:25: AssertionError
+=========================== short test summary info ============================
+FAILED test_busqueda_binaria.py::test_dos_elementos_segundo - assert -1 == 1
+!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!
+1 failed, 7 passed in 0.05s
+</pre></div></div></div></div></div><div class="mb-1" id="job_list___sub_accordion_90"><div class="card"><a data-toggle="collapse" data-target="#job_list___sub_collapse_90_1" aria-expanded="false" aria-controls="job_list___sub_collapse_90_1" href="#" class="job_list___sub_multi_heading"><div role="alert" class="card-header alert-success" id="job_list___sub_heading_90_1"><button class="btn btn-outline-success"><span class="job_id">90 : Job ID 45e91b3c0f9f4367a81dc8d9ac13660c</span></button></div></a><div aria-labelledby="job_list___sub_heading_90_1" data-parent="#job_list___sub_accordion_90" class="collapse job_list___sub_multi_collapse" id="job_list___sub_collapse_90_1"><div class="card-body"><div class="work-item"><div class="alert alert-success test-outcome" role="alert"><p>worker outcome: normal</p><p>test outcome: killed</p></div></div><pre class="location"><a href="pycharm://open?file=busqueda_binaria.py&amp;line=9" class="text-secondary"><button class="btn btn-outline-dark">busqueda_binaria.py, start pos: (9, 32), end pos: (9, 33)</button></a></pre><pre>operator: core/NumberReplacer, occurrence: 7, definition_name: busqueda_binaria</pre><div class="alert alert-secondary"><pre class="diff">--- mutation diff ---
+--- abusqueda_binaria.py
++++ bbusqueda_binaria.py
+@@ -6,7 +6,7 @@
+         if lista[medio] == objetivo:
+             return medio
+         elif lista[medio] &lt; objetivo:
+-            izquierda = medio + 1
++            izquierda = medio + 0
+         else:
+             derecha = medio - 1
+     return -1</pre></div><div class="alert alert-secondary"><pre class="diff">timeout</pre></div></div></div></div></div><div class="mb-1" id="job_list___sub_accordion_91"><div class="card"><a data-toggle="collapse" data-target="#job_list___sub_collapse_91_1" aria-expanded="false" aria-controls="job_list___sub_collapse_91_1" href="#" class="job_list___sub_multi_heading"><div role="alert" class="card-header alert-danger" id="job_list___sub_heading_91_1"><button class="btn btn-outline-danger"><span class="job_id">91 : Job ID e0fa0d40f8834dac97317747b81ee776</span></button></div></a><div aria-labelledby="job_list___sub_heading_91_1" data-parent="#job_list___sub_accordion_91" class="collapse job_list___sub_multi_collapse" id="job_list___sub_collapse_91_1"><div class="card-body"><div class="work-item"><div class="alert alert-danger test-outcome" role="alert"><p>SURVIVED</p><p>worker outcome: normal</p><p>test outcome: survived</p></div></div><pre class="location"><a href="pycharm://open?file=busqueda_binaria.py&amp;line=11" class="text-secondary"><button class="btn btn-outline-dark">busqueda_binaria.py, start pos: (11, 30), end pos: (11, 31)</button></a></pre><pre>operator: core/NumberReplacer, occurrence: 8, definition_name: busqueda_binaria</pre><div class="alert alert-secondary"><pre class="diff">--- mutation diff ---
+--- abusqueda_binaria.py
++++ bbusqueda_binaria.py
+@@ -8,6 +8,6 @@
+         elif lista[medio] &lt; objetivo:
+             izquierda = medio + 1
+         else:
+-            derecha = medio - 1
++            derecha = medio - 2
+     return -1
+ </pre></div><div class="alert alert-secondary"><pre class="diff">........                                                                 [100%]
+8 passed in 0.02s
+</pre></div></div></div></div></div><div class="mb-1" id="job_list___sub_accordion_92"><div class="card"><a data-toggle="collapse" data-target="#job_list___sub_collapse_92_1" aria-expanded="false" aria-controls="job_list___sub_collapse_92_1" href="#" class="job_list___sub_multi_heading"><div role="alert" class="card-header alert-success" id="job_list___sub_heading_92_1"><button class="btn btn-outline-success"><span class="job_id">92 : Job ID f247a3bf7f594db78eec41e11cfded56</span></button></div></a><div aria-labelledby="job_list___sub_heading_92_1" data-parent="#job_list___sub_accordion_92" class="collapse job_list___sub_multi_collapse" id="job_list___sub_collapse_92_1"><div class="card-body"><div class="work-item"><div class="alert alert-success test-outcome" role="alert"><p>worker outcome: normal</p><p>test outcome: killed</p></div></div><pre class="location"><a href="pycharm://open?file=busqueda_binaria.py&amp;line=11" class="text-secondary"><button class="btn btn-outline-dark">busqueda_binaria.py, start pos: (11, 30), end pos: (11, 31)</button></a></pre><pre>operator: core/NumberReplacer, occurrence: 9, definition_name: busqueda_binaria</pre><div class="alert alert-secondary"><pre class="diff">--- mutation diff ---
+--- abusqueda_binaria.py
++++ bbusqueda_binaria.py
+@@ -8,6 +8,6 @@
+         elif lista[medio] &lt; objetivo:
+             izquierda = medio + 1
+         else:
+-            derecha = medio - 1
++            derecha = medio - 0
+     return -1
+ </pre></div><div class="alert alert-secondary"><pre class="diff">timeout</pre></div></div></div></div></div><div class="mb-1" id="job_list___sub_accordion_93"><div class="card"><a data-toggle="collapse" data-target="#job_list___sub_collapse_93_1" aria-expanded="false" aria-controls="job_list___sub_collapse_93_1" href="#" class="job_list___sub_multi_heading"><div role="alert" class="card-header alert-success" id="job_list___sub_heading_93_1"><button class="btn btn-outline-success"><span class="job_id">93 : Job ID f16a3b3a46d84676a89084c82464da96</span></button></div></a><div aria-labelledby="job_list___sub_heading_93_1" data-parent="#job_list___sub_accordion_93" class="collapse job_list___sub_multi_collapse" id="job_list___sub_collapse_93_1"><div class="card-body"><div class="work-item"><div class="alert alert-success test-outcome" role="alert"><p>worker outcome: normal</p><p>test outcome: killed</p></div></div><pre class="location"><a href="pycharm://open?file=busqueda_binaria.py&amp;line=12" class="text-secondary"><button class="btn btn-outline-dark">busqueda_binaria.py, start pos: (12, 12), end pos: (12, 13)</button></a></pre><pre>operator: core/NumberReplacer, occurrence: 10, definition_name: busqueda_binaria</pre><div class="alert alert-secondary"><pre class="diff">--- mutation diff ---
+--- abusqueda_binaria.py
++++ bbusqueda_binaria.py
+@@ -9,5 +9,5 @@
+             izquierda = medio + 1
+         else:
+             derecha = medio - 1
+-    return -1
++    return - 2
+ </pre></div><div class="alert alert-secondary"><pre class="diff">...F
+=================================== FAILURES ===================================
+_________________________ test_elemento_no_encontrado __________________________
+
+    def test_elemento_no_encontrado():
+&gt;       assert busqueda_binaria([1, 3, 5, 7, 9], 6) == -1
+E       assert -2 == -1
+E        +  where -2 = busqueda_binaria([1, 3, 5, 7, 9], 6)
+
+test_busqueda_binaria.py:13: AssertionError
+=========================== short test summary info ============================
+FAILED test_busqueda_binaria.py::test_elemento_no_encontrado - assert -2 == -1
+!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!
+1 failed, 3 passed in 0.05s
+</pre></div></div></div></div></div><div class="mb-1" id="job_list___sub_accordion_94"><div class="card"><a data-toggle="collapse" data-target="#job_list___sub_collapse_94_1" aria-expanded="false" aria-controls="job_list___sub_collapse_94_1" href="#" class="job_list___sub_multi_heading"><div role="alert" class="card-header alert-success" id="job_list___sub_heading_94_1"><button class="btn btn-outline-success"><span class="job_id">94 : Job ID 3af35e2d597c47f6b1381a2086de334d</span></button></div></a><div aria-labelledby="job_list___sub_heading_94_1" data-parent="#job_list___sub_accordion_94" class="collapse job_list___sub_multi_collapse" id="job_list___sub_collapse_94_1"><div class="card-body"><div class="work-item"><div class="alert alert-success test-outcome" role="alert"><p>worker outcome: normal</p><p>test outcome: killed</p></div></div><pre class="location"><a href="pycharm://open?file=busqueda_binaria.py&amp;line=12" class="text-secondary"><button class="btn btn-outline-dark">busqueda_binaria.py, start pos: (12, 12), end pos: (12, 13)</button></a></pre><pre>operator: core/NumberReplacer, occurrence: 11, definition_name: busqueda_binaria</pre><div class="alert alert-secondary"><pre class="diff">--- mutation diff ---
+--- abusqueda_binaria.py
++++ bbusqueda_binaria.py
+@@ -9,5 +9,5 @@
+             izquierda = medio + 1
+         else:
+             derecha = medio - 1
+-    return -1
++    return - 0
+ </pre></div><div class="alert alert-secondary"><pre class="diff">...F
+=================================== FAILURES ===================================
+_________________________ test_elemento_no_encontrado __________________________
+
+    def test_elemento_no_encontrado():
+&gt;       assert busqueda_binaria([1, 3, 5, 7, 9], 6) == -1
+E       assert 0 == -1
+E        +  where 0 = busqueda_binaria([1, 3, 5, 7, 9], 6)
+
+test_busqueda_binaria.py:13: AssertionError
+=========================== short test summary info ============================
+FAILED test_busqueda_binaria.py::test_elemento_no_encontrado - assert 0 == -1
+!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!
+1 failed, 3 passed in 0.05s
+</pre></div></div></div></div></div></div></div></div></div></div><script src="https://code.jquery.com/jquery-3.3.1.slim.min.js" integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo" crossorigin="anonymous"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js" integrity="sha384-UO2eT0CpHqdSJQ6hJty5KVphtPhzWj9WO1clHTMGa3JDZwrnQq4sF86dIHNDz0W1" crossorigin="anonymous"></script><script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js" integrity="sha384-JjSmVgyd0p3pXB1rRibZUAYoIIy6OrQ6VrjIEaFf/nJGzIxFDsf4x0xIM+B07jRM" crossorigin="anonymous"></script><script type="text/javascript">$('div.job_list___sub_multi_collapse').on('shown.bs.collapse',  function () {    correct_behavior_functional_buttons();  });$('div.job_list___sub_multi_collapse').on('hidden.bs.collapse',  function () {    correct_behavior_functional_buttons();  });function correct_behavior_functional_buttons() {    var expand = false;    var collapse = false;    $('a.job_list___sub_multi_heading').each(function(index) {      if ($(this).attr('aria-expanded') == 'false') {        expand = true;        return false;      };    });    $('a.job_list___sub_multi_heading').each(function(index) {      if ($(this).attr('aria-expanded') == 'true') {        collapse = true;        return false;      };    });    if (expand) {      $('div#job_item_expand_all').css('display', 'inline-block');    } else {      $('div#job_item_expand_all').css('display', 'none');    };    if (collapse) {      $('div#job_item_collapse_all').css('display', 'inline-block');    } else {      $('div#job_item_collapse_all').css('display', 'none');    };  };correct_behavior_functional_buttons();</script></body></html>
